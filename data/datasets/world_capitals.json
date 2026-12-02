@@ -1,0 +1,5004 @@
+{
+ "id": "world_capitals",
+ "source": "Capital coordinates from each city's English Wikipedia article (primary coordinates via the MediaWiki API), fetched 2026-12-02; the revision id is stored per entity. Capital choices are curated in scripts/world-capitals/capitals.ts. NOT YET VERIFIED by a human.",
+ "fields": {
+  "capital": "Capital city"
+ },
+ "attributes": {
+  "lat": "Latitude (decimal degrees, + = north)",
+  "lon": "Longitude (decimal degrees, − = west)"
+ },
+ "tagsInfo": {
+  "country:XX": "ISO 3166-1 alpha-2 code of the country (or countries) this is a capital of",
+  "un": "Capital of a UN member state",
+  "observer": "Capital of a UN observer state (Vatican City, Palestine)",
+  "multi-capital": "One of several capitals of its country"
+ },
+ "entities": [
+  {
+   "key": "CI-abidjan",
+   "names": {
+    "capital": "Abidjan"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 5.3167,
+    "lon": -4.0333
+   },
+   "tags": [
+    "country:CI",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Côte d'Ivoire"
+   ],
+   "role": "seat of government",
+   "wikipedia": {
+    "title": "Abidjan",
+    "revid": 1387089954
+   }
+  },
+  {
+   "key": "AE-abu-dhabi",
+   "names": {
+    "capital": "Abu Dhabi"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 24.4667,
+    "lon": 54.3667
+   },
+   "tags": [
+    "country:AE",
+    "un"
+   ],
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "wikipedia": {
+    "title": "Abu Dhabi",
+    "revid": 1387290318
+   }
+  },
+  {
+   "key": "NG-abuja",
+   "names": {
+    "capital": "Abuja"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 9.0667,
+    "lon": 7.4833
+   },
+   "tags": [
+    "country:NG",
+    "un"
+   ],
+   "countries": [
+    "Nigeria"
+   ],
+   "wikipedia": {
+    "title": "Abuja",
+    "revid": 1387560650
+   }
+  },
+  {
+   "key": "GH-accra",
+   "names": {
+    "capital": "Accra"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 5.55,
+    "lon": -0.2
+   },
+   "tags": [
+    "country:GH",
+    "un"
+   ],
+   "countries": [
+    "Ghana"
+   ],
+   "wikipedia": {
+    "title": "Accra",
+    "revid": 1387893516
+   }
+  },
+  {
+   "key": "ET-addis-ababa",
+   "names": {
+    "capital": "Addis Ababa"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 9.0358,
+    "lon": 38.7525
+   },
+   "tags": [
+    "country:ET",
+    "un"
+   ],
+   "countries": [
+    "Ethiopia"
+   ],
+   "wikipedia": {
+    "title": "Addis Ababa",
+    "revid": 1385151839
+   }
+  },
+  {
+   "key": "DZ-algiers",
+   "names": {
+    "capital": "Algiers"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 36.7325,
+    "lon": 3.0872
+   },
+   "tags": [
+    "country:DZ",
+    "un"
+   ],
+   "countries": [
+    "Algeria"
+   ],
+   "wikipedia": {
+    "title": "Algiers",
+    "revid": 1388727193
+   }
+  },
+  {
+   "key": "JO-amman",
+   "names": {
+    "capital": "Amman"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 31.9497,
+    "lon": 35.9328
+   },
+   "tags": [
+    "country:JO",
+    "un"
+   ],
+   "countries": [
+    "Jordan"
+   ],
+   "wikipedia": {
+    "title": "Amman",
+    "revid": 1388670646
+   }
+  },
+  {
+   "key": "NL-amsterdam",
+   "names": {
+    "capital": "Amsterdam"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 52.3728,
+    "lon": 4.8936
+   },
+   "tags": [
+    "country:NL",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "role": "constitutional capital",
+   "wikipedia": {
+    "title": "Amsterdam",
+    "revid": 1386368721
+   }
+  },
+  {
+   "key": "AD-andorra-la-vella",
+   "names": {
+    "capital": "Andorra la Vella"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 42.5,
+    "lon": 1.5
+   },
+   "tags": [
+    "country:AD",
+    "un"
+   ],
+   "countries": [
+    "Andorra"
+   ],
+   "wikipedia": {
+    "title": "Andorra la Vella",
+    "revid": 1385042070
+   }
+  },
+  {
+   "key": "TR-ankara",
+   "names": {
+    "capital": "Ankara"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 39.9289,
+    "lon": 32.8547
+   },
+   "tags": [
+    "country:TR",
+    "un"
+   ],
+   "countries": [
+    "Türkiye"
+   ],
+   "wikipedia": {
+    "title": "Ankara",
+    "revid": 1388965139
+   }
+  },
+  {
+   "key": "MG-antananarivo",
+   "names": {
+    "capital": "Antananarivo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -18.91,
+    "lon": 47.525
+   },
+   "tags": [
+    "country:MG",
+    "un"
+   ],
+   "countries": [
+    "Madagascar"
+   ],
+   "wikipedia": {
+    "title": "Antananarivo",
+    "revid": 1387913415
+   }
+  },
+  {
+   "key": "WS-apia",
+   "names": {
+    "capital": "Apia"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -13.8333,
+    "lon": -171.75
+   },
+   "tags": [
+    "country:WS",
+    "un"
+   ],
+   "countries": [
+    "Samoa"
+   ],
+   "wikipedia": {
+    "title": "Apia",
+    "revid": 1387779020
+   }
+  },
+  {
+   "key": "TM-ashgabat",
+   "names": {
+    "capital": "Ashgabat"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 37.9375,
+    "lon": 58.38
+   },
+   "tags": [
+    "country:TM",
+    "un"
+   ],
+   "countries": [
+    "Turkmenistan"
+   ],
+   "wikipedia": {
+    "title": "Ashgabat",
+    "revid": 1387615475
+   }
+  },
+  {
+   "key": "ER-asmara",
+   "names": {
+    "capital": "Asmara"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 15.3358,
+    "lon": 38.9411
+   },
+   "tags": [
+    "country:ER",
+    "un"
+   ],
+   "countries": [
+    "Eritrea"
+   ],
+   "wikipedia": {
+    "title": "Asmara",
+    "revid": 1388669347
+   }
+  },
+  {
+   "key": "KZ-astana",
+   "names": {
+    "capital": "Astana"
+   },
+   "aliases": {
+    "capital": [
+     "nur sultan"
+    ]
+   },
+   "values": {
+    "lat": 51.1333,
+    "lon": 71.4333
+   },
+   "tags": [
+    "country:KZ",
+    "un"
+   ],
+   "countries": [
+    "Kazakhstan"
+   ],
+   "wikipedia": {
+    "title": "Astana",
+    "revid": 1389011832
+   }
+  },
+  {
+   "key": "PY-asuncion",
+   "names": {
+    "capital": "Asunción"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -25.28,
+    "lon": -57.6344
+   },
+   "tags": [
+    "country:PY",
+    "un"
+   ],
+   "countries": [
+    "Paraguay"
+   ],
+   "wikipedia": {
+    "title": "Asunción",
+    "revid": 1387952047
+   }
+  },
+  {
+   "key": "GR-athens",
+   "names": {
+    "capital": "Athens"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 37.9842,
+    "lon": 23.7281
+   },
+   "tags": [
+    "country:GR",
+    "un"
+   ],
+   "countries": [
+    "Greece"
+   ],
+   "wikipedia": {
+    "title": "Athens",
+    "revid": 1388821919
+   }
+  },
+  {
+   "key": "IQ-baghdad",
+   "names": {
+    "capital": "Baghdad"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 33.3153,
+    "lon": 44.3661
+   },
+   "tags": [
+    "country:IQ",
+    "un"
+   ],
+   "countries": [
+    "Iraq"
+   ],
+   "wikipedia": {
+    "title": "Baghdad",
+    "revid": 1388864191
+   }
+  },
+  {
+   "key": "AZ-baku",
+   "names": {
+    "capital": "Baku"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 40.3756,
+    "lon": 49.8325
+   },
+   "tags": [
+    "country:AZ",
+    "un"
+   ],
+   "countries": [
+    "Azerbaijan"
+   ],
+   "wikipedia": {
+    "title": "Baku",
+    "revid": 1388994726
+   }
+  },
+  {
+   "key": "ML-bamako",
+   "names": {
+    "capital": "Bamako"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 12.6392,
+    "lon": -8.0028
+   },
+   "tags": [
+    "country:ML",
+    "un"
+   ],
+   "countries": [
+    "Mali"
+   ],
+   "wikipedia": {
+    "title": "Bamako",
+    "revid": 1386994747
+   }
+  },
+  {
+   "key": "BN-bandar-seri-begawan",
+   "names": {
+    "capital": "Bandar Seri Begawan"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 4.8903,
+    "lon": 114.9422
+   },
+   "tags": [
+    "country:BN",
+    "un"
+   ],
+   "countries": [
+    "Brunei"
+   ],
+   "wikipedia": {
+    "title": "Bandar Seri Begawan",
+    "revid": 1385415372
+   }
+  },
+  {
+   "key": "TH-bangkok",
+   "names": {
+    "capital": "Bangkok"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.7525,
+    "lon": 100.4942
+   },
+   "tags": [
+    "country:TH",
+    "un"
+   ],
+   "countries": [
+    "Thailand"
+   ],
+   "wikipedia": {
+    "title": "Bangkok",
+    "revid": 1388498693
+   }
+  },
+  {
+   "key": "CF-bangui",
+   "names": {
+    "capital": "Bangui"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 4.3733,
+    "lon": 18.5628
+   },
+   "tags": [
+    "country:CF",
+    "un"
+   ],
+   "countries": [
+    "Central African Republic"
+   ],
+   "wikipedia": {
+    "title": "Bangui",
+    "revid": 1385179699
+   }
+  },
+  {
+   "key": "GM-banjul",
+   "names": {
+    "capital": "Banjul"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.4542,
+    "lon": -16.5753
+   },
+   "tags": [
+    "country:GM",
+    "un"
+   ],
+   "countries": [
+    "Gambia"
+   ],
+   "wikipedia": {
+    "title": "Banjul",
+    "revid": 1385512992
+   }
+  },
+  {
+   "key": "KN-basseterre",
+   "names": {
+    "capital": "Basseterre"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 17.3,
+    "lon": -62.7333
+   },
+   "tags": [
+    "country:KN",
+    "un"
+   ],
+   "countries": [
+    "Saint Kitts and Nevis"
+   ],
+   "wikipedia": {
+    "title": "Basseterre",
+    "revid": 1383629274
+   }
+  },
+  {
+   "key": "CN-beijing",
+   "names": {
+    "capital": "Beijing"
+   },
+   "aliases": {
+    "capital": [
+     "peking"
+    ]
+   },
+   "values": {
+    "lat": 39.9067,
+    "lon": 116.3975
+   },
+   "tags": [
+    "country:CN",
+    "un"
+   ],
+   "countries": [
+    "China"
+   ],
+   "wikipedia": {
+    "title": "Beijing",
+    "revid": 1389061034
+   }
+  },
+  {
+   "key": "LB-beirut",
+   "names": {
+    "capital": "Beirut"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 33.8981,
+    "lon": 35.5058
+   },
+   "tags": [
+    "country:LB",
+    "un"
+   ],
+   "countries": [
+    "Lebanon"
+   ],
+   "wikipedia": {
+    "title": "Beirut",
+    "revid": 1387846372
+   }
+  },
+  {
+   "key": "RS-belgrade",
+   "names": {
+    "capital": "Belgrade"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 44.8178,
+    "lon": 20.4569
+   },
+   "tags": [
+    "country:RS",
+    "un"
+   ],
+   "countries": [
+    "Serbia"
+   ],
+   "wikipedia": {
+    "title": "Belgrade",
+    "revid": 1388669387
+   }
+  },
+  {
+   "key": "BZ-belmopan",
+   "names": {
+    "capital": "Belmopan"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 17.2522,
+    "lon": -88.7639
+   },
+   "tags": [
+    "country:BZ",
+    "un"
+   ],
+   "countries": [
+    "Belize"
+   ],
+   "wikipedia": {
+    "title": "Belmopan",
+    "revid": 1380351540
+   }
+  },
+  {
+   "key": "DE-berlin",
+   "names": {
+    "capital": "Berlin"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   "tags": [
+    "country:DE",
+    "un"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "wikipedia": {
+    "title": "Berlin",
+    "revid": 1388584169
+   }
+  },
+  {
+   "key": "CH-bern",
+   "names": {
+    "capital": "Bern"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 46.9481,
+    "lon": 7.4475
+   },
+   "tags": [
+    "country:CH",
+    "un"
+   ],
+   "countries": [
+    "Switzerland"
+   ],
+   "wikipedia": {
+    "title": "Bern",
+    "revid": 1388923193
+   }
+  },
+  {
+   "key": "KG-bishkek",
+   "names": {
+    "capital": "Bishkek"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 42.8747,
+    "lon": 74.6122
+   },
+   "tags": [
+    "country:KG",
+    "un"
+   ],
+   "countries": [
+    "Kyrgyzstan"
+   ],
+   "wikipedia": {
+    "title": "Bishkek",
+    "revid": 1388440702
+   }
+  },
+  {
+   "key": "GW-bissau",
+   "names": {
+    "capital": "Bissau"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 11.86,
+    "lon": -15.5833
+   },
+   "tags": [
+    "country:GW",
+    "un"
+   ],
+   "countries": [
+    "Guinea-Bissau"
+   ],
+   "wikipedia": {
+    "title": "Bissau",
+    "revid": 1389025194
+   }
+  },
+  {
+   "key": "ZA-bloemfontein",
+   "names": {
+    "capital": "Bloemfontein"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -29.1167,
+    "lon": 26.2167
+   },
+   "tags": [
+    "country:ZA",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "South Africa"
+   ],
+   "role": "judicial capital",
+   "wikipedia": {
+    "title": "Bloemfontein",
+    "revid": 1387965056
+   }
+  },
+  {
+   "key": "CO-bogota",
+   "names": {
+    "capital": "Bogotá"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 4.7111,
+    "lon": -74.0722
+   },
+   "tags": [
+    "country:CO",
+    "un"
+   ],
+   "countries": [
+    "Colombia"
+   ],
+   "wikipedia": {
+    "title": "Bogotá",
+    "revid": 1389025738
+   }
+  },
+  {
+   "key": "BR-brasilia",
+   "names": {
+    "capital": "Brasília"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -15.7939,
+    "lon": -47.8828
+   },
+   "tags": [
+    "country:BR",
+    "un"
+   ],
+   "countries": [
+    "Brazil"
+   ],
+   "wikipedia": {
+    "title": "Brasília",
+    "revid": 1388707330
+   }
+  },
+  {
+   "key": "SK-bratislava",
+   "names": {
+    "capital": "Bratislava"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 48.1439,
+    "lon": 17.1097
+   },
+   "tags": [
+    "country:SK",
+    "un"
+   ],
+   "countries": [
+    "Slovakia"
+   ],
+   "wikipedia": {
+    "title": "Bratislava",
+    "revid": 1388674617
+   }
+  },
+  {
+   "key": "CG-brazzaville",
+   "names": {
+    "capital": "Brazzaville"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -4.2667,
+    "lon": 15.2667
+   },
+   "tags": [
+    "country:CG",
+    "un"
+   ],
+   "countries": [
+    "Congo"
+   ],
+   "wikipedia": {
+    "title": "Brazzaville",
+    "revid": 1388783163
+   }
+  },
+  {
+   "key": "BB-bridgetown",
+   "names": {
+    "capital": "Bridgetown"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.0969,
+    "lon": -59.6131
+   },
+   "tags": [
+    "country:BB",
+    "un"
+   ],
+   "countries": [
+    "Barbados"
+   ],
+   "wikipedia": {
+    "title": "Bridgetown",
+    "revid": 1375155845
+   }
+  },
+  {
+   "key": "BE-brussels",
+   "names": {
+    "capital": "Brussels"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 50.8467,
+    "lon": 4.3525
+   },
+   "tags": [
+    "country:BE",
+    "un"
+   ],
+   "countries": [
+    "Belgium"
+   ],
+   "wikipedia": {
+    "title": "Brussels",
+    "revid": 1389062738
+   }
+  },
+  {
+   "key": "RO-bucharest",
+   "names": {
+    "capital": "Bucharest"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 44.4325,
+    "lon": 26.1039
+   },
+   "tags": [
+    "country:RO",
+    "un"
+   ],
+   "countries": [
+    "Romania"
+   ],
+   "wikipedia": {
+    "title": "Bucharest",
+    "revid": 1388716319
+   }
+  },
+  {
+   "key": "HU-budapest",
+   "names": {
+    "capital": "Budapest"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 47.4925,
+    "lon": 19.0514
+   },
+   "tags": [
+    "country:HU",
+    "un"
+   ],
+   "countries": [
+    "Hungary"
+   ],
+   "wikipedia": {
+    "title": "Budapest",
+    "revid": 1388669431
+   }
+  },
+  {
+   "key": "AR-buenos-aires",
+   "names": {
+    "capital": "Buenos Aires"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -34.6039,
+    "lon": -58.3814
+   },
+   "tags": [
+    "country:AR",
+    "un"
+   ],
+   "countries": [
+    "Argentina"
+   ],
+   "wikipedia": {
+    "title": "Buenos Aires",
+    "revid": 1389096911
+   }
+  },
+  {
+   "key": "EG-cairo",
+   "names": {
+    "capital": "Cairo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 30.0444,
+    "lon": 31.2358
+   },
+   "tags": [
+    "country:EG",
+    "un"
+   ],
+   "countries": [
+    "Egypt"
+   ],
+   "wikipedia": {
+    "title": "Cairo",
+    "revid": 1387914776
+   }
+  },
+  {
+   "key": "AU-canberra",
+   "names": {
+    "capital": "Canberra"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -35.2931,
+    "lon": 149.1269
+   },
+   "tags": [
+    "country:AU",
+    "un"
+   ],
+   "countries": [
+    "Australia"
+   ],
+   "wikipedia": {
+    "title": "Canberra",
+    "revid": 1388229355
+   }
+  },
+  {
+   "key": "ZA-cape-town",
+   "names": {
+    "capital": "Cape Town"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -33.9253,
+    "lon": 18.4239
+   },
+   "tags": [
+    "country:ZA",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "South Africa"
+   ],
+   "role": "legislative capital",
+   "wikipedia": {
+    "title": "Cape Town",
+    "revid": 1388680528
+   }
+  },
+  {
+   "key": "VE-caracas",
+   "names": {
+    "capital": "Caracas"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 10.5061,
+    "lon": -66.9144
+   },
+   "tags": [
+    "country:VE",
+    "un"
+   ],
+   "countries": [
+    "Venezuela"
+   ],
+   "wikipedia": {
+    "title": "Caracas",
+    "revid": 1388587471
+   }
+  },
+  {
+   "key": "LC-castries",
+   "names": {
+    "capital": "Castries"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.0108,
+    "lon": -60.9894
+   },
+   "tags": [
+    "country:LC",
+    "un"
+   ],
+   "countries": [
+    "Saint Lucia"
+   ],
+   "wikipedia": {
+    "title": "Castries",
+    "revid": 1375332329
+   }
+  },
+  {
+   "key": "ME-cetinje",
+   "names": {
+    "capital": "Cetinje"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 42.3894,
+    "lon": 18.9247
+   },
+   "tags": [
+    "country:ME",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Montenegro"
+   ],
+   "role": "Old Royal Capital",
+   "wikipedia": {
+    "title": "Cetinje",
+    "revid": 1382646798
+   }
+  },
+  {
+   "key": "MD-chisinau",
+   "names": {
+    "capital": "Chișinău"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 47.0228,
+    "lon": 28.8353
+   },
+   "tags": [
+    "country:MD",
+    "un"
+   ],
+   "countries": [
+    "Moldova"
+   ],
+   "wikipedia": {
+    "title": "Chișinău",
+    "revid": 1386615506
+   }
+  },
+  {
+   "key": "LK-colombo",
+   "names": {
+    "capital": "Colombo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.9344,
+    "lon": 79.8428
+   },
+   "tags": [
+    "country:LK",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Sri Lanka"
+   ],
+   "role": "executive and judicial capital",
+   "wikipedia": {
+    "title": "Colombo",
+    "revid": 1388841592
+   }
+  },
+  {
+   "key": "GN-conakry",
+   "names": {
+    "capital": "Conakry"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 9.5092,
+    "lon": -13.7122
+   },
+   "tags": [
+    "country:GN",
+    "un"
+   ],
+   "countries": [
+    "Guinea"
+   ],
+   "wikipedia": {
+    "title": "Conakry",
+    "revid": 1387485019
+   }
+  },
+  {
+   "key": "DK-copenhagen",
+   "names": {
+    "capital": "Copenhagen"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 55.6761,
+    "lon": 12.5683
+   },
+   "tags": [
+    "country:DK",
+    "un"
+   ],
+   "countries": [
+    "Denmark"
+   ],
+   "wikipedia": {
+    "title": "Copenhagen",
+    "revid": 1388911554
+   }
+  },
+  {
+   "key": "BJ-cotonou",
+   "names": {
+    "capital": "Cotonou"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.3667,
+    "lon": 2.4333
+   },
+   "tags": [
+    "country:BJ",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Benin"
+   ],
+   "role": "seat of government",
+   "wikipedia": {
+    "title": "Cotonou",
+    "revid": 1382673675
+   }
+  },
+  {
+   "key": "SN-dakar",
+   "names": {
+    "capital": "Dakar"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.6928,
+    "lon": -17.4467
+   },
+   "tags": [
+    "country:SN",
+    "un"
+   ],
+   "countries": [
+    "Senegal"
+   ],
+   "wikipedia": {
+    "title": "Dakar",
+    "revid": 1385580158
+   }
+  },
+  {
+   "key": "SY-damascus",
+   "names": {
+    "capital": "Damascus"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 33.5131,
+    "lon": 36.3094
+   },
+   "tags": [
+    "country:SY",
+    "un"
+   ],
+   "countries": [
+    "Syria"
+   ],
+   "wikipedia": {
+    "title": "Damascus",
+    "revid": 1386787404
+   }
+  },
+  {
+   "key": "BD-dhaka",
+   "names": {
+    "capital": "Dhaka"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 23.7644,
+    "lon": 90.3889
+   },
+   "tags": [
+    "country:BD",
+    "un"
+   ],
+   "countries": [
+    "Bangladesh"
+   ],
+   "wikipedia": {
+    "title": "Dhaka",
+    "revid": 1389072004
+   }
+  },
+  {
+   "key": "TL-dili",
+   "names": {
+    "capital": "Dili"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -8.5536,
+    "lon": 125.5783
+   },
+   "tags": [
+    "country:TL",
+    "un"
+   ],
+   "countries": [
+    "Timor-Leste"
+   ],
+   "wikipedia": {
+    "title": "Dili",
+    "revid": 1381709153
+   }
+  },
+  {
+   "key": "DJ-djibouti",
+   "names": {
+    "capital": "Djibouti"
+   },
+   "aliases": {
+    "capital": [
+     "djibouti city"
+    ]
+   },
+   "values": {
+    "lat": 11.5944,
+    "lon": 43.1481
+   },
+   "tags": [
+    "country:DJ",
+    "un"
+   ],
+   "countries": [
+    "Djibouti"
+   ],
+   "wikipedia": {
+    "title": "Djibouti City",
+    "revid": 1388669529
+   }
+  },
+  {
+   "key": "TZ-dodoma",
+   "names": {
+    "capital": "Dodoma"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -6.1731,
+    "lon": 35.7419
+   },
+   "tags": [
+    "country:TZ",
+    "un"
+   ],
+   "countries": [
+    "Tanzania"
+   ],
+   "wikipedia": {
+    "title": "Dodoma",
+    "revid": 1382097229
+   }
+  },
+  {
+   "key": "QA-doha",
+   "names": {
+    "capital": "Doha"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 25.2867,
+    "lon": 51.5333
+   },
+   "tags": [
+    "country:QA",
+    "un"
+   ],
+   "countries": [
+    "Qatar"
+   ],
+   "wikipedia": {
+    "title": "Doha",
+    "revid": 1389118080
+   }
+  },
+  {
+   "key": "IE-dublin",
+   "names": {
+    "capital": "Dublin"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 53.35,
+    "lon": -6.2603
+   },
+   "tags": [
+    "country:IE",
+    "un"
+   ],
+   "countries": [
+    "Ireland"
+   ],
+   "wikipedia": {
+    "title": "Dublin",
+    "revid": 1388071957
+   }
+  },
+  {
+   "key": "TJ-dushanbe",
+   "names": {
+    "capital": "Dushanbe"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 38.5367,
+    "lon": 68.78
+   },
+   "tags": [
+    "country:TJ",
+    "un"
+   ],
+   "countries": [
+    "Tajikistan"
+   ],
+   "wikipedia": {
+    "title": "Dushanbe",
+    "revid": 1388377215
+   }
+  },
+  {
+   "key": "SL-freetown",
+   "names": {
+    "capital": "Freetown"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 8.4872,
+    "lon": -13.2356
+   },
+   "tags": [
+    "country:SL",
+    "un"
+   ],
+   "countries": [
+    "Sierra Leone"
+   ],
+   "wikipedia": {
+    "title": "Freetown",
+    "revid": 1375881140
+   }
+  },
+  {
+   "key": "TV-funafuti",
+   "names": {
+    "capital": "Funafuti"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -8.5167,
+    "lon": 179.2
+   },
+   "tags": [
+    "country:TV",
+    "un"
+   ],
+   "countries": [
+    "Tuvalu"
+   ],
+   "wikipedia": {
+    "title": "Funafuti",
+    "revid": 1378967182
+   }
+  },
+  {
+   "key": "BW-gaborone",
+   "names": {
+    "capital": "Gaborone"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -24.6581,
+    "lon": 25.9122
+   },
+   "tags": [
+    "country:BW",
+    "un"
+   ],
+   "countries": [
+    "Botswana"
+   ],
+   "wikipedia": {
+    "title": "Gaborone",
+    "revid": 1387826140
+   }
+  },
+  {
+   "key": "GY-georgetown",
+   "names": {
+    "capital": "Georgetown"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.8011,
+    "lon": -58.155
+   },
+   "tags": [
+    "country:GY",
+    "un"
+   ],
+   "countries": [
+    "Guyana"
+   ],
+   "wikipedia": {
+    "title": "Georgetown, Guyana",
+    "revid": 1388669643
+   }
+  },
+  {
+   "key": "BI-gitega",
+   "names": {
+    "capital": "Gitega"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -3.4283,
+    "lon": 29.925
+   },
+   "tags": [
+    "country:BI",
+    "un"
+   ],
+   "countries": [
+    "Burundi"
+   ],
+   "wikipedia": {
+    "title": "Gitega",
+    "revid": 1385080287
+   }
+  },
+  {
+   "key": "GT-guatemala-city",
+   "names": {
+    "capital": "Guatemala City"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.6417,
+    "lon": -90.5133
+   },
+   "tags": [
+    "country:GT",
+    "un"
+   ],
+   "countries": [
+    "Guatemala"
+   ],
+   "wikipedia": {
+    "title": "Guatemala City",
+    "revid": 1388677259
+   }
+  },
+  {
+   "key": "VN-hanoi",
+   "names": {
+    "capital": "Hanoi"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 21,
+    "lon": 105.85
+   },
+   "tags": [
+    "country:VN",
+    "un"
+   ],
+   "countries": [
+    "Vietnam"
+   ],
+   "wikipedia": {
+    "title": "Hanoi",
+    "revid": 1388975606
+   }
+  },
+  {
+   "key": "ZW-harare",
+   "names": {
+    "capital": "Harare"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -17.8292,
+    "lon": 31.0522
+   },
+   "tags": [
+    "country:ZW",
+    "un"
+   ],
+   "countries": [
+    "Zimbabwe"
+   ],
+   "wikipedia": {
+    "title": "Harare",
+    "revid": 1388788420
+   }
+  },
+  {
+   "key": "CU-havana",
+   "names": {
+    "capital": "Havana"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 23.1367,
+    "lon": -82.3589
+   },
+   "tags": [
+    "country:CU",
+    "un"
+   ],
+   "countries": [
+    "Cuba"
+   ],
+   "wikipedia": {
+    "title": "Havana",
+    "revid": 1384821487
+   }
+  },
+  {
+   "key": "FI-helsinki",
+   "names": {
+    "capital": "Helsinki"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 60.1708,
+    "lon": 24.9375
+   },
+   "tags": [
+    "country:FI",
+    "un"
+   ],
+   "countries": [
+    "Finland"
+   ],
+   "wikipedia": {
+    "title": "Helsinki",
+    "revid": 1386945988
+   }
+  },
+  {
+   "key": "SB-honiara",
+   "names": {
+    "capital": "Honiara"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -9.4319,
+    "lon": 159.9556
+   },
+   "tags": [
+    "country:SB",
+    "un"
+   ],
+   "countries": [
+    "Solomon Islands"
+   ],
+   "wikipedia": {
+    "title": "Honiara",
+    "revid": 1388029862
+   }
+  },
+  {
+   "key": "PK-islamabad",
+   "names": {
+    "capital": "Islamabad"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 33.6931,
+    "lon": 73.0639
+   },
+   "tags": [
+    "country:PK",
+    "un"
+   ],
+   "countries": [
+    "Pakistan"
+   ],
+   "wikipedia": {
+    "title": "Islamabad",
+    "revid": 1388482576
+   }
+  },
+  {
+   "key": "ID-jakarta",
+   "names": {
+    "capital": "Jakarta"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -6.18,
+    "lon": 106.83
+   },
+   "tags": [
+    "country:ID",
+    "un"
+   ],
+   "countries": [
+    "Indonesia"
+   ],
+   "wikipedia": {
+    "title": "Jakarta",
+    "revid": 1388823382
+   }
+  },
+  {
+   "key": "IL-PS-jerusalem",
+   "names": {
+    "capital": "Jerusalem"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 31.7789,
+    "lon": 35.2256
+   },
+   "tags": [
+    "country:IL",
+    "country:PS",
+    "un",
+    "observer",
+    "multi-capital"
+   ],
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "role": "proclaimed capital (limited recognition)",
+   "wikipedia": {
+    "title": "Jerusalem",
+    "revid": 1388634546
+   }
+  },
+  {
+   "key": "SS-juba",
+   "names": {
+    "capital": "Juba"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 4.8539,
+    "lon": 31.5825
+   },
+   "tags": [
+    "country:SS",
+    "un"
+   ],
+   "countries": [
+    "South Sudan"
+   ],
+   "wikipedia": {
+    "title": "Juba",
+    "revid": 1388679145
+   }
+  },
+  {
+   "key": "AF-kabul",
+   "names": {
+    "capital": "Kabul"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 34.5253,
+    "lon": 69.1783
+   },
+   "tags": [
+    "country:AF",
+    "un"
+   ],
+   "countries": [
+    "Afghanistan"
+   ],
+   "wikipedia": {
+    "title": "Kabul",
+    "revid": 1388269223
+   }
+  },
+  {
+   "key": "UG-kampala",
+   "names": {
+    "capital": "Kampala"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 0.3136,
+    "lon": 32.5811
+   },
+   "tags": [
+    "country:UG",
+    "un"
+   ],
+   "countries": [
+    "Uganda"
+   ],
+   "wikipedia": {
+    "title": "Kampala",
+    "revid": 1387166202
+   }
+  },
+  {
+   "key": "NP-kathmandu",
+   "names": {
+    "capital": "Kathmandu"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 27.71,
+    "lon": 85.32
+   },
+   "tags": [
+    "country:NP",
+    "un"
+   ],
+   "countries": [
+    "Nepal"
+   ],
+   "wikipedia": {
+    "title": "Kathmandu",
+    "revid": 1388926460
+   }
+  },
+  {
+   "key": "SD-khartoum",
+   "names": {
+    "capital": "Khartoum"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 15.6,
+    "lon": 32.5
+   },
+   "tags": [
+    "country:SD",
+    "un"
+   ],
+   "countries": [
+    "Sudan"
+   ],
+   "wikipedia": {
+    "title": "Khartoum",
+    "revid": 1384637192
+   }
+  },
+  {
+   "key": "RW-kigali",
+   "names": {
+    "capital": "Kigali"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -1.9525,
+    "lon": 30.115
+   },
+   "tags": [
+    "country:RW",
+    "un"
+   ],
+   "countries": [
+    "Rwanda"
+   ],
+   "wikipedia": {
+    "title": "Kigali",
+    "revid": 1387964892
+   }
+  },
+  {
+   "key": "JM-kingston",
+   "names": {
+    "capital": "Kingston"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 17.9714,
+    "lon": -76.7931
+   },
+   "tags": [
+    "country:JM",
+    "un"
+   ],
+   "countries": [
+    "Jamaica"
+   ],
+   "wikipedia": {
+    "title": "Kingston, Jamaica",
+    "revid": 1388669815
+   }
+  },
+  {
+   "key": "VC-kingstown",
+   "names": {
+    "capital": "Kingstown"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.1578,
+    "lon": -61.225
+   },
+   "tags": [
+    "country:VC",
+    "un"
+   ],
+   "countries": [
+    "Saint Vincent and the Grenadines"
+   ],
+   "wikipedia": {
+    "title": "Kingstown",
+    "revid": 1380110911
+   }
+  },
+  {
+   "key": "CD-kinshasa",
+   "names": {
+    "capital": "Kinshasa"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -4.3219,
+    "lon": 15.3119
+   },
+   "tags": [
+    "country:CD",
+    "un"
+   ],
+   "countries": [
+    "DR Congo"
+   ],
+   "wikipedia": {
+    "title": "Kinshasa",
+    "revid": 1388939496
+   }
+  },
+  {
+   "key": "MY-kuala-lumpur",
+   "names": {
+    "capital": "Kuala Lumpur"
+   },
+   "aliases": {
+    "capital": [
+     "kl"
+    ]
+   },
+   "values": {
+    "lat": 3.1478,
+    "lon": 101.6953
+   },
+   "tags": [
+    "country:MY",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Malaysia"
+   ],
+   "role": "official capital",
+   "wikipedia": {
+    "title": "Kuala Lumpur",
+    "revid": 1389066562
+   }
+  },
+  {
+   "key": "KW-kuwait-city",
+   "names": {
+    "capital": "Kuwait City"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 29.3697,
+    "lon": 47.9783
+   },
+   "tags": [
+    "country:KW",
+    "un"
+   ],
+   "countries": [
+    "Kuwait"
+   ],
+   "wikipedia": {
+    "title": "Kuwait City",
+    "revid": 1386220280
+   }
+  },
+  {
+   "key": "UA-kyiv",
+   "names": {
+    "capital": "Kyiv"
+   },
+   "aliases": {
+    "capital": [
+     "kiev"
+    ]
+   },
+   "values": {
+    "lat": 50.45,
+    "lon": 30.5233
+   },
+   "tags": [
+    "country:UA",
+    "un"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "wikipedia": {
+    "title": "Kyiv",
+    "revid": 1384972107
+   }
+  },
+  {
+   "key": "BO-la-paz",
+   "names": {
+    "capital": "La Paz"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -16.4958,
+    "lon": -68.1333
+   },
+   "tags": [
+    "country:BO",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Bolivia"
+   ],
+   "role": "seat of government",
+   "wikipedia": {
+    "title": "La Paz",
+    "revid": 1382540631
+   }
+  },
+  {
+   "key": "GA-libreville",
+   "names": {
+    "capital": "Libreville"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 0.4078,
+    "lon": 9.4403
+   },
+   "tags": [
+    "country:GA",
+    "un"
+   ],
+   "countries": [
+    "Gabon"
+   ],
+   "wikipedia": {
+    "title": "Libreville",
+    "revid": 1387202430
+   }
+  },
+  {
+   "key": "MW-lilongwe",
+   "names": {
+    "capital": "Lilongwe"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -13.9864,
+    "lon": 33.7681
+   },
+   "tags": [
+    "country:MW",
+    "un"
+   ],
+   "countries": [
+    "Malawi"
+   ],
+   "wikipedia": {
+    "title": "Lilongwe",
+    "revid": 1386034887
+   }
+  },
+  {
+   "key": "PE-lima",
+   "names": {
+    "capital": "Lima"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -12.06,
+    "lon": -77.0375
+   },
+   "tags": [
+    "country:PE",
+    "un"
+   ],
+   "countries": [
+    "Peru"
+   ],
+   "wikipedia": {
+    "title": "Lima",
+    "revid": 1389039981
+   }
+  },
+  {
+   "key": "PT-lisbon",
+   "names": {
+    "capital": "Lisbon"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 38.7253,
+    "lon": -9.15
+   },
+   "tags": [
+    "country:PT",
+    "un"
+   ],
+   "countries": [
+    "Portugal"
+   ],
+   "wikipedia": {
+    "title": "Lisbon",
+    "revid": 1388646877
+   }
+  },
+  {
+   "key": "SI-ljubljana",
+   "names": {
+    "capital": "Ljubljana"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 46.0514,
+    "lon": 14.5061
+   },
+   "tags": [
+    "country:SI",
+    "un"
+   ],
+   "countries": [
+    "Slovenia"
+   ],
+   "wikipedia": {
+    "title": "Ljubljana",
+    "revid": 1389017483
+   }
+  },
+  {
+   "key": "SZ-lobamba",
+   "names": {
+    "capital": "Lobamba"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -26.4464,
+    "lon": 31.2017
+   },
+   "tags": [
+    "country:SZ",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Eswatini"
+   ],
+   "role": "legislative and royal capital",
+   "wikipedia": {
+    "title": "Lobamba",
+    "revid": 1381939751
+   }
+  },
+  {
+   "key": "TG-lome",
+   "names": {
+    "capital": "Lomé"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.1308,
+    "lon": 1.2153
+   },
+   "tags": [
+    "country:TG",
+    "un"
+   ],
+   "countries": [
+    "Togo"
+   ],
+   "wikipedia": {
+    "title": "Lomé",
+    "revid": 1384322533
+   }
+  },
+  {
+   "key": "GB-london",
+   "names": {
+    "capital": "London"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 51.5072,
+    "lon": -0.1275
+   },
+   "tags": [
+    "country:GB",
+    "un"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "wikipedia": {
+    "title": "London",
+    "revid": 1389000857
+   }
+  },
+  {
+   "key": "AO-luanda",
+   "names": {
+    "capital": "Luanda"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -8.8272,
+    "lon": 13.2439
+   },
+   "tags": [
+    "country:AO",
+    "un"
+   ],
+   "countries": [
+    "Angola"
+   ],
+   "wikipedia": {
+    "title": "Luanda",
+    "revid": 1387882809
+   }
+  },
+  {
+   "key": "ZM-lusaka",
+   "names": {
+    "capital": "Lusaka"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -15.4167,
+    "lon": 28.2833
+   },
+   "tags": [
+    "country:ZM",
+    "un"
+   ],
+   "countries": [
+    "Zambia"
+   ],
+   "wikipedia": {
+    "title": "Lusaka",
+    "revid": 1388183552
+   }
+  },
+  {
+   "key": "LU-luxembourg-city",
+   "names": {
+    "capital": "Luxembourg City"
+   },
+   "aliases": {
+    "capital": [
+     "luxembourg"
+    ]
+   },
+   "values": {
+    "lat": 49.6114,
+    "lon": 6.13
+   },
+   "tags": [
+    "country:LU",
+    "un"
+   ],
+   "countries": [
+    "Luxembourg"
+   ],
+   "wikipedia": {
+    "title": "Luxembourg City",
+    "revid": 1388685972
+   }
+  },
+  {
+   "key": "ES-madrid",
+   "names": {
+    "capital": "Madrid"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 40.4169,
+    "lon": -3.7033
+   },
+   "tags": [
+    "country:ES",
+    "un"
+   ],
+   "countries": [
+    "Spain"
+   ],
+   "wikipedia": {
+    "title": "Madrid",
+    "revid": 1388459035
+   }
+  },
+  {
+   "key": "MH-majuro",
+   "names": {
+    "capital": "Majuro"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 7.0833,
+    "lon": 171.3833
+   },
+   "tags": [
+    "country:MH",
+    "un"
+   ],
+   "countries": [
+    "Marshall Islands"
+   ],
+   "wikipedia": {
+    "title": "Majuro",
+    "revid": 1389131763
+   }
+  },
+  {
+   "key": "GQ-malabo",
+   "names": {
+    "capital": "Malabo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 3.7456,
+    "lon": 8.7744
+   },
+   "tags": [
+    "country:GQ",
+    "un"
+   ],
+   "countries": [
+    "Equatorial Guinea"
+   ],
+   "wikipedia": {
+    "title": "Malabo",
+    "revid": 1388945648
+   }
+  },
+  {
+   "key": "MV-male",
+   "names": {
+    "capital": "Malé"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 4.1753,
+    "lon": 73.5089
+   },
+   "tags": [
+    "country:MV",
+    "un"
+   ],
+   "countries": [
+    "Maldives"
+   ],
+   "wikipedia": {
+    "title": "Malé",
+    "revid": 1385907452
+   }
+  },
+  {
+   "key": "NI-managua",
+   "names": {
+    "capital": "Managua"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 12.1364,
+    "lon": -86.2514
+   },
+   "tags": [
+    "country:NI",
+    "un"
+   ],
+   "countries": [
+    "Nicaragua"
+   ],
+   "wikipedia": {
+    "title": "Managua",
+    "revid": 1385939180
+   }
+  },
+  {
+   "key": "BH-manama",
+   "names": {
+    "capital": "Manama"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 26.2233,
+    "lon": 50.5875
+   },
+   "tags": [
+    "country:BH",
+    "un"
+   ],
+   "countries": [
+    "Bahrain"
+   ],
+   "wikipedia": {
+    "title": "Manama",
+    "revid": 1388669914
+   }
+  },
+  {
+   "key": "PH-manila",
+   "names": {
+    "capital": "Manila"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.5958,
+    "lon": 120.9772
+   },
+   "tags": [
+    "country:PH",
+    "un"
+   ],
+   "countries": [
+    "Philippines"
+   ],
+   "wikipedia": {
+    "title": "Manila",
+    "revid": 1388649226
+   }
+  },
+  {
+   "key": "MZ-maputo",
+   "names": {
+    "capital": "Maputo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -25.9689,
+    "lon": 32.5733
+   },
+   "tags": [
+    "country:MZ",
+    "un"
+   ],
+   "countries": [
+    "Mozambique"
+   ],
+   "wikipedia": {
+    "title": "Maputo",
+    "revid": 1388800039
+   }
+  },
+  {
+   "key": "LS-maseru",
+   "names": {
+    "capital": "Maseru"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -29.31,
+    "lon": 27.48
+   },
+   "tags": [
+    "country:LS",
+    "un"
+   ],
+   "countries": [
+    "Lesotho"
+   ],
+   "wikipedia": {
+    "title": "Maseru",
+    "revid": 1386507645
+   }
+  },
+  {
+   "key": "SZ-mbabane",
+   "names": {
+    "capital": "Mbabane"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -26.3167,
+    "lon": 31.1333
+   },
+   "tags": [
+    "country:SZ",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Eswatini"
+   ],
+   "role": "executive capital",
+   "wikipedia": {
+    "title": "Mbabane",
+    "revid": 1384423009
+   }
+  },
+  {
+   "key": "MX-mexico-city",
+   "names": {
+    "capital": "Mexico City"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 19.4333,
+    "lon": -99.1333
+   },
+   "tags": [
+    "country:MX",
+    "un"
+   ],
+   "countries": [
+    "Mexico"
+   ],
+   "wikipedia": {
+    "title": "Mexico City",
+    "revid": 1388478423
+   }
+  },
+  {
+   "key": "BY-minsk",
+   "names": {
+    "capital": "Minsk"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 53.9006,
+    "lon": 27.5586
+   },
+   "tags": [
+    "country:BY",
+    "un"
+   ],
+   "countries": [
+    "Belarus"
+   ],
+   "wikipedia": {
+    "title": "Minsk",
+    "revid": 1389090491
+   }
+  },
+  {
+   "key": "SO-mogadishu",
+   "names": {
+    "capital": "Mogadishu"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 2.0392,
+    "lon": 45.3419
+   },
+   "tags": [
+    "country:SO",
+    "un"
+   ],
+   "countries": [
+    "Somalia"
+   ],
+   "wikipedia": {
+    "title": "Mogadishu",
+    "revid": 1388553508
+   }
+  },
+  {
+   "key": "MC-monaco",
+   "names": {
+    "capital": "Monaco"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 43.7311,
+    "lon": 7.42
+   },
+   "tags": [
+    "country:MC",
+    "un"
+   ],
+   "countries": [
+    "Monaco"
+   ],
+   "wikipedia": {
+    "title": "Monaco",
+    "revid": 1389123728
+   }
+  },
+  {
+   "key": "LR-monrovia",
+   "names": {
+    "capital": "Monrovia"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.3133,
+    "lon": -10.8014
+   },
+   "tags": [
+    "country:LR",
+    "un"
+   ],
+   "countries": [
+    "Liberia"
+   ],
+   "wikipedia": {
+    "title": "Monrovia",
+    "revid": 1388913422
+   }
+  },
+  {
+   "key": "UY-montevideo",
+   "names": {
+    "capital": "Montevideo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -34.9056,
+    "lon": -56.1842
+   },
+   "tags": [
+    "country:UY",
+    "un"
+   ],
+   "countries": [
+    "Uruguay"
+   ],
+   "wikipedia": {
+    "title": "Montevideo",
+    "revid": 1388733209
+   }
+  },
+  {
+   "key": "KM-moroni",
+   "names": {
+    "capital": "Moroni"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -11.699,
+    "lon": 43.256
+   },
+   "tags": [
+    "country:KM",
+    "un"
+   ],
+   "countries": [
+    "Comoros"
+   ],
+   "wikipedia": {
+    "title": "Moroni, Comoros",
+    "revid": 1377771433
+   }
+  },
+  {
+   "key": "RU-moscow",
+   "names": {
+    "capital": "Moscow"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 55.7558,
+    "lon": 37.6178
+   },
+   "tags": [
+    "country:RU",
+    "un"
+   ],
+   "countries": [
+    "Russia"
+   ],
+   "wikipedia": {
+    "title": "Moscow",
+    "revid": 1388840386
+   }
+  },
+  {
+   "key": "OM-muscat",
+   "names": {
+    "capital": "Muscat"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 23.5889,
+    "lon": 58.4083
+   },
+   "tags": [
+    "country:OM",
+    "un"
+   ],
+   "countries": [
+    "Oman"
+   ],
+   "wikipedia": {
+    "title": "Muscat",
+    "revid": 1384142684
+   }
+  },
+  {
+   "key": "TD-n-djamena",
+   "names": {
+    "capital": "N'Djamena"
+   },
+   "aliases": {
+    "capital": [
+     "ndjamena"
+    ]
+   },
+   "values": {
+    "lat": 12.1053,
+    "lon": 15.0447
+   },
+   "tags": [
+    "country:TD",
+    "un"
+   ],
+   "countries": [
+    "Chad"
+   ],
+   "wikipedia": {
+    "title": "N'Djamena",
+    "revid": 1384843725
+   }
+  },
+  {
+   "key": "KE-nairobi",
+   "names": {
+    "capital": "Nairobi"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -1.2864,
+    "lon": 36.8172
+   },
+   "tags": [
+    "country:KE",
+    "un"
+   ],
+   "countries": [
+    "Kenya"
+   ],
+   "wikipedia": {
+    "title": "Nairobi",
+    "revid": 1388978729
+   }
+  },
+  {
+   "key": "BS-nassau",
+   "names": {
+    "capital": "Nassau"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 25.0781,
+    "lon": -77.3386
+   },
+   "tags": [
+    "country:BS",
+    "un"
+   ],
+   "countries": [
+    "Bahamas"
+   ],
+   "wikipedia": {
+    "title": "Nassau, Bahamas",
+    "revid": 1388670052
+   }
+  },
+  {
+   "key": "MM-naypyidaw",
+   "names": {
+    "capital": "Naypyidaw"
+   },
+   "aliases": {
+    "capital": [
+     "nay pyi taw",
+     "naypyitaw"
+    ]
+   },
+   "values": {
+    "lat": 19.7475,
+    "lon": 96.115
+   },
+   "tags": [
+    "country:MM",
+    "un"
+   ],
+   "countries": [
+    "Myanmar"
+   ],
+   "wikipedia": {
+    "title": "Naypyidaw",
+    "revid": 1386873938
+   }
+  },
+  {
+   "key": "IN-new-delhi",
+   "names": {
+    "capital": "New Delhi"
+   },
+   "aliases": {
+    "capital": [
+     "delhi"
+    ]
+   },
+   "values": {
+    "lat": 28.6139,
+    "lon": 77.2089
+   },
+   "tags": [
+    "country:IN",
+    "un"
+   ],
+   "countries": [
+    "India"
+   ],
+   "wikipedia": {
+    "title": "New Delhi",
+    "revid": 1388670060
+   }
+  },
+  {
+   "key": "PW-ngerulmud",
+   "names": {
+    "capital": "Ngerulmud"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 7.5006,
+    "lon": 134.6242
+   },
+   "tags": [
+    "country:PW",
+    "un"
+   ],
+   "countries": [
+    "Palau"
+   ],
+   "wikipedia": {
+    "title": "Ngerulmud",
+    "revid": 1381852377
+   }
+  },
+  {
+   "key": "NE-niamey",
+   "names": {
+    "capital": "Niamey"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.5136,
+    "lon": 2.1089
+   },
+   "tags": [
+    "country:NE",
+    "un"
+   ],
+   "countries": [
+    "Niger"
+   ],
+   "wikipedia": {
+    "title": "Niamey",
+    "revid": 1386332049
+   }
+  },
+  {
+   "key": "CY-nicosia",
+   "names": {
+    "capital": "Nicosia"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 35.1725,
+    "lon": 33.365
+   },
+   "tags": [
+    "country:CY",
+    "un"
+   ],
+   "countries": [
+    "Cyprus"
+   ],
+   "wikipedia": {
+    "title": "Nicosia",
+    "revid": 1388670098
+   }
+  },
+  {
+   "key": "MR-nouakchott",
+   "names": {
+    "capital": "Nouakchott"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 18.0853,
+    "lon": -15.9725
+   },
+   "tags": [
+    "country:MR",
+    "un"
+   ],
+   "countries": [
+    "Mauritania"
+   ],
+   "wikipedia": {
+    "title": "Nouakchott",
+    "revid": 1381271266
+   }
+  },
+  {
+   "key": "TO-nuku-alofa",
+   "names": {
+    "capital": "Nuku'alofa"
+   },
+   "aliases": {
+    "capital": [
+     "nukualofa"
+    ]
+   },
+   "values": {
+    "lat": -21.1333,
+    "lon": -175.2
+   },
+   "tags": [
+    "country:TO",
+    "un"
+   ],
+   "countries": [
+    "Tonga"
+   ],
+   "wikipedia": {
+    "title": "Nukuʻalofa",
+    "revid": 1385008054
+   }
+  },
+  {
+   "key": "NO-oslo",
+   "names": {
+    "capital": "Oslo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 59.9133,
+    "lon": 10.7389
+   },
+   "tags": [
+    "country:NO",
+    "un"
+   ],
+   "countries": [
+    "Norway"
+   ],
+   "wikipedia": {
+    "title": "Oslo",
+    "revid": 1388843662
+   }
+  },
+  {
+   "key": "CA-ottawa",
+   "names": {
+    "capital": "Ottawa"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 45.4247,
+    "lon": -75.695
+   },
+   "tags": [
+    "country:CA",
+    "un"
+   ],
+   "countries": [
+    "Canada"
+   ],
+   "wikipedia": {
+    "title": "Ottawa",
+    "revid": 1387791278
+   }
+  },
+  {
+   "key": "BF-ouagadougou",
+   "names": {
+    "capital": "Ouagadougou"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 12.3686,
+    "lon": -1.5275
+   },
+   "tags": [
+    "country:BF",
+    "un"
+   ],
+   "countries": [
+    "Burkina Faso"
+   ],
+   "wikipedia": {
+    "title": "Ouagadougou",
+    "revid": 1385918055
+   }
+  },
+  {
+   "key": "FM-palikir",
+   "names": {
+    "capital": "Palikir"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.9172,
+    "lon": 158.1589
+   },
+   "tags": [
+    "country:FM",
+    "un"
+   ],
+   "countries": [
+    "Micronesia"
+   ],
+   "wikipedia": {
+    "title": "Palikir",
+    "revid": 1373593286
+   }
+  },
+  {
+   "key": "PA-panama-city",
+   "names": {
+    "capital": "Panama City"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 8.9711,
+    "lon": -79.5347
+   },
+   "tags": [
+    "country:PA",
+    "un"
+   ],
+   "countries": [
+    "Panama"
+   ],
+   "wikipedia": {
+    "title": "Panama City",
+    "revid": 1388733393
+   }
+  },
+  {
+   "key": "SR-paramaribo",
+   "names": {
+    "capital": "Paramaribo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 5.8522,
+    "lon": -55.2039
+   },
+   "tags": [
+    "country:SR",
+    "un"
+   ],
+   "countries": [
+    "Suriname"
+   ],
+   "wikipedia": {
+    "title": "Paramaribo",
+    "revid": 1384152541
+   }
+  },
+  {
+   "key": "FR-paris",
+   "names": {
+    "capital": "Paris"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 48.8567,
+    "lon": 2.3522
+   },
+   "tags": [
+    "country:FR",
+    "un"
+   ],
+   "countries": [
+    "France"
+   ],
+   "wikipedia": {
+    "title": "Paris",
+    "revid": 1389027045
+   }
+  },
+  {
+   "key": "KH-phnom-penh",
+   "names": {
+    "capital": "Phnom Penh"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 11.5694,
+    "lon": 104.9211
+   },
+   "tags": [
+    "country:KH",
+    "un"
+   ],
+   "countries": [
+    "Cambodia"
+   ],
+   "wikipedia": {
+    "title": "Phnom Penh",
+    "revid": 1389061947
+   }
+  },
+  {
+   "key": "ME-podgorica",
+   "names": {
+    "capital": "Podgorica"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 42.4414,
+    "lon": 19.2628
+   },
+   "tags": [
+    "country:ME",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Montenegro"
+   ],
+   "role": "capital",
+   "wikipedia": {
+    "title": "Podgorica",
+    "revid": 1385302640
+   }
+  },
+  {
+   "key": "MU-port-louis",
+   "names": {
+    "capital": "Port Louis"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -20.1644,
+    "lon": 57.5042
+   },
+   "tags": [
+    "country:MU",
+    "un"
+   ],
+   "countries": [
+    "Mauritius"
+   ],
+   "wikipedia": {
+    "title": "Port Louis",
+    "revid": 1388696250
+   }
+  },
+  {
+   "key": "PG-port-moresby",
+   "names": {
+    "capital": "Port Moresby"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -9.4789,
+    "lon": 147.1494
+   },
+   "tags": [
+    "country:PG",
+    "un"
+   ],
+   "countries": [
+    "Papua New Guinea"
+   ],
+   "wikipedia": {
+    "title": "Port Moresby",
+    "revid": 1388944668
+   }
+  },
+  {
+   "key": "TT-port-of-spain",
+   "names": {
+    "capital": "Port of Spain"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 10.6667,
+    "lon": -61.5167
+   },
+   "tags": [
+    "country:TT",
+    "un"
+   ],
+   "countries": [
+    "Trinidad and Tobago"
+   ],
+   "wikipedia": {
+    "title": "Port of Spain",
+    "revid": 1383999435
+   }
+  },
+  {
+   "key": "VU-port-vila",
+   "names": {
+    "capital": "Port Vila"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -17.7333,
+    "lon": 168.3167
+   },
+   "tags": [
+    "country:VU",
+    "un"
+   ],
+   "countries": [
+    "Vanuatu"
+   ],
+   "wikipedia": {
+    "title": "Port Vila",
+    "revid": 1386307252
+   }
+  },
+  {
+   "key": "HT-port-au-prince",
+   "names": {
+    "capital": "Port-au-Prince"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 18.5364,
+    "lon": -72.3464
+   },
+   "tags": [
+    "country:HT",
+    "un"
+   ],
+   "countries": [
+    "Haiti"
+   ],
+   "wikipedia": {
+    "title": "Port-au-Prince",
+    "revid": 1387486649
+   }
+  },
+  {
+   "key": "BJ-porto-novo",
+   "names": {
+    "capital": "Porto-Novo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.4972,
+    "lon": 2.605
+   },
+   "tags": [
+    "country:BJ",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Benin"
+   ],
+   "role": "official capital",
+   "wikipedia": {
+    "title": "Porto-Novo",
+    "revid": 1383284487
+   }
+  },
+  {
+   "key": "CZ-prague",
+   "names": {
+    "capital": "Prague"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 50.0875,
+    "lon": 14.4214
+   },
+   "tags": [
+    "country:CZ",
+    "un"
+   ],
+   "countries": [
+    "Czechia"
+   ],
+   "wikipedia": {
+    "title": "Prague",
+    "revid": 1388963354
+   }
+  },
+  {
+   "key": "CV-praia",
+   "names": {
+    "capital": "Praia"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.918,
+    "lon": -23.509
+   },
+   "tags": [
+    "country:CV",
+    "un"
+   ],
+   "countries": [
+    "Cabo Verde"
+   ],
+   "wikipedia": {
+    "title": "Praia",
+    "revid": 1382731411
+   }
+  },
+  {
+   "key": "ZA-pretoria",
+   "names": {
+    "capital": "Pretoria"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -25.7461,
+    "lon": 28.1881
+   },
+   "tags": [
+    "country:ZA",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "South Africa"
+   ],
+   "role": "executive capital",
+   "wikipedia": {
+    "title": "Pretoria",
+    "revid": 1388334296
+   }
+  },
+  {
+   "key": "MY-putrajaya",
+   "names": {
+    "capital": "Putrajaya"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 2.93,
+    "lon": 101.69
+   },
+   "tags": [
+    "country:MY",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Malaysia"
+   ],
+   "role": "administrative capital",
+   "wikipedia": {
+    "title": "Putrajaya",
+    "revid": 1387173748
+   }
+  },
+  {
+   "key": "KP-pyongyang",
+   "names": {
+    "capital": "Pyongyang"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 39.0167,
+    "lon": 125.7475
+   },
+   "tags": [
+    "country:KP",
+    "un"
+   ],
+   "countries": [
+    "North Korea"
+   ],
+   "wikipedia": {
+    "title": "Pyongyang",
+    "revid": 1388922868
+   }
+  },
+  {
+   "key": "EC-quito",
+   "names": {
+    "capital": "Quito"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -0.22,
+    "lon": -78.5125
+   },
+   "tags": [
+    "country:EC",
+    "un"
+   ],
+   "countries": [
+    "Ecuador"
+   ],
+   "wikipedia": {
+    "title": "Quito",
+    "revid": 1388776016
+   }
+  },
+  {
+   "key": "MA-rabat",
+   "names": {
+    "capital": "Rabat"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 34.0211,
+    "lon": -6.8414
+   },
+   "tags": [
+    "country:MA",
+    "un"
+   ],
+   "countries": [
+    "Morocco"
+   ],
+   "wikipedia": {
+    "title": "Rabat",
+    "revid": 1388888752
+   }
+  },
+  {
+   "key": "IS-reykjavik",
+   "names": {
+    "capital": "Reykjavík"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 64.1458,
+    "lon": -21.9425
+   },
+   "tags": [
+    "country:IS",
+    "un"
+   ],
+   "countries": [
+    "Iceland"
+   ],
+   "wikipedia": {
+    "title": "Reykjavík",
+    "revid": 1388607482
+   }
+  },
+  {
+   "key": "LV-riga",
+   "names": {
+    "capital": "Riga"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 56.9489,
+    "lon": 24.1064
+   },
+   "tags": [
+    "country:LV",
+    "un"
+   ],
+   "countries": [
+    "Latvia"
+   ],
+   "wikipedia": {
+    "title": "Riga",
+    "revid": 1388670213
+   }
+  },
+  {
+   "key": "SA-riyadh",
+   "names": {
+    "capital": "Riyadh"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 24.6383,
+    "lon": 46.715
+   },
+   "tags": [
+    "country:SA",
+    "un"
+   ],
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "wikipedia": {
+    "title": "Riyadh",
+    "revid": 1385440848
+   }
+  },
+  {
+   "key": "IT-rome",
+   "names": {
+    "capital": "Rome"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 41.8933,
+    "lon": 12.4828
+   },
+   "tags": [
+    "country:IT",
+    "un"
+   ],
+   "countries": [
+    "Italy"
+   ],
+   "wikipedia": {
+    "title": "Rome",
+    "revid": 1389003787
+   }
+  },
+  {
+   "key": "DM-roseau",
+   "names": {
+    "capital": "Roseau"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 15.3014,
+    "lon": -61.3883
+   },
+   "tags": [
+    "country:DM",
+    "un"
+   ],
+   "countries": [
+    "Dominica"
+   ],
+   "wikipedia": {
+    "title": "Roseau",
+    "revid": 1386451806
+   }
+  },
+  {
+   "key": "CR-san-jose",
+   "names": {
+    "capital": "San José"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 9.9325,
+    "lon": -84.08
+   },
+   "tags": [
+    "country:CR",
+    "un"
+   ],
+   "countries": [
+    "Costa Rica"
+   ],
+   "wikipedia": {
+    "title": "San José, Costa Rica",
+    "revid": 1388568261
+   }
+  },
+  {
+   "key": "SM-san-marino",
+   "names": {
+    "capital": "San Marino"
+   },
+   "aliases": {
+    "capital": [
+     "city of san marino"
+    ]
+   },
+   "values": {
+    "lat": 43.9346,
+    "lon": 12.4473
+   },
+   "tags": [
+    "country:SM",
+    "un"
+   ],
+   "countries": [
+    "San Marino"
+   ],
+   "wikipedia": {
+    "title": "City of San Marino",
+    "revid": 1380921401
+   }
+  },
+  {
+   "key": "SV-san-salvador",
+   "names": {
+    "capital": "San Salvador"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 13.6989,
+    "lon": -89.1914
+   },
+   "tags": [
+    "country:SV",
+    "un"
+   ],
+   "countries": [
+    "El Salvador"
+   ],
+   "wikipedia": {
+    "title": "San Salvador",
+    "revid": 1388355305
+   }
+  },
+  {
+   "key": "YE-sanaa",
+   "names": {
+    "capital": "Sanaa"
+   },
+   "aliases": {
+    "capital": [
+     "sana'a"
+    ]
+   },
+   "values": {
+    "lat": 15.3483,
+    "lon": 44.2064
+   },
+   "tags": [
+    "country:YE",
+    "un"
+   ],
+   "countries": [
+    "Yemen"
+   ],
+   "wikipedia": {
+    "title": "Sanaa",
+    "revid": 1388024397
+   }
+  },
+  {
+   "key": "CL-santiago",
+   "names": {
+    "capital": "Santiago"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -33.4375,
+    "lon": -70.65
+   },
+   "tags": [
+    "country:CL",
+    "un"
+   ],
+   "countries": [
+    "Chile"
+   ],
+   "wikipedia": {
+    "title": "Santiago",
+    "revid": 1388748361
+   }
+  },
+  {
+   "key": "DO-santo-domingo",
+   "names": {
+    "capital": "Santo Domingo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 18.4625,
+    "lon": -69.9361
+   },
+   "tags": [
+    "country:DO",
+    "un"
+   ],
+   "countries": [
+    "Dominican Republic"
+   ],
+   "wikipedia": {
+    "title": "Santo Domingo",
+    "revid": 1389096656
+   }
+  },
+  {
+   "key": "ST-sao-tome",
+   "names": {
+    "capital": "São Tomé"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 0.3375,
+    "lon": 6.7283
+   },
+   "tags": [
+    "country:ST",
+    "un"
+   ],
+   "countries": [
+    "São Tomé and Príncipe"
+   ],
+   "wikipedia": {
+    "title": "São Tomé",
+    "revid": 1384721350
+   }
+  },
+  {
+   "key": "BA-sarajevo",
+   "names": {
+    "capital": "Sarajevo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 43.8564,
+    "lon": 18.4131
+   },
+   "tags": [
+    "country:BA",
+    "un"
+   ],
+   "countries": [
+    "Bosnia and Herzegovina"
+   ],
+   "wikipedia": {
+    "title": "Sarajevo",
+    "revid": 1389005164
+   }
+  },
+  {
+   "key": "KR-seoul",
+   "names": {
+    "capital": "Seoul"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 37.56,
+    "lon": 126.99
+   },
+   "tags": [
+    "country:KR",
+    "un"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "wikipedia": {
+    "title": "Seoul",
+    "revid": 1387947120
+   }
+  },
+  {
+   "key": "SG-singapore",
+   "names": {
+    "capital": "Singapore"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 1.2833,
+    "lon": 103.8333
+   },
+   "tags": [
+    "country:SG",
+    "un"
+   ],
+   "countries": [
+    "Singapore"
+   ],
+   "wikipedia": {
+    "title": "Singapore",
+    "revid": 1389048049
+   }
+  },
+  {
+   "key": "MK-skopje",
+   "names": {
+    "capital": "Skopje"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 41.9961,
+    "lon": 21.4317
+   },
+   "tags": [
+    "country:MK",
+    "un"
+   ],
+   "countries": [
+    "North Macedonia"
+   ],
+   "wikipedia": {
+    "title": "Skopje",
+    "revid": 1388108715
+   }
+  },
+  {
+   "key": "BG-sofia",
+   "names": {
+    "capital": "Sofia"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 42.7,
+    "lon": 23.33
+   },
+   "tags": [
+    "country:BG",
+    "un"
+   ],
+   "countries": [
+    "Bulgaria"
+   ],
+   "wikipedia": {
+    "title": "Sofia",
+    "revid": 1388670314
+   }
+  },
+  {
+   "key": "LK-sri-jayawardenepura-kotte",
+   "names": {
+    "capital": "Sri Jayawardenepura Kotte"
+   },
+   "aliases": {
+    "capital": [
+     "kotte"
+    ]
+   },
+   "values": {
+    "lat": 6.9108,
+    "lon": 79.8878
+   },
+   "tags": [
+    "country:LK",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Sri Lanka"
+   ],
+   "role": "legislative capital",
+   "wikipedia": {
+    "title": "Sri Jayawardenepura Kotte",
+    "revid": 1376908641
+   }
+  },
+  {
+   "key": "GD-st-george-s",
+   "names": {
+    "capital": "St. George's"
+   },
+   "aliases": {
+    "capital": [
+     "saint georges",
+     "saint george's",
+     "st georges"
+    ]
+   },
+   "values": {
+    "lat": 12.0525,
+    "lon": -61.7531
+   },
+   "tags": [
+    "country:GD",
+    "un"
+   ],
+   "countries": [
+    "Grenada"
+   ],
+   "wikipedia": {
+    "title": "St. George's, Grenada",
+    "revid": 1384457201
+   }
+  },
+  {
+   "key": "AG-st-john-s",
+   "names": {
+    "capital": "St. John's"
+   },
+   "aliases": {
+    "capital": [
+     "saint johns",
+     "saint john's",
+     "st johns"
+    ]
+   },
+   "values": {
+    "lat": 17.1167,
+    "lon": -61.85
+   },
+   "tags": [
+    "country:AG",
+    "un"
+   ],
+   "countries": [
+    "Antigua and Barbuda"
+   ],
+   "wikipedia": {
+    "title": "St. John's, Antigua and Barbuda",
+    "revid": 1384371729
+   }
+  },
+  {
+   "key": "SE-stockholm",
+   "names": {
+    "capital": "Stockholm"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 59.3294,
+    "lon": 18.0686
+   },
+   "tags": [
+    "country:SE",
+    "un"
+   ],
+   "countries": [
+    "Sweden"
+   ],
+   "wikipedia": {
+    "title": "Stockholm",
+    "revid": 1388670325
+   }
+  },
+  {
+   "key": "BO-sucre",
+   "names": {
+    "capital": "Sucre"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -19.0475,
+    "lon": -65.26
+   },
+   "tags": [
+    "country:BO",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Bolivia"
+   ],
+   "role": "constitutional capital",
+   "wikipedia": {
+    "title": "Sucre",
+    "revid": 1389074735
+   }
+  },
+  {
+   "key": "FJ-suva",
+   "names": {
+    "capital": "Suva"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -18.1416,
+    "lon": 178.4419
+   },
+   "tags": [
+    "country:FJ",
+    "un"
+   ],
+   "countries": [
+    "Fiji"
+   ],
+   "wikipedia": {
+    "title": "Suva",
+    "revid": 1380653319
+   }
+  },
+  {
+   "key": "EE-tallinn",
+   "names": {
+    "capital": "Tallinn"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 59.4372,
+    "lon": 24.7453
+   },
+   "tags": [
+    "country:EE",
+    "un"
+   ],
+   "countries": [
+    "Estonia"
+   ],
+   "wikipedia": {
+    "title": "Tallinn",
+    "revid": 1389007263
+   }
+  },
+  {
+   "key": "KI-tarawa",
+   "names": {
+    "capital": "Tarawa"
+   },
+   "aliases": {
+    "capital": [
+     "south tarawa"
+    ]
+   },
+   "values": {
+    "lat": 1.3576,
+    "lon": 173.0504
+   },
+   "tags": [
+    "country:KI",
+    "un"
+   ],
+   "countries": [
+    "Kiribati"
+   ],
+   "wikipedia": {
+    "title": "South Tarawa",
+    "revid": 1376663585
+   }
+  },
+  {
+   "key": "UZ-tashkent",
+   "names": {
+    "capital": "Tashkent"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 41.3111,
+    "lon": 69.2797
+   },
+   "tags": [
+    "country:UZ",
+    "un"
+   ],
+   "countries": [
+    "Uzbekistan"
+   ],
+   "wikipedia": {
+    "title": "Tashkent",
+    "revid": 1388846395
+   }
+  },
+  {
+   "key": "GE-tbilisi",
+   "names": {
+    "capital": "Tbilisi"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 41.7225,
+    "lon": 44.7925
+   },
+   "tags": [
+    "country:GE",
+    "un"
+   ],
+   "countries": [
+    "Georgia"
+   ],
+   "wikipedia": {
+    "title": "Tbilisi",
+    "revid": 1388756520
+   }
+  },
+  {
+   "key": "HN-tegucigalpa",
+   "names": {
+    "capital": "Tegucigalpa"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 14.1058,
+    "lon": -87.2047
+   },
+   "tags": [
+    "country:HN",
+    "un"
+   ],
+   "countries": [
+    "Honduras"
+   ],
+   "wikipedia": {
+    "title": "Tegucigalpa",
+    "revid": 1384639511
+   }
+  },
+  {
+   "key": "IR-tehran",
+   "names": {
+    "capital": "Tehran"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 35.6889,
+    "lon": 51.3897
+   },
+   "tags": [
+    "country:IR",
+    "un"
+   ],
+   "countries": [
+    "Iran"
+   ],
+   "wikipedia": {
+    "title": "Tehran",
+    "revid": 1388670405
+   }
+  },
+  {
+   "key": "NL-the-hague",
+   "names": {
+    "capital": "The Hague"
+   },
+   "aliases": {
+    "capital": [
+     "den haag"
+    ]
+   },
+   "values": {
+    "lat": 52.08,
+    "lon": 4.31
+   },
+   "tags": [
+    "country:NL",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Netherlands"
+   ],
+   "role": "seat of government",
+   "wikipedia": {
+    "title": "The Hague",
+    "revid": 1386689512
+   }
+  },
+  {
+   "key": "BT-thimphu",
+   "names": {
+    "capital": "Thimphu"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 27.4722,
+    "lon": 89.6361
+   },
+   "tags": [
+    "country:BT",
+    "un"
+   ],
+   "countries": [
+    "Bhutan"
+   ],
+   "wikipedia": {
+    "title": "Thimphu",
+    "revid": 1389108522
+   }
+  },
+  {
+   "key": "AL-tirana",
+   "names": {
+    "capital": "Tirana"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 41.3283,
+    "lon": 19.8181
+   },
+   "tags": [
+    "country:AL",
+    "un"
+   ],
+   "countries": [
+    "Albania"
+   ],
+   "wikipedia": {
+    "title": "Tirana",
+    "revid": 1388852049
+   }
+  },
+  {
+   "key": "JP-tokyo",
+   "names": {
+    "capital": "Tokyo"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 35.6897,
+    "lon": 139.6922
+   },
+   "tags": [
+    "country:JP",
+    "un"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "wikipedia": {
+    "title": "Tokyo",
+    "revid": 1389108601
+   }
+  },
+  {
+   "key": "LY-tripoli",
+   "names": {
+    "capital": "Tripoli"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 32.8875,
+    "lon": 13.1875
+   },
+   "tags": [
+    "country:LY",
+    "un"
+   ],
+   "countries": [
+    "Libya"
+   ],
+   "wikipedia": {
+    "title": "Tripoli, Libya",
+    "revid": 1388945563
+   }
+  },
+  {
+   "key": "TN-tunis",
+   "names": {
+    "capital": "Tunis"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 36.8064,
+    "lon": 10.1817
+   },
+   "tags": [
+    "country:TN",
+    "un"
+   ],
+   "countries": [
+    "Tunisia"
+   ],
+   "wikipedia": {
+    "title": "Tunis",
+    "revid": 1388925877
+   }
+  },
+  {
+   "key": "MN-ulaanbaatar",
+   "names": {
+    "capital": "Ulaanbaatar"
+   },
+   "aliases": {
+    "capital": [
+     "ulan bator"
+    ]
+   },
+   "values": {
+    "lat": 47.9219,
+    "lon": 106.9153
+   },
+   "tags": [
+    "country:MN",
+    "un"
+   ],
+   "countries": [
+    "Mongolia"
+   ],
+   "wikipedia": {
+    "title": "Ulaanbaatar",
+    "revid": 1389128818
+   }
+  },
+  {
+   "key": "LI-vaduz",
+   "names": {
+    "capital": "Vaduz"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 47.1406,
+    "lon": 9.5222
+   },
+   "tags": [
+    "country:LI",
+    "un"
+   ],
+   "countries": [
+    "Liechtenstein"
+   ],
+   "wikipedia": {
+    "title": "Vaduz",
+    "revid": 1383007656
+   }
+  },
+  {
+   "key": "MT-valletta",
+   "names": {
+    "capital": "Valletta"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 35.8983,
+    "lon": 14.5125
+   },
+   "tags": [
+    "country:MT",
+    "un"
+   ],
+   "countries": [
+    "Malta"
+   ],
+   "wikipedia": {
+    "title": "Valletta",
+    "revid": 1389061358
+   }
+  },
+  {
+   "key": "VA-vatican-city",
+   "names": {
+    "capital": "Vatican City"
+   },
+   "aliases": {
+    "capital": [
+     "vatican"
+    ]
+   },
+   "values": {
+    "lat": 41.9025,
+    "lon": 12.4525
+   },
+   "tags": [
+    "country:VA",
+    "observer"
+   ],
+   "countries": [
+    "Vatican City"
+   ],
+   "wikipedia": {
+    "title": "Vatican City",
+    "revid": 1388701973
+   }
+  },
+  {
+   "key": "SC-victoria",
+   "names": {
+    "capital": "Victoria"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -4.6231,
+    "lon": 55.4525
+   },
+   "tags": [
+    "country:SC",
+    "un"
+   ],
+   "countries": [
+    "Seychelles"
+   ],
+   "wikipedia": {
+    "title": "Victoria, Seychelles",
+    "revid": 1387348845
+   }
+  },
+  {
+   "key": "AT-vienna",
+   "names": {
+    "capital": "Vienna"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 48.2083,
+    "lon": 16.3725
+   },
+   "tags": [
+    "country:AT",
+    "un"
+   ],
+   "countries": [
+    "Austria"
+   ],
+   "wikipedia": {
+    "title": "Vienna",
+    "revid": 1388769951
+   }
+  },
+  {
+   "key": "LA-vientiane",
+   "names": {
+    "capital": "Vientiane"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 17.98,
+    "lon": 102.63
+   },
+   "tags": [
+    "country:LA",
+    "un"
+   ],
+   "countries": [
+    "Laos"
+   ],
+   "wikipedia": {
+    "title": "Vientiane",
+    "revid": 1388670543
+   }
+  },
+  {
+   "key": "LT-vilnius",
+   "names": {
+    "capital": "Vilnius"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 54.6872,
+    "lon": 25.28
+   },
+   "tags": [
+    "country:LT",
+    "un"
+   ],
+   "countries": [
+    "Lithuania"
+   ],
+   "wikipedia": {
+    "title": "Vilnius",
+    "revid": 1389095528
+   }
+  },
+  {
+   "key": "PL-warsaw",
+   "names": {
+    "capital": "Warsaw"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 52.23,
+    "lon": 21.0111
+   },
+   "tags": [
+    "country:PL",
+    "un"
+   ],
+   "countries": [
+    "Poland"
+   ],
+   "wikipedia": {
+    "title": "Warsaw",
+    "revid": 1388670576
+   }
+  },
+  {
+   "key": "US-washington-d-c",
+   "names": {
+    "capital": "Washington, D.C."
+   },
+   "aliases": {
+    "capital": [
+     "washington",
+     "washington dc"
+    ]
+   },
+   "values": {
+    "lat": 38.9047,
+    "lon": -77.0164
+   },
+   "tags": [
+    "country:US",
+    "un"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "wikipedia": {
+    "title": "Washington, D.C.",
+    "revid": 1389108618
+   }
+  },
+  {
+   "key": "NZ-wellington",
+   "names": {
+    "capital": "Wellington"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -41.2889,
+    "lon": 174.7772
+   },
+   "tags": [
+    "country:NZ",
+    "un"
+   ],
+   "countries": [
+    "New Zealand"
+   ],
+   "wikipedia": {
+    "title": "Wellington",
+    "revid": 1387751868
+   }
+  },
+  {
+   "key": "NA-windhoek",
+   "names": {
+    "capital": "Windhoek"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -22.57,
+    "lon": 17.0836
+   },
+   "tags": [
+    "country:NA",
+    "un"
+   ],
+   "countries": [
+    "Namibia"
+   ],
+   "wikipedia": {
+    "title": "Windhoek",
+    "revid": 1383911632
+   }
+  },
+  {
+   "key": "CI-yamoussoukro",
+   "names": {
+    "capital": "Yamoussoukro"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 6.8161,
+    "lon": -5.2742
+   },
+   "tags": [
+    "country:CI",
+    "un",
+    "multi-capital"
+   ],
+   "countries": [
+    "Côte d'Ivoire"
+   ],
+   "role": "official capital",
+   "wikipedia": {
+    "title": "Yamoussoukro",
+    "revid": 1382831748
+   }
+  },
+  {
+   "key": "CM-yaounde",
+   "names": {
+    "capital": "Yaoundé"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 3.8667,
+    "lon": 11.5167
+   },
+   "tags": [
+    "country:CM",
+    "un"
+   ],
+   "countries": [
+    "Cameroon"
+   ],
+   "wikipedia": {
+    "title": "Yaoundé",
+    "revid": 1381445391
+   }
+  },
+  {
+   "key": "NR-yaren",
+   "names": {
+    "capital": "Yaren"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": -0.5456,
+    "lon": 166.925
+   },
+   "tags": [
+    "country:NR",
+    "un"
+   ],
+   "countries": [
+    "Nauru"
+   ],
+   "wikipedia": {
+    "title": "Yaren",
+    "revid": 1387173303
+   }
+  },
+  {
+   "key": "AM-yerevan",
+   "names": {
+    "capital": "Yerevan"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 40.1778,
+    "lon": 44.5128
+   },
+   "tags": [
+    "country:AM",
+    "un"
+   ],
+   "countries": [
+    "Armenia"
+   ],
+   "wikipedia": {
+    "title": "Yerevan",
+    "revid": 1388968371
+   }
+  },
+  {
+   "key": "HR-zagreb",
+   "names": {
+    "capital": "Zagreb"
+   },
+   "aliases": {
+    "capital": []
+   },
+   "values": {
+    "lat": 45.8131,
+    "lon": 15.9775
+   },
+   "tags": [
+    "country:HR",
+    "un"
+   ],
+   "countries": [
+    "Croatia"
+   ],
+   "wikipedia": {
+    "title": "Zagreb",
+    "revid": 1388953512
+   }
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "nearMissSets": {
+  "not_a_capital": {
+   "message": "{answer} isn't a state capital.",
+   "answers": [
+    "Anchorage",
+    "Fairbanks",
+    "Seattle",
+    "Spokane",
+    "Portland",
+    "Los Angeles",
+    "San Francisco",
+    "San Diego",
+    "Las Vegas",
+    "Reno",
+    "Albuquerque",
+    "Tucson",
+    "Houston",
+    "Dallas",
+    "San Antonio",
+    "El Paso",
+    "New Orleans",
+    "Miami",
+    "Key West",
+    "Orlando",
+    "Tampa",
+    "Jacksonville",
+    "Atlantic City",
+    "New York",
+    "New York City",
+    "NYC",
+    "Buffalo",
+    "Philadelphia",
+    "Pittsburgh",
+    "Chicago",
+    "Detroit",
+    "Minneapolis",
+    "Milwaukee",
+    "Kansas City",
+    "St. Louis",
+    "Omaha",
+    "Wichita",
+    "Tulsa",
+    "Memphis",
+    "Louisville",
+    "Birmingham",
+    "Charlotte",
+    "Baltimore",
+    "Wilmington",
+    "Newark",
+    "Burlington",
+    "Manchester",
+    "Fargo",
+    "Sioux Falls",
+    "Billings",
+    "Cleveland",
+    "Cincinnati",
+    "Hilo",
+    "Washington DC",
+    "Washington D.C.",
+    "DC"
+   ]
+  },
+  "not_a_state": {
+   "message": "Only the 50 states count.",
+   "answers": [
+    "Washington DC",
+    "Washington D.C.",
+    "DC",
+    "District of Columbia",
+    "Puerto Rico",
+    "Guam",
+    "US Virgin Islands",
+    "American Samoa",
+    "Northern Mariana Islands"
+   ]
+  },
+  "not_an_element": {
+   "message": "{answer} isn't a chemical element.",
+   "answers": [
+    "Kryptonite",
+    "Vibranium",
+    "Adamantium",
+    "Unobtanium",
+    "Mithril",
+    "Steel",
+    "Bronze",
+    "Brass",
+    "Water",
+    "Air",
+    "Fire",
+    "Earth",
+    "Plastic",
+    "Diamond"
+   ]
+  },
+  "not_a_president": {
+   "message": "{answer} was never president.",
+   "answers": [
+    "Benjamin Franklin",
+    "Alexander Hamilton",
+    "John Hancock",
+    "Paul Revere",
+    "Ben Franklin"
+   ]
+  },
+  "wcap_greenland": {
+   "message": "Greenland isn't an independent country.",
+   "answers": [
+    "Nuuk",
+    "Godthåb"
+   ]
+  },
+  "wcap_faroes": {
+   "message": "The Faroe Islands aren't an independent country.",
+   "answers": [
+    "Tórshavn"
+   ]
+  },
+  "wcap_falklands": {
+   "message": "The Falklands aren't an independent country.",
+   "answers": [
+    "Stanley",
+    "Port Stanley"
+   ]
+  },
+  "wcap_not_capital": {
+   "message": "That isn't a national capital.",
+   "answers": [
+    "Longyearbyen",
+    "Tromsø",
+    "Murmansk",
+    "Saint Petersburg",
+    "St. Petersburg",
+    "Anchorage",
+    "Auckland",
+    "Christchurch",
+    "Dunedin",
+    "Invercargill",
+    "Sydney",
+    "Melbourne",
+    "Hobart",
+    "Ushuaia",
+    "Punta Arenas",
+    "Toronto",
+    "Vancouver",
+    "New York",
+    "Istanbul",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Lagos",
+    "Karachi",
+    "Almaty",
+    "Yangon",
+    "Rangoon",
+    "Zurich",
+    "Geneva",
+    "Mumbai",
+    "Shanghai",
+    "Johannesburg",
+    "Casablanca"
+   ]
+  }
+ },
+ "prompts": [
+  {
+   "id": "cap-north",
+   "text": "Name a US state capital as far north as you can.",
+   "rules": "[all 50 state capitals]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Juneau",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "cap-north-c",
+   "text": "Name a US state capital as far north as you can.",
+   "rules": "[contiguous US only]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "max",
+   "filter": {
+    "excludeTags": [
+     "noncontiguous"
+    ]
+   },
+   "excludedMessage": "{answer} is outside the contiguous US.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Olympia",
+   "validAnswers": 48,
+   "verified": true
+  },
+  {
+   "id": "cap-south",
+   "text": "Name a US state capital as far south as you can.",
+   "rules": "[all 50 state capitals]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Honolulu",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "cap-south-c",
+   "text": "Name a US state capital as far south as you can.",
+   "rules": "[contiguous US only]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "min",
+   "filter": {
+    "excludeTags": [
+     "noncontiguous"
+    ]
+   },
+   "excludedMessage": "{answer} is outside the contiguous US.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Austin",
+   "validAnswers": 48,
+   "verified": true
+  },
+  {
+   "id": "cap-east",
+   "text": "Name a US state capital as far east as you can.",
+   "rules": "[all 50 state capitals]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Augusta",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "cap-west-c",
+   "text": "Name a US state capital as far west as you can.",
+   "rules": "[contiguous US only]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "min",
+   "filter": {
+    "excludeTags": [
+     "noncontiguous"
+    ]
+   },
+   "excludedMessage": "{answer} is outside the contiguous US.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Salem",
+   "validAnswers": 48,
+   "verified": true
+  },
+  {
+   "id": "cap-high",
+   "text": "Name a US state capital at as high an elevation as you can.",
+   "rules": "[city's official elevation]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capElevFt",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "ft"
+   },
+   "expectedRecord": "Santa Fe",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "cap-smallpop",
+   "text": "Name a US state capital with as few people as you can.",
+   "rules": "[city population, 2020 census]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capPop2020",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Montpelier",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "cap-bigpop",
+   "text": "Name a US state capital with as many people as you can.",
+   "rules": "[city population, 2020 census]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capPop2020",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Phoenix",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "join-early",
+   "text": "Name a US state that joined the Union as early as you can.",
+   "rules": "[date admitted or Constitution ratified]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Delaware",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "join-early-n13",
+   "text": "Name a US state that joined the Union as early as you can.",
+   "rules": "[not one of the 13 original states]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "min",
+   "filter": {
+    "excludeTags": [
+     "original13"
+    ]
+   },
+   "excludedMessage": "{answer} was one of the 13 original states, which don't count here.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Vermont",
+   "validAnswers": 37,
+   "verified": true
+  },
+  {
+   "id": "join-late",
+   "text": "Name a US state that joined the Union as late as you can.",
+   "rules": "[all 50 states]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Hawaii",
+   "validAnswers": 50,
+   "verified": true
+  },
+  {
+   "id": "join-late-c",
+   "text": "Name a US state that joined the Union as late as you can.",
+   "rules": "[contiguous US only]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "max",
+   "filter": {
+    "excludeTags": [
+     "noncontiguous"
+    ]
+   },
+   "excludedMessage": "{answer} is outside the contiguous US.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Arizona",
+   "validAnswers": 48,
+   "verified": true
+  },
+  {
+   "id": "orig13-big",
+   "text": "Name one of the 13 original states with as much area as you can.",
+   "rules": "[total area, including water]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "areaSqMi",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "original13"
+    ]
+   },
+   "excludedMessage": "{answer} wasn't one of the 13 original states.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "sq mi"
+   },
+   "expectedRecord": "Georgia",
+   "validAnswers": 13,
+   "verified": true
+  },
+  {
+   "id": "ne-cap-south",
+   "text": "Name a Northeast state capital as far south as you can.",
+   "rules": "[Census Northeast]",
+   "rulesDetail": "[Census Northeast: CT, ME, MA, NH, NJ, NY, PA, RI, VT]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "northeast"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Northeast.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Trenton",
+   "validAnswers": 9,
+   "verified": true
+  },
+  {
+   "id": "ne-cap-west",
+   "text": "Name a Northeast state capital as far west as you can.",
+   "rules": "[Census Northeast]",
+   "rulesDetail": "[Census Northeast: CT, ME, MA, NH, NJ, NY, PA, RI, VT]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "northeast"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Northeast.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Harrisburg",
+   "validAnswers": 9,
+   "verified": true
+  },
+  {
+   "id": "ne-area-big",
+   "text": "Name a Northeast state with as much area as you can.",
+   "rules": "[Census Northeast, total area]",
+   "rulesDetail": "[Census Northeast: CT, ME, MA, NH, NJ, NY, PA, RI, VT]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "areaSqMi",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "northeast"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Northeast.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "sq mi"
+   },
+   "expectedRecord": "New York",
+   "validAnswers": 9,
+   "verified": true
+  },
+  {
+   "id": "mw-cap-south",
+   "text": "Name a Midwest state capital as far south as you can.",
+   "rules": "[Census Midwest]",
+   "rulesDetail": "[Census Midwest: IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLat",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "midwest"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Midwest.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "expectedRecord": "Jefferson City",
+   "validAnswers": 12,
+   "verified": true
+  },
+  {
+   "id": "mw-cap-east",
+   "text": "Name a Midwest state capital as far east as you can.",
+   "rules": "[Census Midwest]",
+   "rulesDetail": "[Census Midwest: IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "midwest"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Midwest.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Columbus",
+   "validAnswers": 12,
+   "verified": true
+  },
+  {
+   "id": "mw-cap-smallpop",
+   "text": "Name a Midwest state capital with as few people as you can.",
+   "rules": "[Census Midwest, 2020 census]",
+   "rulesDetail": "[Census Midwest: IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capPop2020",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "midwest"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Midwest.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Pierre",
+   "validAnswers": 12,
+   "verified": true
+  },
+  {
+   "id": "mw-area-small",
+   "text": "Name a Midwest state with as little area as you can.",
+   "rules": "[Census Midwest, total area]",
+   "rulesDetail": "[Census Midwest: IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "areaSqMi",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "midwest"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Midwest.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "sq mi"
+   },
+   "expectedRecord": "Indiana",
+   "validAnswers": 12,
+   "verified": true
+  },
+  {
+   "id": "mw-join-early",
+   "text": "Name a Midwest state that joined the Union as early as you can.",
+   "rules": "[Census Midwest]",
+   "rulesDetail": "[Census Midwest: IL, IN, IA, KS, MI, MN, MO, NE, ND, OH, SD, WI]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "midwest"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the Midwest.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Ohio",
+   "validAnswers": 12,
+   "verified": true
+  },
+  {
+   "id": "s-cap-west",
+   "text": "Name a Southern state capital as far west as you can.",
+   "rules": "[Census South]",
+   "rulesDetail": "[Census South: AL, AR, DE, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "south"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the South.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Austin",
+   "validAnswers": 16,
+   "verified": true
+  },
+  {
+   "id": "s-cap-high",
+   "text": "Name a Southern state capital at as high an elevation as you can.",
+   "rules": "[Census South, city's official elevation]",
+   "rulesDetail": "[Census South: AL, AR, DE, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capElevFt",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "south"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the South.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "ft"
+   },
+   "expectedRecord": "Oklahoma City",
+   "validAnswers": 16,
+   "verified": true
+  },
+  {
+   "id": "s-cap-smallpop",
+   "text": "Name a Southern state capital with as few people as you can.",
+   "rules": "[Census South, 2020 census]",
+   "rulesDetail": "[Census South: AL, AR, DE, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capPop2020",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "south"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the South.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Frankfort",
+   "validAnswers": 16,
+   "verified": true
+  },
+  {
+   "id": "s-join-late",
+   "text": "Name a Southern state that joined the Union as late as you can.",
+   "rules": "[Census South]",
+   "rulesDetail": "[Census South: AL, AR, DE, FL, GA, KY, LA, MD, MS, NC, OK, SC, TN, TX, VA, WV]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "south"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the South.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "Oklahoma",
+   "validAnswers": 16,
+   "verified": true
+  },
+  {
+   "id": "w-cap-east",
+   "text": "Name a Western state capital as far east as you can.",
+   "rules": "[Census West]",
+   "rulesDetail": "[Census West: AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "max",
+   "filter": {
+    "includeTags": [
+     "west"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the West.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Cheyenne",
+   "validAnswers": 13,
+   "verified": true
+  },
+  {
+   "id": "w-cap-smallpop",
+   "text": "Name a Western state capital with as few people as you can.",
+   "rules": "[Census West, 2020 census]",
+   "rulesDetail": "[Census West: AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capPop2020",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "west"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the West.",
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Helena",
+   "validAnswers": 13,
+   "verified": true
+  },
+  {
+   "id": "w-join-early",
+   "text": "Name a Western state that joined the Union as early as you can.",
+   "rules": "[Census West]",
+   "rulesDetail": "[Census West: AK, AZ, CA, CO, HI, ID, MT, NV, NM, OR, UT, WA, WY]",
+   "dataset": "us_states",
+   "answerField": "state",
+   "attribute": "statehood",
+   "direction": "min",
+   "filter": {
+    "includeTags": [
+     "west"
+    ]
+   },
+   "excludedMessage": "{answer} isn't in the West.",
+   "nearMissSets": [
+    "not_a_state"
+   ],
+   "format": {
+    "type": "date"
+   },
+   "expectedRecord": "California",
+   "validAnswers": 13,
+   "verified": true
+  },
+  {
+   "id": "elem-heavy",
+   "text": "Name a chemical element with as high an atomic number as you can.",
+   "rules": "[element names, not symbols]",
+   "dataset": "elements",
+   "answerField": "name",
+   "attribute": "atomicNumber",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_an_element"
+   ],
+   "format": {
+    "type": "number",
+    "prefix": "Atomic number "
+   },
+   "expectedRecord": "Oganesson",
+   "validAnswers": 118,
+   "verified": true
+  },
+  {
+   "id": "pres-young",
+   "text": "Name a US president who was as young as possible when first taking office.",
+   "rules": "[age on first day in office]",
+   "dataset": "us_presidents",
+   "answerField": "name",
+   "attribute": "ageDays",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_president"
+   ],
+   "format": {
+    "type": "ageDays"
+   },
+   "expectedRecord": "Theodore Roosevelt",
+   "validAnswers": 45,
+   "verified": true
+  },
+  {
+   "id": "wcap-north",
+   "text": "Name a national capital as far north as you can.",
+   "rules": "[UN members, Vatican City, Palestine; any official capital]",
+   "direction": "max",
+   "expectedRecord": "Reykjavík",
+   "validAnswers": 204,
+   "dataset": "world_capitals",
+   "answerField": "capital",
+   "attribute": "lat",
+   "filter": {},
+   "nearMissSets": [
+    "wcap_greenland",
+    "wcap_faroes",
+    "wcap_falklands",
+    "wcap_not_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "verified": false
+  },
+  {
+   "id": "wcap-south",
+   "text": "Name a national capital as far south as you can.",
+   "rules": "[UN members, Vatican City, Palestine; any official capital]",
+   "direction": "min",
+   "expectedRecord": "Wellington",
+   "validAnswers": 204,
+   "dataset": "world_capitals",
+   "answerField": "capital",
+   "attribute": "lat",
+   "filter": {},
+   "nearMissSets": [
+    "wcap_greenland",
+    "wcap_faroes",
+    "wcap_falklands",
+    "wcap_not_capital"
+   ],
+   "format": {
+    "type": "lat"
+   },
+   "verified": false
+  }
+ ]
+}

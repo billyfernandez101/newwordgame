@@ -1,0 +1,1572 @@
+{
+ "id": "elements",
+ "source": "Standard periodic table (IUPAC names, US spellings with British aliases)",
+ "fields": {
+  "name": "Element name"
+ },
+ "attributes": {
+  "atomicNumber": "Atomic number"
+ },
+ "entities": [
+  {
+   "key": "1",
+   "names": {
+    "name": "Hydrogen"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 1
+   },
+   "tags": []
+  },
+  {
+   "key": "2",
+   "names": {
+    "name": "Helium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 2
+   },
+   "tags": []
+  },
+  {
+   "key": "3",
+   "names": {
+    "name": "Lithium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 3
+   },
+   "tags": []
+  },
+  {
+   "key": "4",
+   "names": {
+    "name": "Beryllium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 4
+   },
+   "tags": []
+  },
+  {
+   "key": "5",
+   "names": {
+    "name": "Boron"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 5
+   },
+   "tags": []
+  },
+  {
+   "key": "6",
+   "names": {
+    "name": "Carbon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 6
+   },
+   "tags": []
+  },
+  {
+   "key": "7",
+   "names": {
+    "name": "Nitrogen"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 7
+   },
+   "tags": []
+  },
+  {
+   "key": "8",
+   "names": {
+    "name": "Oxygen"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 8
+   },
+   "tags": []
+  },
+  {
+   "key": "9",
+   "names": {
+    "name": "Fluorine"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 9
+   },
+   "tags": []
+  },
+  {
+   "key": "10",
+   "names": {
+    "name": "Neon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 10
+   },
+   "tags": []
+  },
+  {
+   "key": "11",
+   "names": {
+    "name": "Sodium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 11
+   },
+   "tags": []
+  },
+  {
+   "key": "12",
+   "names": {
+    "name": "Magnesium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 12
+   },
+   "tags": []
+  },
+  {
+   "key": "13",
+   "names": {
+    "name": "Aluminum"
+   },
+   "aliases": {
+    "name": [
+     "aluminium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 13
+   },
+   "tags": []
+  },
+  {
+   "key": "14",
+   "names": {
+    "name": "Silicon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 14
+   },
+   "tags": []
+  },
+  {
+   "key": "15",
+   "names": {
+    "name": "Phosphorus"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 15
+   },
+   "tags": []
+  },
+  {
+   "key": "16",
+   "names": {
+    "name": "Sulfur"
+   },
+   "aliases": {
+    "name": [
+     "sulphur"
+    ]
+   },
+   "values": {
+    "atomicNumber": 16
+   },
+   "tags": []
+  },
+  {
+   "key": "17",
+   "names": {
+    "name": "Chlorine"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 17
+   },
+   "tags": []
+  },
+  {
+   "key": "18",
+   "names": {
+    "name": "Argon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 18
+   },
+   "tags": []
+  },
+  {
+   "key": "19",
+   "names": {
+    "name": "Potassium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 19
+   },
+   "tags": []
+  },
+  {
+   "key": "20",
+   "names": {
+    "name": "Calcium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 20
+   },
+   "tags": []
+  },
+  {
+   "key": "21",
+   "names": {
+    "name": "Scandium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 21
+   },
+   "tags": []
+  },
+  {
+   "key": "22",
+   "names": {
+    "name": "Titanium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 22
+   },
+   "tags": []
+  },
+  {
+   "key": "23",
+   "names": {
+    "name": "Vanadium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 23
+   },
+   "tags": []
+  },
+  {
+   "key": "24",
+   "names": {
+    "name": "Chromium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 24
+   },
+   "tags": []
+  },
+  {
+   "key": "25",
+   "names": {
+    "name": "Manganese"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 25
+   },
+   "tags": []
+  },
+  {
+   "key": "26",
+   "names": {
+    "name": "Iron"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 26
+   },
+   "tags": []
+  },
+  {
+   "key": "27",
+   "names": {
+    "name": "Cobalt"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 27
+   },
+   "tags": []
+  },
+  {
+   "key": "28",
+   "names": {
+    "name": "Nickel"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 28
+   },
+   "tags": []
+  },
+  {
+   "key": "29",
+   "names": {
+    "name": "Copper"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 29
+   },
+   "tags": []
+  },
+  {
+   "key": "30",
+   "names": {
+    "name": "Zinc"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 30
+   },
+   "tags": []
+  },
+  {
+   "key": "31",
+   "names": {
+    "name": "Gallium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 31
+   },
+   "tags": []
+  },
+  {
+   "key": "32",
+   "names": {
+    "name": "Germanium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 32
+   },
+   "tags": []
+  },
+  {
+   "key": "33",
+   "names": {
+    "name": "Arsenic"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 33
+   },
+   "tags": []
+  },
+  {
+   "key": "34",
+   "names": {
+    "name": "Selenium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 34
+   },
+   "tags": []
+  },
+  {
+   "key": "35",
+   "names": {
+    "name": "Bromine"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 35
+   },
+   "tags": []
+  },
+  {
+   "key": "36",
+   "names": {
+    "name": "Krypton"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 36
+   },
+   "tags": []
+  },
+  {
+   "key": "37",
+   "names": {
+    "name": "Rubidium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 37
+   },
+   "tags": []
+  },
+  {
+   "key": "38",
+   "names": {
+    "name": "Strontium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 38
+   },
+   "tags": []
+  },
+  {
+   "key": "39",
+   "names": {
+    "name": "Yttrium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 39
+   },
+   "tags": []
+  },
+  {
+   "key": "40",
+   "names": {
+    "name": "Zirconium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 40
+   },
+   "tags": []
+  },
+  {
+   "key": "41",
+   "names": {
+    "name": "Niobium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 41
+   },
+   "tags": []
+  },
+  {
+   "key": "42",
+   "names": {
+    "name": "Molybdenum"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 42
+   },
+   "tags": []
+  },
+  {
+   "key": "43",
+   "names": {
+    "name": "Technetium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 43
+   },
+   "tags": []
+  },
+  {
+   "key": "44",
+   "names": {
+    "name": "Ruthenium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 44
+   },
+   "tags": []
+  },
+  {
+   "key": "45",
+   "names": {
+    "name": "Rhodium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 45
+   },
+   "tags": []
+  },
+  {
+   "key": "46",
+   "names": {
+    "name": "Palladium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 46
+   },
+   "tags": []
+  },
+  {
+   "key": "47",
+   "names": {
+    "name": "Silver"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 47
+   },
+   "tags": []
+  },
+  {
+   "key": "48",
+   "names": {
+    "name": "Cadmium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 48
+   },
+   "tags": []
+  },
+  {
+   "key": "49",
+   "names": {
+    "name": "Indium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 49
+   },
+   "tags": []
+  },
+  {
+   "key": "50",
+   "names": {
+    "name": "Tin"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 50
+   },
+   "tags": []
+  },
+  {
+   "key": "51",
+   "names": {
+    "name": "Antimony"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 51
+   },
+   "tags": []
+  },
+  {
+   "key": "52",
+   "names": {
+    "name": "Tellurium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 52
+   },
+   "tags": []
+  },
+  {
+   "key": "53",
+   "names": {
+    "name": "Iodine"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 53
+   },
+   "tags": []
+  },
+  {
+   "key": "54",
+   "names": {
+    "name": "Xenon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 54
+   },
+   "tags": []
+  },
+  {
+   "key": "55",
+   "names": {
+    "name": "Cesium"
+   },
+   "aliases": {
+    "name": [
+     "caesium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 55
+   },
+   "tags": []
+  },
+  {
+   "key": "56",
+   "names": {
+    "name": "Barium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 56
+   },
+   "tags": []
+  },
+  {
+   "key": "57",
+   "names": {
+    "name": "Lanthanum"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 57
+   },
+   "tags": []
+  },
+  {
+   "key": "58",
+   "names": {
+    "name": "Cerium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 58
+   },
+   "tags": []
+  },
+  {
+   "key": "59",
+   "names": {
+    "name": "Praseodymium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 59
+   },
+   "tags": []
+  },
+  {
+   "key": "60",
+   "names": {
+    "name": "Neodymium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 60
+   },
+   "tags": []
+  },
+  {
+   "key": "61",
+   "names": {
+    "name": "Promethium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 61
+   },
+   "tags": []
+  },
+  {
+   "key": "62",
+   "names": {
+    "name": "Samarium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 62
+   },
+   "tags": []
+  },
+  {
+   "key": "63",
+   "names": {
+    "name": "Europium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 63
+   },
+   "tags": []
+  },
+  {
+   "key": "64",
+   "names": {
+    "name": "Gadolinium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 64
+   },
+   "tags": []
+  },
+  {
+   "key": "65",
+   "names": {
+    "name": "Terbium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 65
+   },
+   "tags": []
+  },
+  {
+   "key": "66",
+   "names": {
+    "name": "Dysprosium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 66
+   },
+   "tags": []
+  },
+  {
+   "key": "67",
+   "names": {
+    "name": "Holmium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 67
+   },
+   "tags": []
+  },
+  {
+   "key": "68",
+   "names": {
+    "name": "Erbium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 68
+   },
+   "tags": []
+  },
+  {
+   "key": "69",
+   "names": {
+    "name": "Thulium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 69
+   },
+   "tags": []
+  },
+  {
+   "key": "70",
+   "names": {
+    "name": "Ytterbium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 70
+   },
+   "tags": []
+  },
+  {
+   "key": "71",
+   "names": {
+    "name": "Lutetium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 71
+   },
+   "tags": []
+  },
+  {
+   "key": "72",
+   "names": {
+    "name": "Hafnium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 72
+   },
+   "tags": []
+  },
+  {
+   "key": "73",
+   "names": {
+    "name": "Tantalum"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 73
+   },
+   "tags": []
+  },
+  {
+   "key": "74",
+   "names": {
+    "name": "Tungsten"
+   },
+   "aliases": {
+    "name": [
+     "wolfram"
+    ]
+   },
+   "values": {
+    "atomicNumber": 74
+   },
+   "tags": []
+  },
+  {
+   "key": "75",
+   "names": {
+    "name": "Rhenium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 75
+   },
+   "tags": []
+  },
+  {
+   "key": "76",
+   "names": {
+    "name": "Osmium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 76
+   },
+   "tags": []
+  },
+  {
+   "key": "77",
+   "names": {
+    "name": "Iridium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 77
+   },
+   "tags": []
+  },
+  {
+   "key": "78",
+   "names": {
+    "name": "Platinum"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 78
+   },
+   "tags": []
+  },
+  {
+   "key": "79",
+   "names": {
+    "name": "Gold"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 79
+   },
+   "tags": []
+  },
+  {
+   "key": "80",
+   "names": {
+    "name": "Mercury"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 80
+   },
+   "tags": []
+  },
+  {
+   "key": "81",
+   "names": {
+    "name": "Thallium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 81
+   },
+   "tags": []
+  },
+  {
+   "key": "82",
+   "names": {
+    "name": "Lead"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 82
+   },
+   "tags": []
+  },
+  {
+   "key": "83",
+   "names": {
+    "name": "Bismuth"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 83
+   },
+   "tags": []
+  },
+  {
+   "key": "84",
+   "names": {
+    "name": "Polonium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 84
+   },
+   "tags": []
+  },
+  {
+   "key": "85",
+   "names": {
+    "name": "Astatine"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 85
+   },
+   "tags": []
+  },
+  {
+   "key": "86",
+   "names": {
+    "name": "Radon"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 86
+   },
+   "tags": []
+  },
+  {
+   "key": "87",
+   "names": {
+    "name": "Francium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 87
+   },
+   "tags": []
+  },
+  {
+   "key": "88",
+   "names": {
+    "name": "Radium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 88
+   },
+   "tags": []
+  },
+  {
+   "key": "89",
+   "names": {
+    "name": "Actinium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 89
+   },
+   "tags": []
+  },
+  {
+   "key": "90",
+   "names": {
+    "name": "Thorium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 90
+   },
+   "tags": []
+  },
+  {
+   "key": "91",
+   "names": {
+    "name": "Protactinium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 91
+   },
+   "tags": []
+  },
+  {
+   "key": "92",
+   "names": {
+    "name": "Uranium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 92
+   },
+   "tags": []
+  },
+  {
+   "key": "93",
+   "names": {
+    "name": "Neptunium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 93
+   },
+   "tags": []
+  },
+  {
+   "key": "94",
+   "names": {
+    "name": "Plutonium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 94
+   },
+   "tags": []
+  },
+  {
+   "key": "95",
+   "names": {
+    "name": "Americium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 95
+   },
+   "tags": []
+  },
+  {
+   "key": "96",
+   "names": {
+    "name": "Curium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 96
+   },
+   "tags": []
+  },
+  {
+   "key": "97",
+   "names": {
+    "name": "Berkelium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 97
+   },
+   "tags": []
+  },
+  {
+   "key": "98",
+   "names": {
+    "name": "Californium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 98
+   },
+   "tags": []
+  },
+  {
+   "key": "99",
+   "names": {
+    "name": "Einsteinium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 99
+   },
+   "tags": []
+  },
+  {
+   "key": "100",
+   "names": {
+    "name": "Fermium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 100
+   },
+   "tags": []
+  },
+  {
+   "key": "101",
+   "names": {
+    "name": "Mendelevium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 101
+   },
+   "tags": []
+  },
+  {
+   "key": "102",
+   "names": {
+    "name": "Nobelium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 102
+   },
+   "tags": []
+  },
+  {
+   "key": "103",
+   "names": {
+    "name": "Lawrencium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 103
+   },
+   "tags": []
+  },
+  {
+   "key": "104",
+   "names": {
+    "name": "Rutherfordium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 104
+   },
+   "tags": []
+  },
+  {
+   "key": "105",
+   "names": {
+    "name": "Dubnium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 105
+   },
+   "tags": []
+  },
+  {
+   "key": "106",
+   "names": {
+    "name": "Seaborgium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 106
+   },
+   "tags": []
+  },
+  {
+   "key": "107",
+   "names": {
+    "name": "Bohrium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 107
+   },
+   "tags": []
+  },
+  {
+   "key": "108",
+   "names": {
+    "name": "Hassium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 108
+   },
+   "tags": []
+  },
+  {
+   "key": "109",
+   "names": {
+    "name": "Meitnerium"
+   },
+   "aliases": {
+    "name": []
+   },
+   "values": {
+    "atomicNumber": 109
+   },
+   "tags": []
+  },
+  {
+   "key": "110",
+   "names": {
+    "name": "Darmstadtium"
+   },
+   "aliases": {
+    "name": [
+     "ununnilium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 110
+   },
+   "tags": []
+  },
+  {
+   "key": "111",
+   "names": {
+    "name": "Roentgenium"
+   },
+   "aliases": {
+    "name": [
+     "unununium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 111
+   },
+   "tags": []
+  },
+  {
+   "key": "112",
+   "names": {
+    "name": "Copernicium"
+   },
+   "aliases": {
+    "name": [
+     "ununbium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 112
+   },
+   "tags": []
+  },
+  {
+   "key": "113",
+   "names": {
+    "name": "Nihonium"
+   },
+   "aliases": {
+    "name": [
+     "ununtrium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 113
+   },
+   "tags": []
+  },
+  {
+   "key": "114",
+   "names": {
+    "name": "Flerovium"
+   },
+   "aliases": {
+    "name": [
+     "ununquadium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 114
+   },
+   "tags": []
+  },
+  {
+   "key": "115",
+   "names": {
+    "name": "Moscovium"
+   },
+   "aliases": {
+    "name": [
+     "ununpentium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 115
+   },
+   "tags": []
+  },
+  {
+   "key": "116",
+   "names": {
+    "name": "Livermorium"
+   },
+   "aliases": {
+    "name": [
+     "ununhexium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 116
+   },
+   "tags": []
+  },
+  {
+   "key": "117",
+   "names": {
+    "name": "Tennessine"
+   },
+   "aliases": {
+    "name": [
+     "ununseptium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 117
+   },
+   "tags": []
+  },
+  {
+   "key": "118",
+   "names": {
+    "name": "Oganesson"
+   },
+   "aliases": {
+    "name": [
+     "ununoctium"
+    ]
+   },
+   "values": {
+    "atomicNumber": 118
+   },
+   "tags": []
+  }
+ ]
+}
