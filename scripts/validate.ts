@@ -11,14 +11,14 @@ const verifiedCount = BANK.prompts.filter((p) => p.verified).length;
 
 out.push(`${CONFIG.appName} data validation`);
 out.push(`Datasets: ${Object.values(DATASETS).map((d) => `${d.id} (${d.entities.length})`).join(', ')}`);
-out.push(`Prompts:  ${BANK.prompts.length} (${verifiedCount} verified, ${BANK.prompts.length - verifiedCount} unverified)`);
+out.push(`Prompts:  ${BANK.prompts.length} (${verifiedCount} verified, ${BANK.prompts.length - verifiedCount} unverified, ${BANK.prompts.filter((p) => p.retired).length} retired)`);
 out.push('');
 out.push('PROMPTS  (top 3 by value)');
 
 for (const r of report.prompts) {
   const p = byId.get(r.id)!;
   const mark = r.errors.length ? '✗' : r.warnings.length ? '!' : '✓';
-  const tag = r.verified ? '' : '  [unverified]';
+  const tag = (r.verified ? '' : '  [unverified]') + (p.retired ? '  [retired]' : '');
   out.push(`${mark} ${r.id.padEnd(16)} ${String(r.count).padStart(3)} answers  ${p.rules}${tag}`);
   for (const a of r.top) {
     const tie = a.tied ? '  (tied)' : '';

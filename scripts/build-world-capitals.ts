@@ -13,27 +13,7 @@ import { NEAR_MISS_SETS, worldCapitalPrompts } from './world-capitals/prompts';
 import { localDateStr } from '../src/core/dates';
 import type { PromptBank } from '../src/core/types';
 
-const API = 'https://en.wikipedia.org/w/api.php';
-const UA = 'uttermost-data-build/0.1 (static trivia game; one-off coordinate fetch)';
-
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
-
-/** GET JSON from the MediaWiki API, politely: one request at a time, backing off on 429. */
-async function apiGet(params: Record<string, string>): Promise<any> {
-  const url = `${API}?${new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params })}`;
-  for (let attempt = 0; attempt < 6; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': UA } });
-    if (res.status === 429 || res.status === 503) {
-      const wait = Number(res.headers.get('retry-after')) * 1000 || 5000 * 2 ** attempt;
-      console.log(`  Wikipedia asked us to slow down; waiting ${Math.round(wait / 1000)} s…`);
-      await sleep(wait);
-      continue;
-    }
-    if (!res.ok) throw new Error(`Wikipedia API returned ${res.status}`);
-    return res.json();
-  }
-  throw new Error('Wikipedia kept rate-limiting; try again later');
-}
+import { apiGet, sleep } from './wiki';
 
 async function fetchCoords(titles: string[]): Promise<Map<string, WikiCoords | null>> {
   const out = new Map<string, WikiCoords | null>();

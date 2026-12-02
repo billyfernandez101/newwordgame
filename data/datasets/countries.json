@@ -1,0 +1,3171 @@
+{
+ "id": "countries",
+ "source": "The 193 UN member states. Population: \"List of countries and dependencies by population (United Nations)\" (UN World Population Prospects, 1 July 2023), revision 1384858560. Total area: \"List of countries and dependencies by area\", revision 1385907350. English Wikipedia, fetched 2026-12-02. NOT YET VERIFIED by a human.",
+ "fields": {
+  "country": "Country"
+ },
+ "attributes": {
+  "pop2023": "Population, 1 July 2023 (UN estimate)",
+  "areaKm2": "Total area in km² (land and inland water)"
+ },
+ "tagsInfo": {
+  "un": "UN member state"
+ },
+ "entities": [
+  {
+   "key": "AF",
+   "names": {
+    "country": "Afghanistan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 41454761,
+    "areaKm2": 652864
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AL",
+   "names": {
+    "country": "Albania"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2811655,
+    "areaKm2": 28748
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DZ",
+   "names": {
+    "country": "Algeria"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 46164219,
+    "areaKm2": 2381741
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AD",
+   "names": {
+    "country": "Andorra"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 80856,
+    "areaKm2": 468
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AO",
+   "names": {
+    "country": "Angola"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 36749906,
+    "areaKm2": 1246700
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AG",
+   "names": {
+    "country": "Antigua and Barbuda"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 93316,
+    "areaKm2": 442
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AR",
+   "names": {
+    "country": "Argentina"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 45538401,
+    "areaKm2": 2780400
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AM",
+   "names": {
+    "country": "Armenia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2943393,
+    "areaKm2": 29743
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AU",
+   "names": {
+    "country": "Australia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 26451124,
+    "areaKm2": 7741220
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AT",
+   "names": {
+    "country": "Austria"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9130429,
+    "areaKm2": 83878
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AZ",
+   "names": {
+    "country": "Azerbaijan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10318207,
+    "areaKm2": 86600
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BS",
+   "names": {
+    "country": "Bahamas"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 399440,
+    "areaKm2": 13880
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BH",
+   "names": {
+    "country": "Bahrain"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1569666,
+    "areaKm2": 778
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BD",
+   "names": {
+    "country": "Bangladesh"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 171466990,
+    "areaKm2": 148460
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BB",
+   "names": {
+    "country": "Barbados"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 282336,
+    "areaKm2": 431
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BY",
+   "names": {
+    "country": "Belarus"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9115680,
+    "areaKm2": 207600
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BE",
+   "names": {
+    "country": "Belgium"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11712893,
+    "areaKm2": 30528
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BZ",
+   "names": {
+    "country": "Belize"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 411106,
+    "areaKm2": 22965
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BJ",
+   "names": {
+    "country": "Benin"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 14111034,
+    "areaKm2": 114763
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BT",
+   "names": {
+    "country": "Bhutan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 786385,
+    "areaKm2": 38394
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BO",
+   "names": {
+    "country": "Bolivia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 12244159,
+    "areaKm2": 1098581
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BA",
+   "names": {
+    "country": "Bosnia and Herzegovina"
+   },
+   "aliases": {
+    "country": [
+     "bosnia"
+    ]
+   },
+   "values": {
+    "pop2023": 3185073,
+    "areaKm2": 51209
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BW",
+   "names": {
+    "country": "Botswana"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2480244,
+    "areaKm2": 582000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BR",
+   "names": {
+    "country": "Brazil"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 211140729,
+    "areaKm2": 8510346
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BN",
+   "names": {
+    "country": "Brunei"
+   },
+   "aliases": {
+    "country": [
+     "brunei darussalam"
+    ]
+   },
+   "values": {
+    "pop2023": 458949,
+    "areaKm2": 5765
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BG",
+   "names": {
+    "country": "Bulgaria"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 6795803,
+    "areaKm2": 110879
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BF",
+   "names": {
+    "country": "Burkina Faso"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 23025776,
+    "areaKm2": 274200
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "BI",
+   "names": {
+    "country": "Burundi"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 13689450,
+    "areaKm2": 27834
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CV",
+   "names": {
+    "country": "Cabo Verde"
+   },
+   "aliases": {
+    "country": [
+     "cape verde"
+    ]
+   },
+   "values": {
+    "pop2023": 522331,
+    "areaKm2": 4033
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KH",
+   "names": {
+    "country": "Cambodia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 17423880,
+    "areaKm2": 181035
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CM",
+   "names": {
+    "country": "Cameroon"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 28372687,
+    "areaKm2": 475650
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CA",
+   "names": {
+    "country": "Canada"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 39299105,
+    "areaKm2": 9984670
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CF",
+   "names": {
+    "country": "Central African Republic"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5152421,
+    "areaKm2": 622984
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TD",
+   "names": {
+    "country": "Chad"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 19319064,
+    "areaKm2": 1284000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CL",
+   "names": {
+    "country": "Chile"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 19658835,
+    "areaKm2": 756102
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CN",
+   "names": {
+    "country": "China"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1422584933,
+    "areaKm2": 9596960
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CO",
+   "names": {
+    "country": "Colombia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 52321152,
+    "areaKm2": 1138910
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KM",
+   "names": {
+    "country": "Comoros"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 850387,
+    "areaKm2": 1861
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CR",
+   "names": {
+    "country": "Costa Rica"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5105525,
+    "areaKm2": 51180
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CI",
+   "names": {
+    "country": "Côte d'Ivoire"
+   },
+   "aliases": {
+    "country": [
+     "ivory coast"
+    ]
+   },
+   "values": {
+    "pop2023": 31165654,
+    "areaKm2": 322462
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "HR",
+   "names": {
+    "country": "Croatia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3896023,
+    "areaKm2": 56594
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CU",
+   "names": {
+    "country": "Cuba"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11019931,
+    "areaKm2": 109884
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CY",
+   "names": {
+    "country": "Cyprus"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1344976,
+    "areaKm2": 9251
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CZ",
+   "names": {
+    "country": "Czechia"
+   },
+   "aliases": {
+    "country": [
+     "czech republic"
+    ]
+   },
+   "values": {
+    "pop2023": 10809716,
+    "areaKm2": 78871
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DK",
+   "names": {
+    "country": "Denmark"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5948136,
+    "areaKm2": 42947
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DJ",
+   "names": {
+    "country": "Djibouti"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1152944,
+    "areaKm2": 23200
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DM",
+   "names": {
+    "country": "Dominica"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 66510,
+    "areaKm2": 750
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DO",
+   "names": {
+    "country": "Dominican Republic"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11331265,
+    "areaKm2": 48670
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CD",
+   "names": {
+    "country": "DR Congo"
+   },
+   "aliases": {
+    "country": [
+     "democratic republic of the congo",
+     "drc",
+     "congo kinshasa",
+     "congo"
+    ]
+   },
+   "values": {
+    "pop2023": 105789731,
+    "areaKm2": 2344858
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "EC",
+   "names": {
+    "country": "Ecuador"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 17980083,
+    "areaKm2": 283561
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "EG",
+   "names": {
+    "country": "Egypt"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 114535772,
+    "areaKm2": 1001450
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SV",
+   "names": {
+    "country": "El Salvador"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 6309624,
+    "areaKm2": 21041
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GQ",
+   "names": {
+    "country": "Equatorial Guinea"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1847549,
+    "areaKm2": 28051
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ER",
+   "names": {
+    "country": "Eritrea"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3470390,
+    "areaKm2": 117600
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "EE",
+   "names": {
+    "country": "Estonia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1367196,
+    "areaKm2": 45339
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SZ",
+   "names": {
+    "country": "Eswatini"
+   },
+   "aliases": {
+    "country": [
+     "swaziland"
+    ]
+   },
+   "values": {
+    "pop2023": 1230506,
+    "areaKm2": 17363
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ET",
+   "names": {
+    "country": "Ethiopia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 128691692,
+    "areaKm2": 1104300
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "FJ",
+   "names": {
+    "country": "Fiji"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 924145,
+    "areaKm2": 18272
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "FI",
+   "names": {
+    "country": "Finland"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5601185,
+    "areaKm2": 338145
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "FR",
+   "names": {
+    "country": "France"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 66438822,
+    "areaKm2": 643801
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GA",
+   "names": {
+    "country": "Gabon"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2484789,
+    "areaKm2": 267668
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GM",
+   "names": {
+    "country": "Gambia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2697845,
+    "areaKm2": 11295
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GE",
+   "names": {
+    "country": "Georgia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3807492,
+    "areaKm2": 69700
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "DE",
+   "names": {
+    "country": "Germany"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 84548231,
+    "areaKm2": 357581
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GH",
+   "names": {
+    "country": "Ghana"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 33787914,
+    "areaKm2": 238537
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GR",
+   "names": {
+    "country": "Greece"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10242908,
+    "areaKm2": 131957
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GD",
+   "names": {
+    "country": "Grenada"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 117081,
+    "areaKm2": 345
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GT",
+   "names": {
+    "country": "Guatemala"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 18124838,
+    "areaKm2": 108889
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GN",
+   "names": {
+    "country": "Guinea"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 14405465,
+    "areaKm2": 245857
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GW",
+   "names": {
+    "country": "Guinea-Bissau"
+   },
+   "aliases": {
+    "country": [
+     "guinea bissau"
+    ]
+   },
+   "values": {
+    "pop2023": 2153339,
+    "areaKm2": 36125
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GY",
+   "names": {
+    "country": "Guyana"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 826353,
+    "areaKm2": 214969
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "HT",
+   "names": {
+    "country": "Haiti"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11637398,
+    "areaKm2": 27750
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "HN",
+   "names": {
+    "country": "Honduras"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10644851,
+    "areaKm2": 112492
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "HU",
+   "names": {
+    "country": "Hungary"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9686463,
+    "areaKm2": 93025
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IS",
+   "names": {
+    "country": "Iceland"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 387558,
+    "areaKm2": 103000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IN",
+   "names": {
+    "country": "India"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1438069596,
+    "areaKm2": 3287263
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ID",
+   "names": {
+    "country": "Indonesia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 281190067,
+    "areaKm2": 1904569
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IR",
+   "names": {
+    "country": "Iran"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 90608707,
+    "areaKm2": 1648195
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IQ",
+   "names": {
+    "country": "Iraq"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 45074049,
+    "areaKm2": 438317
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IE",
+   "names": {
+    "country": "Ireland"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5196630,
+    "areaKm2": 70273
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IL",
+   "names": {
+    "country": "Israel"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9256314,
+    "areaKm2": 21937
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "IT",
+   "names": {
+    "country": "Italy"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 59499453,
+    "areaKm2": 302068
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "JM",
+   "names": {
+    "country": "Jamaica"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2839786,
+    "areaKm2": 10991
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "JP",
+   "names": {
+    "country": "Japan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 124370947,
+    "areaKm2": 377915
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "JO",
+   "names": {
+    "country": "Jordan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11439213,
+    "areaKm2": 89318
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KZ",
+   "names": {
+    "country": "Kazakhstan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 20330104,
+    "areaKm2": 2724910
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KE",
+   "names": {
+    "country": "Kenya"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 55339003,
+    "areaKm2": 580367
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KI",
+   "names": {
+    "country": "Kiribati"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 132530,
+    "areaKm2": 811
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KW",
+   "names": {
+    "country": "Kuwait"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 4838782,
+    "areaKm2": 17818
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KG",
+   "names": {
+    "country": "Kyrgyzstan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 7073516,
+    "areaKm2": 199949
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LA",
+   "names": {
+    "country": "Laos"
+   },
+   "aliases": {
+    "country": [
+     "lao"
+    ]
+   },
+   "values": {
+    "pop2023": 7664993,
+    "areaKm2": 236800
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LV",
+   "names": {
+    "country": "Latvia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1882396,
+    "areaKm2": 64594
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LB",
+   "names": {
+    "country": "Lebanon"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5733493,
+    "areaKm2": 10452
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LS",
+   "names": {
+    "country": "Lesotho"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2311472,
+    "areaKm2": 30355
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LR",
+   "names": {
+    "country": "Liberia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5493031,
+    "areaKm2": 111369
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LY",
+   "names": {
+    "country": "Libya"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 7305659,
+    "areaKm2": 1759540
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LI",
+   "names": {
+    "country": "Liechtenstein"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 39598,
+    "areaKm2": 160
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LT",
+   "names": {
+    "country": "Lithuania"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2854099,
+    "areaKm2": 65286
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LU",
+   "names": {
+    "country": "Luxembourg"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 665098,
+    "areaKm2": 2586
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MG",
+   "names": {
+    "country": "Madagascar"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 31195932,
+    "areaKm2": 587041
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MW",
+   "names": {
+    "country": "Malawi"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 21104482,
+    "areaKm2": 118484
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MY",
+   "names": {
+    "country": "Malaysia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 35126298,
+    "areaKm2": 330621
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MV",
+   "names": {
+    "country": "Maldives"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 525994,
+    "areaKm2": 300
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ML",
+   "names": {
+    "country": "Mali"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 23769127,
+    "areaKm2": 1240192
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MT",
+   "names": {
+    "country": "Malta"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 532956,
+    "areaKm2": 315
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MH",
+   "names": {
+    "country": "Marshall Islands"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 38827,
+    "areaKm2": 181
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MR",
+   "names": {
+    "country": "Mauritania"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5022441,
+    "areaKm2": 1030700
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MU",
+   "names": {
+    "country": "Mauritius"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1273588,
+    "areaKm2": 2096
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MX",
+   "names": {
+    "country": "Mexico"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 129739759,
+    "areaKm2": 1964375
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "FM",
+   "names": {
+    "country": "Micronesia"
+   },
+   "aliases": {
+    "country": [
+     "federated states of micronesia"
+    ]
+   },
+   "values": {
+    "pop2023": 112630,
+    "areaKm2": 702
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MD",
+   "names": {
+    "country": "Moldova"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3067070,
+    "areaKm2": 33847
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MC",
+   "names": {
+    "country": "Monaco"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 38956,
+    "areaKm2": 2
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MN",
+   "names": {
+    "country": "Mongolia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3431932,
+    "areaKm2": 1564116
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ME",
+   "names": {
+    "country": "Montenegro"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 633552,
+    "areaKm2": 13888
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MA",
+   "names": {
+    "country": "Morocco"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 37712505,
+    "areaKm2": 446550
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MZ",
+   "names": {
+    "country": "Mozambique"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 33635160,
+    "areaKm2": 799380
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MM",
+   "names": {
+    "country": "Myanmar"
+   },
+   "aliases": {
+    "country": [
+     "burma"
+    ]
+   },
+   "values": {
+    "pop2023": 54133798,
+    "areaKm2": 676578
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NA",
+   "names": {
+    "country": "Namibia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2963095,
+    "areaKm2": 824292
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NR",
+   "names": {
+    "country": "Nauru"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11875,
+    "areaKm2": 21
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NP",
+   "names": {
+    "country": "Nepal"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 29964614,
+    "areaKm2": 147181
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NL",
+   "names": {
+    "country": "Netherlands"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 18092524,
+    "areaKm2": 41865
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NZ",
+   "names": {
+    "country": "New Zealand"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5172836,
+    "areaKm2": 268838
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NI",
+   "names": {
+    "country": "Nicaragua"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 6823613,
+    "areaKm2": 130373
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NE",
+   "names": {
+    "country": "Niger"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 26159867,
+    "areaKm2": 1267000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NG",
+   "names": {
+    "country": "Nigeria"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 227882945,
+    "areaKm2": 923768
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KP",
+   "names": {
+    "country": "North Korea"
+   },
+   "aliases": {
+    "country": [
+     "dprk",
+     "korea"
+    ]
+   },
+   "values": {
+    "pop2023": 26418204,
+    "areaKm2": 120538
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "MK",
+   "names": {
+    "country": "North Macedonia"
+   },
+   "aliases": {
+    "country": [
+     "macedonia"
+    ]
+   },
+   "values": {
+    "pop2023": 1831802,
+    "areaKm2": 25713
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "NO",
+   "names": {
+    "country": "Norway"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5519167,
+    "areaKm2": 386224
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "OM",
+   "names": {
+    "country": "Oman"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5049269,
+    "areaKm2": 309500
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PK",
+   "names": {
+    "country": "Pakistan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 247504495,
+    "areaKm2": 882363
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PW",
+   "names": {
+    "country": "Palau"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 17727,
+    "areaKm2": 459
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PA",
+   "names": {
+    "country": "Panama"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 4458759,
+    "areaKm2": 75320
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PG",
+   "names": {
+    "country": "Papua New Guinea"
+   },
+   "aliases": {
+    "country": [
+     "png"
+    ]
+   },
+   "values": {
+    "pop2023": 10389635,
+    "areaKm2": 462840
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PY",
+   "names": {
+    "country": "Paraguay"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 6844146,
+    "areaKm2": 406752
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PE",
+   "names": {
+    "country": "Peru"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 33845617,
+    "areaKm2": 1285216
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PH",
+   "names": {
+    "country": "Philippines"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 114891199,
+    "areaKm2": 300000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PL",
+   "names": {
+    "country": "Poland"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 38762844,
+    "areaKm2": 312685
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "PT",
+   "names": {
+    "country": "Portugal"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10430738,
+    "areaKm2": 92090
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "QA",
+   "names": {
+    "country": "Qatar"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2979082,
+    "areaKm2": 11586
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CG",
+   "names": {
+    "country": "Republic of the Congo"
+   },
+   "aliases": {
+    "country": [
+     "congo",
+     "congo brazzaville",
+     "congo republic"
+    ]
+   },
+   "values": {
+    "pop2023": 6182885,
+    "areaKm2": 342000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "RO",
+   "names": {
+    "country": "Romania"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 19118479,
+    "areaKm2": 238398
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "RU",
+   "names": {
+    "country": "Russia"
+   },
+   "aliases": {
+    "country": [
+     "russian federation"
+    ]
+   },
+   "values": {
+    "pop2023": 145440500,
+    "areaKm2": 17098246
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "RW",
+   "names": {
+    "country": "Rwanda"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 13954471,
+    "areaKm2": 26338
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KN",
+   "names": {
+    "country": "Saint Kitts and Nevis"
+   },
+   "aliases": {
+    "country": [
+     "st kitts and nevis",
+     "st kitts"
+    ]
+   },
+   "values": {
+    "pop2023": 46758,
+    "areaKm2": 261
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LC",
+   "names": {
+    "country": "Saint Lucia"
+   },
+   "aliases": {
+    "country": [
+     "st lucia"
+    ]
+   },
+   "values": {
+    "pop2023": 179285,
+    "areaKm2": 616
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "VC",
+   "names": {
+    "country": "Saint Vincent and the Grenadines"
+   },
+   "aliases": {
+    "country": [
+     "st vincent and the grenadines",
+     "st vincent"
+    ]
+   },
+   "values": {
+    "pop2023": 101323,
+    "areaKm2": 389
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "WS",
+   "names": {
+    "country": "Samoa"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 216663,
+    "areaKm2": 2842
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SM",
+   "names": {
+    "country": "San Marino"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 33733,
+    "areaKm2": 61
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ST",
+   "names": {
+    "country": "São Tomé and Príncipe"
+   },
+   "aliases": {
+    "country": [
+     "sao tome"
+    ]
+   },
+   "values": {
+    "pop2023": 230871,
+    "areaKm2": 964
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SA",
+   "names": {
+    "country": "Saudi Arabia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 32264292,
+    "areaKm2": 2149690
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SN",
+   "names": {
+    "country": "Senegal"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 18077573,
+    "areaKm2": 196712
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "RS",
+   "names": {
+    "country": "Serbia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 6773201,
+    "areaKm2": 88499
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SC",
+   "names": {
+    "country": "Seychelles"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 127951,
+    "areaKm2": 457
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SL",
+   "names": {
+    "country": "Sierra Leone"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 8460512,
+    "areaKm2": 72300
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SG",
+   "names": {
+    "country": "Singapore"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5789090,
+    "areaKm2": 745
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SK",
+   "names": {
+    "country": "Slovakia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 5518055,
+    "areaKm2": 49035
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SI",
+   "names": {
+    "country": "Slovenia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 2118396,
+    "areaKm2": 20273
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SB",
+   "names": {
+    "country": "Solomon Islands"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 800005,
+    "areaKm2": 28896
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SO",
+   "names": {
+    "country": "Somalia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 18358615,
+    "areaKm2": 637657
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ZA",
+   "names": {
+    "country": "South Africa"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 63212384,
+    "areaKm2": 1219090
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "KR",
+   "names": {
+    "country": "South Korea"
+   },
+   "aliases": {
+    "country": [
+     "korea"
+    ]
+   },
+   "values": {
+    "pop2023": 51748739,
+    "areaKm2": 100432
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SS",
+   "names": {
+    "country": "South Sudan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 11483374,
+    "areaKm2": 644329
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ES",
+   "names": {
+    "country": "Spain"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 47911579,
+    "areaKm2": 505370
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "LK",
+   "names": {
+    "country": "Sri Lanka"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 22971617,
+    "areaKm2": 67240
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SD",
+   "names": {
+    "country": "Sudan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 50042791,
+    "areaKm2": 1878000
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SR",
+   "names": {
+    "country": "Suriname"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 628886,
+    "areaKm2": 163820
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SE",
+   "names": {
+    "country": "Sweden"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10551494,
+    "areaKm2": 450295
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "CH",
+   "names": {
+    "country": "Switzerland"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 8870561,
+    "areaKm2": 41291
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "SY",
+   "names": {
+    "country": "Syria"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 23594623,
+    "areaKm2": 185180
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TJ",
+   "names": {
+    "country": "Tajikistan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 10389799,
+    "areaKm2": 144100
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TZ",
+   "names": {
+    "country": "Tanzania"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 66617606,
+    "areaKm2": 947303
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TH",
+   "names": {
+    "country": "Thailand"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 71702435,
+    "areaKm2": 513120
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TL",
+   "names": {
+    "country": "Timor-Leste"
+   },
+   "aliases": {
+    "country": [
+     "east timor"
+    ]
+   },
+   "values": {
+    "pop2023": 1384286,
+    "areaKm2": 14874
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TG",
+   "names": {
+    "country": "Togo"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9304337,
+    "areaKm2": 56785
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TO",
+   "names": {
+    "country": "Tonga"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 104597,
+    "areaKm2": 747
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TT",
+   "names": {
+    "country": "Trinidad and Tobago"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 1502932,
+    "areaKm2": 5127
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TN",
+   "names": {
+    "country": "Tunisia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 12200431,
+    "areaKm2": 163610
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TR",
+   "names": {
+    "country": "Türkiye"
+   },
+   "aliases": {
+    "country": [
+     "turkey"
+    ]
+   },
+   "values": {
+    "pop2023": 87270501,
+    "areaKm2": 783562
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TM",
+   "names": {
+    "country": "Turkmenistan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 7364438,
+    "areaKm2": 488100
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "TV",
+   "names": {
+    "country": "Tuvalu"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 9816,
+    "areaKm2": 26
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "UG",
+   "names": {
+    "country": "Uganda"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 48656601,
+    "areaKm2": 241550
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "UA",
+   "names": {
+    "country": "Ukraine"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 37732836,
+    "areaKm2": 603550
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "AE",
+   "names": {
+    "country": "United Arab Emirates"
+   },
+   "aliases": {
+    "country": [
+     "uae"
+    ]
+   },
+   "values": {
+    "pop2023": 10642081,
+    "areaKm2": 83600
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "GB",
+   "names": {
+    "country": "United Kingdom"
+   },
+   "aliases": {
+    "country": [
+     "uk",
+     "great britain",
+     "britain"
+    ]
+   },
+   "values": {
+    "pop2023": 68682962,
+    "areaKm2": 244376
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "US",
+   "names": {
+    "country": "United States"
+   },
+   "aliases": {
+    "country": [
+     "usa",
+     "us",
+     "united states of america",
+     "america"
+    ]
+   },
+   "values": {
+    "pop2023": 343477335,
+    "areaKm2": 9525067
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "UY",
+   "names": {
+    "country": "Uruguay"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 3388081,
+    "areaKm2": 176215
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "UZ",
+   "names": {
+    "country": "Uzbekistan"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 35652307,
+    "areaKm2": 447400
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "VU",
+   "names": {
+    "country": "Vanuatu"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 320409,
+    "areaKm2": 12189
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "VE",
+   "names": {
+    "country": "Venezuela"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 28300854,
+    "areaKm2": 912050
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "VN",
+   "names": {
+    "country": "Vietnam"
+   },
+   "aliases": {
+    "country": [
+     "viet nam"
+    ]
+   },
+   "values": {
+    "pop2023": 100352192,
+    "areaKm2": 331340
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "YE",
+   "names": {
+    "country": "Yemen"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 39390799,
+    "areaKm2": 455503
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ZM",
+   "names": {
+    "country": "Zambia"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 20723965,
+    "areaKm2": 752612
+   },
+   "tags": [
+    "un"
+   ]
+  },
+  {
+   "key": "ZW",
+   "names": {
+    "country": "Zimbabwe"
+   },
+   "aliases": {
+    "country": []
+   },
+   "values": {
+    "pop2023": 16340822,
+    "areaKm2": 390757
+   },
+   "tags": [
+    "un"
+   ]
+  }
+ ]
+}

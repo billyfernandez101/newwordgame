@@ -1,7 +1,7 @@
 /**
  * Builds new days for data/schedule.json. Pure: takes the existing schedule and returns days to append.
  *
- * Hard rules: append-only (existing days never change), verified prompts only, five per day,
+ * Hard rules: append-only (existing days never change), verified non-retired prompts only, five per day,
  * no two prompts on a day with the same dataset + attribute, spoiler order (first use only),
  * no repeats while any verified prompt is unused, repeats only after 180 days.
  * Soft rule: prompts with the same dataset + attribute + direction ≥ 7 days apart. Relaxed
@@ -76,7 +76,7 @@ export function planSchedule(
   const budget = opts.nodeBudget ?? 200_000;
   const warnings: string[] = [];
 
-  const prompts = allPrompts.filter((p) => p.verified);
+  const prompts = allPrompts.filter((p) => p.verified && !p.retired);
   const byId = new Map(prompts.map((p) => [p.id, p]));
   const allById = new Map(allPrompts.map((p) => [p.id, p]));
 

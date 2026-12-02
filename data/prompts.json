@@ -160,6 +160,39 @@
     "Johannesburg",
     "Casablanca"
    ]
+  },
+  "not_un_member": {
+   "message": "Only UN member states count.",
+   "answers": [
+    "Vatican City",
+    "Vatican",
+    "Holy See",
+    "Palestine",
+    "State of Palestine",
+    "Taiwan",
+    "Kosovo",
+    "Western Sahara",
+    "Greenland",
+    "Puerto Rico",
+    "Hong Kong",
+    "Macau",
+    "Macao",
+    "Gibraltar",
+    "Bermuda",
+    "Faroe Islands",
+    "Cook Islands",
+    "Niue",
+    "Scotland",
+    "England",
+    "Wales",
+    "Northern Ireland",
+    "Somaliland",
+    "Northern Cyprus",
+    "Abkhazia",
+    "South Ossetia",
+    "Transnistria",
+    "Antarctica"
+   ]
   }
  },
  "prompts": [
@@ -486,7 +519,8 @@
    },
    "expectedRecord": "Trenton",
    "validAnswers": 9,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "ne-cap-west",
@@ -511,7 +545,8 @@
    },
    "expectedRecord": "Harrisburg",
    "validAnswers": 9,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "ne-area-big",
@@ -537,7 +572,8 @@
    },
    "expectedRecord": "New York",
    "validAnswers": 9,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "mw-cap-south",
@@ -562,7 +598,8 @@
    },
    "expectedRecord": "Jefferson City",
    "validAnswers": 12,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "mw-cap-east",
@@ -587,7 +624,8 @@
    },
    "expectedRecord": "Columbus",
    "validAnswers": 12,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "mw-cap-smallpop",
@@ -613,7 +651,8 @@
    },
    "expectedRecord": "Pierre",
    "validAnswers": 12,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "mw-area-small",
@@ -639,7 +678,8 @@
    },
    "expectedRecord": "Indiana",
    "validAnswers": 12,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "mw-join-early",
@@ -664,7 +704,8 @@
    },
    "expectedRecord": "Ohio",
    "validAnswers": 12,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "s-cap-west",
@@ -689,7 +730,8 @@
    },
    "expectedRecord": "Austin",
    "validAnswers": 16,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "s-cap-high",
@@ -715,7 +757,8 @@
    },
    "expectedRecord": "Oklahoma City",
    "validAnswers": 16,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "s-cap-smallpop",
@@ -741,7 +784,8 @@
    },
    "expectedRecord": "Frankfort",
    "validAnswers": 16,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "s-join-late",
@@ -766,7 +810,8 @@
    },
    "expectedRecord": "Oklahoma",
    "validAnswers": 16,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "w-cap-east",
@@ -791,7 +836,8 @@
    },
    "expectedRecord": "Cheyenne",
    "validAnswers": 13,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "w-cap-smallpop",
@@ -817,7 +863,8 @@
    },
    "expectedRecord": "Helena",
    "validAnswers": 13,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "w-join-early",
@@ -842,7 +889,8 @@
    },
    "expectedRecord": "California",
    "validAnswers": 13,
-   "verified": true
+   "verified": true,
+   "retired": true
   },
   {
    "id": "elem-heavy",
@@ -925,6 +973,124 @@
    "format": {
     "type": "lat"
    },
+   "verified": false
+  },
+  {
+   "id": "country-pop-big",
+   "text": "Name a country with as many people as you can.",
+   "rules": "[UN members; UN estimate for July 2023]",
+   "attribute": "pop2023",
+   "direction": "max",
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "India",
+   "validAnswers": 193,
+   "dataset": "countries",
+   "answerField": "country",
+   "filter": {},
+   "nearMissSets": [
+    "not_un_member"
+   ],
+   "verified": false
+  },
+  {
+   "id": "country-pop-small",
+   "text": "Name a country with as few people as you can.",
+   "rules": "[UN members; UN estimate for July 2023]",
+   "attribute": "pop2023",
+   "direction": "min",
+   "format": {
+    "type": "number",
+    "unit": "people"
+   },
+   "expectedRecord": "Tuvalu",
+   "validAnswers": 193,
+   "dataset": "countries",
+   "answerField": "country",
+   "filter": {},
+   "nearMissSets": [
+    "not_un_member"
+   ],
+   "verified": false
+  },
+  {
+   "id": "country-area-small",
+   "text": "Name a country with as little area as you can.",
+   "rules": "[UN members; total area]",
+   "attribute": "areaKm2",
+   "direction": "min",
+   "format": {
+    "type": "number",
+    "unit": "km²"
+   },
+   "expectedRecord": "Monaco",
+   "validAnswers": 193,
+   "dataset": "countries",
+   "answerField": "country",
+   "filter": {},
+   "nearMissSets": [
+    "not_un_member"
+   ],
+   "verified": false
+  },
+  {
+   "id": "cap-west",
+   "text": "Name a US state capital as far west as you can.",
+   "rules": "[all 50 state capitals]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capLon",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "lon"
+   },
+   "expectedRecord": "Honolulu",
+   "validAnswers": 50,
+   "verified": false
+  },
+  {
+   "id": "cap-low",
+   "text": "Name a US state capital at as low an elevation as you can.",
+   "rules": "[city's official elevation]",
+   "dataset": "us_states",
+   "answerField": "capital",
+   "attribute": "capElevFt",
+   "direction": "min",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_capital"
+   ],
+   "format": {
+    "type": "number",
+    "unit": "ft"
+   },
+   "expectedRecord": "Providence",
+   "validAnswers": 50,
+   "verified": false
+  },
+  {
+   "id": "pres-old",
+   "text": "Name a US president who was as old as possible when first taking office.",
+   "rules": "[age on first day in office]",
+   "dataset": "us_presidents",
+   "answerField": "name",
+   "attribute": "ageDays",
+   "direction": "max",
+   "filter": {},
+   "nearMissSets": [
+    "not_a_president"
+   ],
+   "format": {
+    "type": "ageDays"
+   },
+   "expectedRecord": "Joe Biden",
+   "validAnswers": 45,
    "verified": false
   }
  ]

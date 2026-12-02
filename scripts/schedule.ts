@@ -1,6 +1,7 @@
 /**
- * npm run schedule [-- --days N] [--start YYYY-MM-DD] [--dry-run]
- * Appends days to data/schedule.json. Never changes today or any existing day.
+ * npm run schedule [-- --days N] [--start YYYY-MM-DD] [--dry-run] [--rebuild-future]
+ * Appends days to data/schedule.json. Never changes today or any past day.
+ * --rebuild-future first drops the days AFTER today (e.g. after retiring prompts), then re-plans them.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -23,7 +24,11 @@ const today = localDateStr();
 
 if (start && !/^\d{4}-\d{2}-\d{2}$/.test(start)) throw new Error('--start must be YYYY-MM-DD');
 
-const existing = JSON.parse(readFileSync(file, 'utf8')) as Schedule;
+const rebuildFuture = args.includes('--rebuild-future');
+const onDisk = JSON.parse(readFileSync(file, 'utf8')) as Schedule;
+const dropped = rebuildFuture ? Object.keys(onDisk).filter((d) => d > today) : [];
+const existing: Schedule = Object.fromEntries(Object.entries(onDisk).filter(([d]) => !dropped.includes(d)));
+if (dropped.length) console.log(`--rebuild-future: dropped ${dropped.length} future day(s) (${dropped[0]} → ${dropped.at(-1)}); today and past days are kept.`);
 const result = planSchedule(existing, BANK.prompts, DATASETS, { today, start, days });
 const merged: Schedule = { ...existing, ...result.added };
 
@@ -43,11 +48,11 @@ for (const d of addedDates) {
 }
 if (result.spacingUsed !== null) console.log(`Spacing between related prompts: at least ${result.spacingUsed} day(s).`);
 
-const verified = BANK.prompts.filter((p) => p.verified).length;
+const verified = BANK.prompts.filter((p) => p.verified && !p.retired).length;
 const warnings = [...result.warnings];
 if (result.unused.length) {
   warnings.push(
-    `${result.unused.length} of ${verified} verified prompt(s) couldn't be placed without breaking a rule: ${result.unused.join(', ')}.`,
+    `${result.unused.length} of ${verified} schedulable (verified, not retired) prompt(s) couldn't be placed without breaking a rule: ${result.unused.join(', ')}.`,
   );
 }
 const remaining = futureDays(merged, today);
