@@ -56,6 +56,7 @@ export const CONFIG = {
    */
   sharedAliases: {
     us_presidents: ['george bush'],
+    countries: ['congo', 'korea'],
   } as Record<string, string[]>,
 
   /** Tags that mean "a region". A prompt filtered by one of these must have `rulesDetail`. */

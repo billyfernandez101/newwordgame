@@ -56,6 +56,8 @@ export interface Prompt {
   expectedRecord: string;
   validAnswers: number;
   verified: boolean;
+  /** Retired prompts stay in the bank (past games still show them) but are never scheduled again. */
+  retired?: boolean;
 }
 
 export interface NearMissSet {

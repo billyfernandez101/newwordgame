@@ -11,8 +11,11 @@ const byId = new Map(BANK.prompts.map((p) => [p.id, p]));
 const plan = (existing: Schedule = {}, prompts = BANK.prompts, extra = {}) =>
   planSchedule(existing, prompts, DATASETS, { today: TODAY, days: 30, ...extra });
 
-describe('scheduler with the shipped bank', () => {
-  const r = plan();
+// The original 31-prompt bank (before the Census-region prompts were retired): the tight 6-day case.
+const ORIGINAL = BANK.prompts.filter((p) => p.verified).map((p) => ({ ...p, retired: false }));
+
+describe('scheduler with the original 31-prompt bank', () => {
+  const r = plan({}, ORIGINAL);
 
   it('fills 6 days of 5 and warns that the bank is small', () => {
     expect(Object.keys(r.added)).toHaveLength(6);
@@ -31,7 +34,7 @@ describe('scheduler with the shipped bank', () => {
 
   it('schedules every spoiled prompt before the prompt that spoils it', () => {
     const dateOf = new Map(Object.entries(r.added).flatMap(([d, ids]) => ids.map((id) => [id, d] as const)));
-    const pairs = findSpoilers(BANK.prompts, DATASETS, CONFIG.ladderTopRanks);
+    const pairs = findSpoilers(ORIGINAL, DATASETS, CONFIG.ladderTopRanks);
     expect(pairs.length).toBeGreaterThan(0);
     for (const { spoiler, spoiled } of pairs) {
       const a = dateOf.get(spoiler);
@@ -40,7 +43,7 @@ describe('scheduler with the shipped bank', () => {
       expect(b, `${spoiled} must be scheduled if ${spoiler} is`).toBeDefined();
       expect(b! < a, `${spoiled} (${b}) before ${spoiler} (${a})`).toBe(true);
     }
-    expect(checkSchedule(r.added, BANK.prompts, DATASETS)).toEqual([]);
+    expect(checkSchedule(r.added, ORIGINAL, DATASETS)).toEqual([]);
   });
 
   it('has no repeats', () => {
@@ -49,7 +52,7 @@ describe('scheduler with the shipped bank', () => {
   });
 
   it('leaves out a prompt that blocks nothing (not one that must come first)', () => {
-    const pairs = findSpoilers(BANK.prompts, DATASETS, CONFIG.ladderTopRanks);
+    const pairs = findSpoilers(ORIGINAL, DATASETS, CONFIG.ladderTopRanks);
     const mustComeFirst = new Set(pairs.map((p) => p.spoiled));
     for (const id of r.unused) expect(mustComeFirst.has(id)).toBe(false);
   });
@@ -64,13 +67,22 @@ describe('scheduler rules', () => {
     // Adding verified prompts later appends after the last existing day.
     const more = BANK.prompts.map((p) => ({ ...p, id: `${p.id}-v2` }));
     const grown = plan(first.added, [...BANK.prompts, ...more]);
-    for (const d of Object.keys(grown.added)) expect(d > '2026-12-06').toBe(true);
+    for (const d of Object.keys(grown.added)) expect(d > first.lastDate!).toBe(true);
   });
 
   it('never schedules a day before today, even if the schedule ran out in the past', () => {
     const old: Schedule = { '2026-11-01': ['cap-north-c', 'cap-east', 'cap-high', 'join-early', 'elem-heavy'] };
     const r = plan(old);
     expect(r.firstDate).toBe(TODAY);
+  });
+
+  it('never schedules retired prompts', () => {
+    const prompts = BANK.prompts.map((p) => (p.id === 'elem-heavy' ? { ...p, retired: true } : p));
+    expect(Object.values(plan({}, prompts).added).flat()).not.toContain('elem-heavy');
+    // The shipped bank's retired Census-region prompts never appear either.
+    const retired = new Set(BANK.prompts.filter((p) => p.retired).map((p) => p.id));
+    expect(retired.size).toBe(15);
+    expect(Object.values(plan().added).flat().filter((id) => retired.has(id))).toEqual([]);
   });
 
   it('uses verified prompts only', () => {

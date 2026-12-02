@@ -11,7 +11,8 @@ A daily superlative trivia game. Static site: Vite + TypeScript, no backend.
 | `npm test` | Run unit tests (Vitest) |
 | `npm run validate` | Check `/data` and print each prompt's top 3 answers |
 | `npm run try -- <prompt-id> "<answer>" ...` | Run answers through the matcher and scorer |
-| `npm run schedule [-- --days N --start YYYY-MM-DD --dry-run]` | Append days to `data/schedule.json` (never changes existing days) |
+| `npm run schedule [-- --days N --start YYYY-MM-DD --dry-run --rebuild-future]` | Append days to `data/schedule.json`. Never changes today or past days; `--rebuild-future` re-plans the days after today |
+| `npm run build:countries [-- --write-prompts]` | Fetch UN member population and area from Wikipedia into `data/datasets/countries.json` |
 | `npm run build:world-capitals [-- --write-prompts]` | Fetch capital coordinates from Wikipedia into `data/datasets/world_capitals.json` (needs access to en.wikipedia.org) |
 | `npm run build` | Typecheck and build the static site into `dist/` |
 
@@ -44,3 +45,7 @@ Every push to `main` runs the tests and publishes the site to GitHub Pages (`.gi
 ## World capitals
 
 `scripts/world-capitals/capitals.ts` lists which city counts as each country's capital (193 UN members, Vatican City, Palestine; countries with several capitals get one entry per capital, with the choices documented at the top of the file). `npm run build:world-capitals -- --write-prompts` reads each city's coordinates from its Wikipedia article, writes the dataset (with the article revision id per entity), and adds `wcap-north` / `wcap-south` as `verified: false`. The dataset is registered in `src/data/index.ts`. Both prompts stay out of the schedule until a human checks the `npm run validate` printout and sets `verified: true`. Ramallah is pending: its Wikipedia article has no coordinates yet (see `capitals.ts`).
+
+## Retired prompts
+
+A prompt with `"retired": true` stays in `data/prompts.json` (so past games still show it) but is never scheduled again. The 15 Census-region prompts (Northeast, Midwest, South, West) are retired in favor of prompts with no regional qualifier.

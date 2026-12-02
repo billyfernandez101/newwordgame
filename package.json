@@ -13,7 +13,8 @@
     "validate": "tsx scripts/validate.ts",
     "schedule": "tsx scripts/schedule.ts",
     "try": "tsx scripts/try.ts",
-    "build:world-capitals": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/build-world-capitals.ts"
+    "build:world-capitals": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/build-world-capitals.ts",
+    "build:countries": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/build-countries.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
