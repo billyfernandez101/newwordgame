@@ -30,6 +30,9 @@ Open `/?day=YYYY-MM-DD` to preview any scheduled day. It uses a separate save (`
 
 ## Deploying
 
+Every push to `main` runs the tests and publishes the site to GitHub Pages (`.github/workflows/deploy.yml`); pull requests run the same checks without publishing. The site is at https://billyfernandez101.github.io/newwordgame/.
+
+
 `npm run build` writes a static site to `dist/`. It uses relative asset paths, so it works from a domain root or a subfolder (GitHub Pages project sites included). Upload `dist/` to GitHub Pages, Netlify, or Vercel; there's no server or environment config.
 
 ## Design notes
