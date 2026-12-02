@@ -1,0 +1,1151 @@
+{
+ "id": "us_states",
+ "source": "Wikipedia (city infoboxes, 'List of U.S. states and territories by area', 'List of U.S. states by date of admission to the Union'), fetched 2026-12-01. Des Moines coordinates and Albany population filled manually.",
+ "fields": {
+  "state": "State name",
+  "capital": "Capital city"
+ },
+ "attributes": {
+  "capLat": "Capital latitude (decimal degrees, + = north)",
+  "capLon": "Capital longitude (decimal degrees, − = west)",
+  "capElevFt": "Capital elevation in feet (infobox value)",
+  "capPop2020": "Capital city population, 2020 census",
+  "areaSqMi": "State total area incl. water, sq mi",
+  "statehood": "Date admitted or Constitution ratified"
+ },
+ "tagsInfo": {
+  "northeast|midwest|south|west": "US Census Bureau region",
+  "noncontiguous": "Alaska and Hawaii",
+  "original13": "The 13 original states"
+ },
+ "entities": [
+  {
+   "key": "AL",
+   "names": {
+    "state": "Alabama",
+    "capital": "Montgomery"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 32.3675,
+    "capLon": -86.3,
+    "capElevFt": 240,
+    "capPop2020": 200603,
+    "areaSqMi": 52420,
+    "statehood": "1819-12-14"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "AK",
+   "names": {
+    "state": "Alaska",
+    "capital": "Juneau"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 58.3,
+    "capLon": -134.4161,
+    "capElevFt": 33,
+    "capPop2020": 32255,
+    "areaSqMi": 665384,
+    "statehood": "1959-01-03"
+   },
+   "tags": [
+    "west",
+    "noncontiguous"
+   ]
+  },
+  {
+   "key": "AZ",
+   "names": {
+    "state": "Arizona",
+    "capital": "Phoenix"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 33.4483,
+    "capLon": -112.0739,
+    "capElevFt": 1086,
+    "capPop2020": 1608139,
+    "areaSqMi": 113990,
+    "statehood": "1912-02-14"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "AR",
+   "names": {
+    "state": "Arkansas",
+    "capital": "Little Rock"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 34.7444,
+    "capLon": -92.2881,
+    "capElevFt": 279,
+    "capPop2020": 202591,
+    "areaSqMi": 53179,
+    "statehood": "1836-06-15"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "CA",
+   "names": {
+    "state": "California",
+    "capital": "Sacramento"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 38.5811,
+    "capLon": -121.4939,
+    "capElevFt": 26,
+    "capPop2020": 524943,
+    "areaSqMi": 163695,
+    "statehood": "1850-09-09"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "CO",
+   "names": {
+    "state": "Colorado",
+    "capital": "Denver"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.74,
+    "capLon": -104.99,
+    "capElevFt": 5280,
+    "capPop2020": 715522,
+    "areaSqMi": 104094,
+    "statehood": "1876-08-01"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "CT",
+   "names": {
+    "state": "Connecticut",
+    "capital": "Hartford"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 41.7625,
+    "capLon": -72.6742,
+    "capElevFt": 30,
+    "capPop2020": 121054,
+    "areaSqMi": 5543,
+    "statehood": "1788-01-09"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "DE",
+   "names": {
+    "state": "Delaware",
+    "capital": "Dover"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.1581,
+    "capLon": -75.5244,
+    "capElevFt": 30,
+    "capPop2020": 40191,
+    "areaSqMi": 2489,
+    "statehood": "1787-12-07"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "FL",
+   "names": {
+    "state": "Florida",
+    "capital": "Tallahassee"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 30.4419,
+    "capLon": -84.2819,
+    "capElevFt": 125,
+    "capPop2020": 196169,
+    "areaSqMi": 65758,
+    "statehood": "1845-03-03"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "GA",
+   "names": {
+    "state": "Georgia",
+    "capital": "Atlanta"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 33.7489,
+    "capLon": -84.39,
+    "capElevFt": 1050,
+    "capPop2020": 498715,
+    "areaSqMi": 59425,
+    "statehood": "1788-01-02"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "HI",
+   "names": {
+    "state": "Hawaii",
+    "capital": "Honolulu"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 21.3,
+    "capLon": -157.85,
+    "capElevFt": 16,
+    "capPop2020": 350964,
+    "areaSqMi": 10932,
+    "statehood": "1959-08-21"
+   },
+   "tags": [
+    "west",
+    "noncontiguous"
+   ]
+  },
+  {
+   "key": "ID",
+   "names": {
+    "state": "Idaho",
+    "capital": "Boise"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 43.6158,
+    "capLon": -116.2017,
+    "capElevFt": 2704,
+    "capPop2020": 235684,
+    "areaSqMi": 83569,
+    "statehood": "1890-07-03"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "IL",
+   "names": {
+    "state": "Illinois",
+    "capital": "Springfield"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.7975,
+    "capLon": -89.645,
+    "capElevFt": 600,
+    "capPop2020": 114394,
+    "areaSqMi": 57914,
+    "statehood": "1818-12-03"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "IN",
+   "names": {
+    "state": "Indiana",
+    "capital": "Indianapolis"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.7686,
+    "capLon": -86.1581,
+    "capElevFt": 718,
+    "capPop2020": 887642,
+    "areaSqMi": 36420,
+    "statehood": "1816-12-11"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "IA",
+   "names": {
+    "state": "Iowa",
+    "capital": "Des Moines"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 41.5908,
+    "capLon": -93.6208,
+    "capElevFt": 794,
+    "capPop2020": 214133,
+    "areaSqMi": 56273,
+    "statehood": "1846-12-28"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "KS",
+   "names": {
+    "state": "Kansas",
+    "capital": "Topeka"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.0347,
+    "capLon": -95.6956,
+    "capElevFt": 938,
+    "capPop2020": 126587,
+    "areaSqMi": 82278,
+    "statehood": "1861-01-29"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "KY",
+   "names": {
+    "state": "Kentucky",
+    "capital": "Frankfort"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 38.2,
+    "capLon": -84.8667,
+    "capElevFt": 505,
+    "capPop2020": 28602,
+    "areaSqMi": 40408,
+    "statehood": "1792-06-01"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "LA",
+   "names": {
+    "state": "Louisiana",
+    "capital": "Baton Rouge"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 30.4475,
+    "capLon": -91.1786,
+    "capElevFt": 46,
+    "capPop2020": 227470,
+    "areaSqMi": 52378,
+    "statehood": "1812-04-30"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "ME",
+   "names": {
+    "state": "Maine",
+    "capital": "Augusta"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 44.3106,
+    "capLon": -69.7794,
+    "capElevFt": 174,
+    "capPop2020": 18899,
+    "areaSqMi": 35380,
+    "statehood": "1820-03-15"
+   },
+   "tags": [
+    "northeast"
+   ]
+  },
+  {
+   "key": "MD",
+   "names": {
+    "state": "Maryland",
+    "capital": "Annapolis"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 38.9731,
+    "capLon": -76.5011,
+    "capElevFt": 43,
+    "capPop2020": 40812,
+    "areaSqMi": 12406,
+    "statehood": "1788-04-28"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "MA",
+   "names": {
+    "state": "Massachusetts",
+    "capital": "Boston"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 42.3603,
+    "capLon": -71.0578,
+    "capElevFt": 46,
+    "capPop2020": 675647,
+    "areaSqMi": 10554,
+    "statehood": "1788-02-06"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "MI",
+   "names": {
+    "state": "Michigan",
+    "capital": "Lansing"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 42.7142,
+    "capLon": -84.56,
+    "capElevFt": 853,
+    "capPop2020": 112644,
+    "areaSqMi": 96714,
+    "statehood": "1837-01-26"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "MN",
+   "names": {
+    "state": "Minnesota",
+    "capital": "Saint Paul"
+   },
+   "aliases": {
+    "state": [],
+    "capital": [
+     "st paul"
+    ]
+   },
+   "values": {
+    "capLat": 44.9478,
+    "capLon": -93.1039,
+    "capElevFt": 824,
+    "capPop2020": 311527,
+    "areaSqMi": 86936,
+    "statehood": "1858-05-11"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "MS",
+   "names": {
+    "state": "Mississippi",
+    "capital": "Jackson"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 32.2989,
+    "capLon": -90.1847,
+    "capElevFt": 361,
+    "capPop2020": 153701,
+    "areaSqMi": 48432,
+    "statehood": "1817-12-10"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "MO",
+   "names": {
+    "state": "Missouri",
+    "capital": "Jefferson City"
+   },
+   "aliases": {
+    "state": [],
+    "capital": [
+     "jefferson"
+    ]
+   },
+   "values": {
+    "capLat": 38.5678,
+    "capLon": -92.1758,
+    "capElevFt": 630,
+    "capPop2020": 43228,
+    "areaSqMi": 69707,
+    "statehood": "1821-08-10"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "MT",
+   "names": {
+    "state": "Montana",
+    "capital": "Helena"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 46.5964,
+    "capLon": -112.0264,
+    "capElevFt": 3996,
+    "capPop2020": 32091,
+    "areaSqMi": 147040,
+    "statehood": "1889-11-08"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "NE",
+   "names": {
+    "state": "Nebraska",
+    "capital": "Lincoln"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 40.8103,
+    "capLon": -96.6747,
+    "capElevFt": 1201,
+    "capPop2020": 291082,
+    "areaSqMi": 77348,
+    "statehood": "1867-03-01"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "NV",
+   "names": {
+    "state": "Nevada",
+    "capital": "Carson City"
+   },
+   "aliases": {
+    "state": [],
+    "capital": [
+     "carson"
+    ]
+   },
+   "values": {
+    "capLat": 39.1644,
+    "capLon": -119.7669,
+    "capElevFt": 4682,
+    "capPop2020": 58639,
+    "areaSqMi": 110572,
+    "statehood": "1864-10-31"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "NH",
+   "names": {
+    "state": "New Hampshire",
+    "capital": "Concord"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 43.2067,
+    "capLon": -71.5381,
+    "capElevFt": 272,
+    "capPop2020": 43976,
+    "areaSqMi": 9349,
+    "statehood": "1788-06-21"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "NJ",
+   "names": {
+    "state": "New Jersey",
+    "capital": "Trenton"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 40.2203,
+    "capLon": -74.7658,
+    "capElevFt": 59,
+    "capPop2020": 90871,
+    "areaSqMi": 8723,
+    "statehood": "1787-12-18"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "NM",
+   "names": {
+    "state": "New Mexico",
+    "capital": "Santa Fe"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 35.6875,
+    "capLon": -105.9386,
+    "capElevFt": 6998,
+    "capPop2020": 87505,
+    "areaSqMi": 121590,
+    "statehood": "1912-01-06"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "NY",
+   "names": {
+    "state": "New York",
+    "capital": "Albany"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 42.6525,
+    "capLon": -73.7572,
+    "capElevFt": 148,
+    "capPop2020": 99224,
+    "areaSqMi": 54555,
+    "statehood": "1788-07-26"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "NC",
+   "names": {
+    "state": "North Carolina",
+    "capital": "Raleigh"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 35.8542,
+    "capLon": -78.7619,
+    "capElevFt": 331,
+    "capPop2020": 467665,
+    "areaSqMi": 53819,
+    "statehood": "1789-11-21"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "ND",
+   "names": {
+    "state": "North Dakota",
+    "capital": "Bismarck"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 46.8146,
+    "capLon": -100.7686,
+    "capElevFt": 1745,
+    "capPop2020": 73622,
+    "areaSqMi": 70698,
+    "statehood": "1889-11-02"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "OH",
+   "names": {
+    "state": "Ohio",
+    "capital": "Columbus"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 39.9622,
+    "capLon": -83.0006,
+    "capElevFt": 791,
+    "capPop2020": 905748,
+    "areaSqMi": 44826,
+    "statehood": "1803-03-01"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "OK",
+   "names": {
+    "state": "Oklahoma",
+    "capital": "Oklahoma City"
+   },
+   "aliases": {
+    "state": [],
+    "capital": [
+     "okc"
+    ]
+   },
+   "values": {
+    "capLat": 35.4686,
+    "capLon": -97.5214,
+    "capElevFt": 1198,
+    "capPop2020": 681054,
+    "areaSqMi": 69899,
+    "statehood": "1907-11-16"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "OR",
+   "names": {
+    "state": "Oregon",
+    "capital": "Salem"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 44.94,
+    "capLon": -123.0389,
+    "capElevFt": 177,
+    "capPop2020": 175535,
+    "areaSqMi": 98379,
+    "statehood": "1859-02-14"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "PA",
+   "names": {
+    "state": "Pennsylvania",
+    "capital": "Harrisburg"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 40.2697,
+    "capLon": -76.8756,
+    "capElevFt": 335,
+    "capPop2020": 50099,
+    "areaSqMi": 46054,
+    "statehood": "1787-12-12"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "RI",
+   "names": {
+    "state": "Rhode Island",
+    "capital": "Providence"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 41.8236,
+    "capLon": -71.4222,
+    "capElevFt": 10,
+    "capPop2020": 190934,
+    "areaSqMi": 1545,
+    "statehood": "1790-05-29"
+   },
+   "tags": [
+    "northeast",
+    "original13"
+   ]
+  },
+  {
+   "key": "SC",
+   "names": {
+    "state": "South Carolina",
+    "capital": "Columbia"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 34.0006,
+    "capLon": -81.0347,
+    "capElevFt": 276,
+    "capPop2020": 136632,
+    "areaSqMi": 32020,
+    "statehood": "1788-05-23"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "SD",
+   "names": {
+    "state": "South Dakota",
+    "capital": "Pierre"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 44.3747,
+    "capLon": -100.3206,
+    "capElevFt": 1700,
+    "capPop2020": 14091,
+    "areaSqMi": 77116,
+    "statehood": "1889-11-02"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "TN",
+   "names": {
+    "state": "Tennessee",
+    "capital": "Nashville"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 36.1622,
+    "capLon": -86.7744,
+    "capElevFt": 554,
+    "capPop2020": 689447,
+    "areaSqMi": 42144,
+    "statehood": "1796-06-01"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "TX",
+   "names": {
+    "state": "Texas",
+    "capital": "Austin"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 30.2672,
+    "capLon": -97.7431,
+    "capElevFt": 607,
+    "capPop2020": 961855,
+    "areaSqMi": 268596,
+    "statehood": "1845-12-29"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "UT",
+   "names": {
+    "state": "Utah",
+    "capital": "Salt Lake City"
+   },
+   "aliases": {
+    "state": [],
+    "capital": [
+     "slc",
+     "salt lake"
+    ]
+   },
+   "values": {
+    "capLat": 40.7608,
+    "capLon": -111.8911,
+    "capElevFt": 4265,
+    "capPop2020": 199723,
+    "areaSqMi": 84897,
+    "statehood": "1896-01-04"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "VT",
+   "names": {
+    "state": "Vermont",
+    "capital": "Montpelier"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 44.2597,
+    "capLon": -72.5647,
+    "capElevFt": 528,
+    "capPop2020": 8074,
+    "areaSqMi": 9616,
+    "statehood": "1791-03-04"
+   },
+   "tags": [
+    "northeast"
+   ]
+  },
+  {
+   "key": "VA",
+   "names": {
+    "state": "Virginia",
+    "capital": "Richmond"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 37.5408,
+    "capLon": -77.4367,
+    "capElevFt": 213,
+    "capPop2020": 226610,
+    "areaSqMi": 42775,
+    "statehood": "1788-06-25"
+   },
+   "tags": [
+    "south",
+    "original13"
+   ]
+  },
+  {
+   "key": "WA",
+   "names": {
+    "state": "Washington",
+    "capital": "Olympia"
+   },
+   "aliases": {
+    "state": [
+     "washington state"
+    ],
+    "capital": []
+   },
+   "values": {
+    "capLat": 47.0378,
+    "capLon": -122.9008,
+    "capElevFt": 95,
+    "capPop2020": 55605,
+    "areaSqMi": 71298,
+    "statehood": "1889-11-11"
+   },
+   "tags": [
+    "west"
+   ]
+  },
+  {
+   "key": "WV",
+   "names": {
+    "state": "West Virginia",
+    "capital": "Charleston"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 38.3498,
+    "capLon": -81.6326,
+    "capElevFt": 597,
+    "capPop2020": 48864,
+    "areaSqMi": 24230,
+    "statehood": "1863-06-20"
+   },
+   "tags": [
+    "south"
+   ]
+  },
+  {
+   "key": "WI",
+   "names": {
+    "state": "Wisconsin",
+    "capital": "Madison"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 43.0747,
+    "capLon": -89.3842,
+    "capElevFt": 873,
+    "capPop2020": 269840,
+    "areaSqMi": 65496,
+    "statehood": "1848-05-29"
+   },
+   "tags": [
+    "midwest"
+   ]
+  },
+  {
+   "key": "WY",
+   "names": {
+    "state": "Wyoming",
+    "capital": "Cheyenne"
+   },
+   "aliases": {
+    "state": [],
+    "capital": []
+   },
+   "values": {
+    "capLat": 41.1211,
+    "capLon": -104.7897,
+    "capElevFt": 6086,
+    "capPop2020": 65132,
+    "areaSqMi": 97813,
+    "statehood": "1890-07-10"
+   },
+   "tags": [
+    "west"
+   ]
+  }
+ ]
+}

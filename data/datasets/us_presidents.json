@@ -1,0 +1,847 @@
+{
+ "id": "us_presidents",
+ "source": "Wikipedia, 'List of presidents of the United States by age', fetched 2026-12-01. Each person once; age at FIRST inauguration (Cleveland 1885, Trump 2017).",
+ "fields": {
+  "name": "President"
+ },
+ "attributes": {
+  "ageDays": "Age in days at first inauguration"
+ },
+ "sharedSurnames": [
+  "Adams",
+  "Harrison",
+  "Johnson",
+  "Roosevelt",
+  "Bush"
+ ],
+ "entities": [
+  {
+   "key": "1",
+   "names": {
+    "name": "George Washington"
+   },
+   "aliases": {
+    "name": [
+     "washington"
+    ]
+   },
+   "surname": "Washington",
+   "values": {
+    "ageDays": 20887
+   },
+   "birth": "1732-02-22",
+   "firstInauguration": "1789-04-30",
+   "tags": []
+  },
+  {
+   "key": "2",
+   "names": {
+    "name": "John Adams"
+   },
+   "aliases": {
+    "name": []
+   },
+   "surname": "Adams",
+   "values": {
+    "ageDays": 22406
+   },
+   "birth": "1735-10-30",
+   "firstInauguration": "1797-03-04",
+   "tags": []
+  },
+  {
+   "key": "3",
+   "names": {
+    "name": "Thomas Jefferson"
+   },
+   "aliases": {
+    "name": [
+     "jefferson"
+    ]
+   },
+   "surname": "Jefferson",
+   "values": {
+    "ageDays": 21144
+   },
+   "birth": "1743-04-13",
+   "firstInauguration": "1801-03-04",
+   "tags": []
+  },
+  {
+   "key": "4",
+   "names": {
+    "name": "James Madison"
+   },
+   "aliases": {
+    "name": [
+     "madison"
+    ]
+   },
+   "surname": "Madison",
+   "values": {
+    "ageDays": 21172
+   },
+   "birth": "1751-03-16",
+   "firstInauguration": "1809-03-04",
+   "tags": []
+  },
+  {
+   "key": "5",
+   "names": {
+    "name": "James Monroe"
+   },
+   "aliases": {
+    "name": [
+     "monroe"
+    ]
+   },
+   "surname": "Monroe",
+   "values": {
+    "ageDays": 21494
+   },
+   "birth": "1758-04-28",
+   "firstInauguration": "1817-03-04",
+   "tags": []
+  },
+  {
+   "key": "6",
+   "names": {
+    "name": "John Quincy Adams"
+   },
+   "aliases": {
+    "name": []
+   },
+   "surname": "Adams",
+   "values": {
+    "ageDays": 21055
+   },
+   "birth": "1767-07-11",
+   "firstInauguration": "1825-03-04",
+   "tags": []
+  },
+  {
+   "key": "7",
+   "names": {
+    "name": "Andrew Jackson"
+   },
+   "aliases": {
+    "name": [
+     "jackson"
+    ]
+   },
+   "surname": "Jackson",
+   "values": {
+    "ageDays": 22634
+   },
+   "birth": "1767-03-15",
+   "firstInauguration": "1829-03-04",
+   "tags": []
+  },
+  {
+   "key": "8",
+   "names": {
+    "name": "Martin Van Buren"
+   },
+   "aliases": {
+    "name": [
+     "van buren"
+    ]
+   },
+   "surname": "Van Buren",
+   "values": {
+    "ageDays": 19812
+   },
+   "birth": "1782-12-05",
+   "firstInauguration": "1837-03-04",
+   "tags": []
+  },
+  {
+   "key": "9",
+   "names": {
+    "name": "William Henry Harrison"
+   },
+   "aliases": {
+    "name": [
+     "william harrison"
+    ]
+   },
+   "surname": "Harrison",
+   "values": {
+    "ageDays": 24859
+   },
+   "birth": "1773-02-09",
+   "firstInauguration": "1841-03-04",
+   "tags": []
+  },
+  {
+   "key": "10",
+   "names": {
+    "name": "John Tyler"
+   },
+   "aliases": {
+    "name": [
+     "tyler"
+    ]
+   },
+   "surname": "Tyler",
+   "values": {
+    "ageDays": 18633
+   },
+   "birth": "1790-03-29",
+   "firstInauguration": "1841-04-04",
+   "tags": []
+  },
+  {
+   "key": "11",
+   "names": {
+    "name": "James K. Polk"
+   },
+   "aliases": {
+    "name": [
+     "james polk",
+     "polk"
+    ]
+   },
+   "surname": "Polk",
+   "values": {
+    "ageDays": 18019
+   },
+   "birth": "1795-11-02",
+   "firstInauguration": "1845-03-04",
+   "tags": []
+  },
+  {
+   "key": "12",
+   "names": {
+    "name": "Zachary Taylor"
+   },
+   "aliases": {
+    "name": [
+     "taylor"
+    ]
+   },
+   "surname": "Taylor",
+   "values": {
+    "ageDays": 23475
+   },
+   "birth": "1784-11-24",
+   "firstInauguration": "1849-03-04",
+   "tags": []
+  },
+  {
+   "key": "13",
+   "names": {
+    "name": "Millard Fillmore"
+   },
+   "aliases": {
+    "name": [
+     "fillmore"
+    ]
+   },
+   "surname": "Fillmore",
+   "values": {
+    "ageDays": 18445
+   },
+   "birth": "1800-01-07",
+   "firstInauguration": "1850-07-09",
+   "tags": []
+  },
+  {
+   "key": "14",
+   "names": {
+    "name": "Franklin Pierce"
+   },
+   "aliases": {
+    "name": [
+     "pierce"
+    ]
+   },
+   "surname": "Pierce",
+   "values": {
+    "ageDays": 17633
+   },
+   "birth": "1804-11-23",
+   "firstInauguration": "1853-03-04",
+   "tags": []
+  },
+  {
+   "key": "15",
+   "names": {
+    "name": "James Buchanan"
+   },
+   "aliases": {
+    "name": [
+     "buchanan"
+    ]
+   },
+   "surname": "Buchanan",
+   "values": {
+    "ageDays": 24056
+   },
+   "birth": "1791-04-23",
+   "firstInauguration": "1857-03-04",
+   "tags": []
+  },
+  {
+   "key": "16",
+   "names": {
+    "name": "Abraham Lincoln"
+   },
+   "aliases": {
+    "name": [
+     "abe lincoln",
+     "lincoln"
+    ]
+   },
+   "surname": "Lincoln",
+   "values": {
+    "ageDays": 19013
+   },
+   "birth": "1809-02-12",
+   "firstInauguration": "1861-03-04",
+   "tags": []
+  },
+  {
+   "key": "17",
+   "names": {
+    "name": "Andrew Johnson"
+   },
+   "aliases": {
+    "name": []
+   },
+   "surname": "Johnson",
+   "values": {
+    "ageDays": 20561
+   },
+   "birth": "1808-12-29",
+   "firstInauguration": "1865-04-15",
+   "tags": []
+  },
+  {
+   "key": "18",
+   "names": {
+    "name": "Ulysses S. Grant"
+   },
+   "aliases": {
+    "name": [
+     "grant",
+     "ulysses grant"
+    ]
+   },
+   "surname": "Grant",
+   "values": {
+    "ageDays": 17113
+   },
+   "birth": "1822-04-27",
+   "firstInauguration": "1869-03-04",
+   "tags": []
+  },
+  {
+   "key": "19",
+   "names": {
+    "name": "Rutherford B. Hayes"
+   },
+   "aliases": {
+    "name": [
+     "hayes",
+     "rutherford hayes"
+    ]
+   },
+   "surname": "Hayes",
+   "values": {
+    "ageDays": 19875
+   },
+   "birth": "1822-10-04",
+   "firstInauguration": "1877-03-04",
+   "tags": []
+  },
+  {
+   "key": "20",
+   "names": {
+    "name": "James A. Garfield"
+   },
+   "aliases": {
+    "name": [
+     "garfield",
+     "james garfield"
+    ]
+   },
+   "surname": "Garfield",
+   "values": {
+    "ageDays": 18003
+   },
+   "birth": "1831-11-19",
+   "firstInauguration": "1881-03-04",
+   "tags": []
+  },
+  {
+   "key": "21",
+   "names": {
+    "name": "Chester A. Arthur"
+   },
+   "aliases": {
+    "name": [
+     "arthur",
+     "chester arthur"
+    ]
+   },
+   "surname": "Arthur",
+   "values": {
+    "ageDays": 18977
+   },
+   "birth": "1829-10-05",
+   "firstInauguration": "1881-09-19",
+   "tags": []
+  },
+  {
+   "key": "22",
+   "names": {
+    "name": "Grover Cleveland"
+   },
+   "aliases": {
+    "name": [
+     "cleveland"
+    ]
+   },
+   "surname": "Cleveland",
+   "values": {
+    "ageDays": 17518
+   },
+   "birth": "1837-03-18",
+   "firstInauguration": "1885-03-04",
+   "tags": []
+  },
+  {
+   "key": "23",
+   "names": {
+    "name": "Benjamin Harrison"
+   },
+   "aliases": {
+    "name": []
+   },
+   "surname": "Harrison",
+   "values": {
+    "ageDays": 20285
+   },
+   "birth": "1833-08-20",
+   "firstInauguration": "1889-03-04",
+   "tags": []
+  },
+  {
+   "key": "25",
+   "names": {
+    "name": "William McKinley"
+   },
+   "aliases": {
+    "name": [
+     "mckinley"
+    ]
+   },
+   "surname": "McKinley",
+   "values": {
+    "ageDays": 19758
+   },
+   "birth": "1843-01-29",
+   "firstInauguration": "1897-03-04",
+   "tags": []
+  },
+  {
+   "key": "26",
+   "names": {
+    "name": "Theodore Roosevelt"
+   },
+   "aliases": {
+    "name": [
+     "teddy roosevelt",
+     "tr"
+    ]
+   },
+   "surname": "Roosevelt",
+   "values": {
+    "ageDays": 15662
+   },
+   "birth": "1858-10-27",
+   "firstInauguration": "1901-09-14",
+   "tags": []
+  },
+  {
+   "key": "27",
+   "names": {
+    "name": "William Howard Taft"
+   },
+   "aliases": {
+    "name": [
+     "taft",
+     "william taft"
+    ]
+   },
+   "surname": "Taft",
+   "values": {
+    "ageDays": 18797
+   },
+   "birth": "1857-09-15",
+   "firstInauguration": "1909-03-04",
+   "tags": []
+  },
+  {
+   "key": "28",
+   "names": {
+    "name": "Woodrow Wilson"
+   },
+   "aliases": {
+    "name": [
+     "wilson"
+    ]
+   },
+   "surname": "Wilson",
+   "values": {
+    "ageDays": 20519
+   },
+   "birth": "1856-12-28",
+   "firstInauguration": "1913-03-04",
+   "tags": []
+  },
+  {
+   "key": "29",
+   "names": {
+    "name": "Warren G. Harding"
+   },
+   "aliases": {
+    "name": [
+     "harding",
+     "warren harding"
+    ]
+   },
+   "surname": "Harding",
+   "values": {
+    "ageDays": 20210
+   },
+   "birth": "1865-11-02",
+   "firstInauguration": "1921-03-04",
+   "tags": []
+  },
+  {
+   "key": "30",
+   "names": {
+    "name": "Calvin Coolidge"
+   },
+   "aliases": {
+    "name": [
+     "coolidge"
+    ]
+   },
+   "surname": "Coolidge",
+   "values": {
+    "ageDays": 18655
+   },
+   "birth": "1872-07-04",
+   "firstInauguration": "1923-08-02",
+   "tags": []
+  },
+  {
+   "key": "31",
+   "names": {
+    "name": "Herbert Hoover"
+   },
+   "aliases": {
+    "name": [
+     "hoover"
+    ]
+   },
+   "surname": "Hoover",
+   "values": {
+    "ageDays": 19929
+   },
+   "birth": "1874-08-10",
+   "firstInauguration": "1929-03-04",
+   "tags": []
+  },
+  {
+   "key": "32",
+   "names": {
+    "name": "Franklin D. Roosevelt"
+   },
+   "aliases": {
+    "name": [
+     "fdr",
+     "franklin roosevelt"
+    ]
+   },
+   "surname": "Roosevelt",
+   "values": {
+    "ageDays": 18660
+   },
+   "birth": "1882-01-30",
+   "firstInauguration": "1933-03-04",
+   "tags": []
+  },
+  {
+   "key": "33",
+   "names": {
+    "name": "Harry S. Truman"
+   },
+   "aliases": {
+    "name": [
+     "harry truman",
+     "truman"
+    ]
+   },
+   "surname": "Truman",
+   "values": {
+    "ageDays": 22253
+   },
+   "birth": "1884-05-08",
+   "firstInauguration": "1945-04-12",
+   "tags": []
+  },
+  {
+   "key": "34",
+   "names": {
+    "name": "Dwight D. Eisenhower"
+   },
+   "aliases": {
+    "name": [
+     "dwight eisenhower",
+     "eisenhower",
+     "ike"
+    ]
+   },
+   "surname": "Eisenhower",
+   "values": {
+    "ageDays": 22743
+   },
+   "birth": "1890-10-14",
+   "firstInauguration": "1953-01-20",
+   "tags": []
+  },
+  {
+   "key": "35",
+   "names": {
+    "name": "John F. Kennedy"
+   },
+   "aliases": {
+    "name": [
+     "jfk",
+     "john kennedy",
+     "kennedy"
+    ]
+   },
+   "surname": "Kennedy",
+   "values": {
+    "ageDays": 15942
+   },
+   "birth": "1917-05-29",
+   "firstInauguration": "1961-01-20",
+   "tags": []
+  },
+  {
+   "key": "36",
+   "names": {
+    "name": "Lyndon B. Johnson"
+   },
+   "aliases": {
+    "name": [
+     "lbj",
+     "lyndon johnson"
+    ]
+   },
+   "surname": "Johnson",
+   "values": {
+    "ageDays": 20175
+   },
+   "birth": "1908-08-27",
+   "firstInauguration": "1963-11-22",
+   "tags": []
+  },
+  {
+   "key": "37",
+   "names": {
+    "name": "Richard Nixon"
+   },
+   "aliases": {
+    "name": [
+     "nixon",
+     "richard m nixon"
+    ]
+   },
+   "surname": "Nixon",
+   "values": {
+    "ageDays": 20465
+   },
+   "birth": "1913-01-09",
+   "firstInauguration": "1969-01-20",
+   "tags": []
+  },
+  {
+   "key": "38",
+   "names": {
+    "name": "Gerald Ford"
+   },
+   "aliases": {
+    "name": [
+     "ford",
+     "gerald r ford"
+    ]
+   },
+   "surname": "Ford",
+   "values": {
+    "ageDays": 22306
+   },
+   "birth": "1913-07-14",
+   "firstInauguration": "1974-08-09",
+   "tags": []
+  },
+  {
+   "key": "39",
+   "names": {
+    "name": "Jimmy Carter"
+   },
+   "aliases": {
+    "name": [
+     "carter",
+     "james carter"
+    ]
+   },
+   "surname": "Carter",
+   "values": {
+    "ageDays": 19104
+   },
+   "birth": "1924-10-01",
+   "firstInauguration": "1977-01-20",
+   "tags": []
+  },
+  {
+   "key": "40",
+   "names": {
+    "name": "Ronald Reagan"
+   },
+   "aliases": {
+    "name": [
+     "reagan"
+    ]
+   },
+   "surname": "Reagan",
+   "values": {
+    "ageDays": 25551
+   },
+   "birth": "1911-02-06",
+   "firstInauguration": "1981-01-20",
+   "tags": []
+  },
+  {
+   "key": "41",
+   "names": {
+    "name": "George H. W. Bush"
+   },
+   "aliases": {
+    "name": [
+     "bush senior",
+     "bush sr",
+     "george bush",
+     "george bush sr"
+    ]
+   },
+   "surname": "Bush",
+   "values": {
+    "ageDays": 23598
+   },
+   "birth": "1924-06-12",
+   "firstInauguration": "1989-01-20",
+   "tags": []
+  },
+  {
+   "key": "42",
+   "names": {
+    "name": "Bill Clinton"
+   },
+   "aliases": {
+    "name": [
+     "clinton",
+     "william clinton"
+    ]
+   },
+   "surname": "Clinton",
+   "values": {
+    "ageDays": 16956
+   },
+   "birth": "1946-08-19",
+   "firstInauguration": "1993-01-20",
+   "tags": []
+  },
+  {
+   "key": "43",
+   "names": {
+    "name": "George W. Bush"
+   },
+   "aliases": {
+    "name": [
+     "bush jr",
+     "dubya",
+     "george bush"
+    ]
+   },
+   "surname": "Bush",
+   "values": {
+    "ageDays": 19922
+   },
+   "birth": "1946-07-06",
+   "firstInauguration": "2001-01-20",
+   "tags": []
+  },
+  {
+   "key": "44",
+   "names": {
+    "name": "Barack Obama"
+   },
+   "aliases": {
+    "name": [
+     "obama"
+    ]
+   },
+   "surname": "Obama",
+   "values": {
+    "ageDays": 17336
+   },
+   "birth": "1961-08-04",
+   "firstInauguration": "2009-01-20",
+   "tags": []
+  },
+  {
+   "key": "45",
+   "names": {
+    "name": "Donald Trump"
+   },
+   "aliases": {
+    "name": [
+     "trump"
+    ]
+   },
+   "surname": "Trump",
+   "values": {
+    "ageDays": 25788
+   },
+   "birth": "1946-06-14",
+   "firstInauguration": "2017-01-20",
+   "tags": []
+  },
+  {
+   "key": "46",
+   "names": {
+    "name": "Joe Biden"
+   },
+   "aliases": {
+    "name": [
+     "biden",
+     "joseph biden"
+    ]
+   },
+   "surname": "Biden",
+   "values": {
+    "ageDays": 28551
+   },
+   "birth": "1942-11-20",
+   "firstInauguration": "2021-01-20",
+   "tags": []
+  }
+ ]
+}

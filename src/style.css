@@ -1,0 +1,288 @@
+/*
+ * Uttermost: the measuring-rod look.
+ * The reveal ladder is a surveyor's leveling rod: alternating red and white segments, the record at
+ * the top, and a sighting marker that slides up to your answer. Everything else stays quiet: paper,
+ * ink, one red.
+ */
+
+:root {
+  --paper: #f6f4ee;
+  --surface: #fffdf8;
+  --ink: #1d1c1a;
+  --ink-2: #57534b;
+  --line: #d8d3c6;
+  --rod-red: #c42f1c;
+  --rod-white: #fffdf8;
+  --rod-edge: #a9a294;
+  --accent: #c42f1c;
+  --accent-ink: #ffffff;
+  --accent-text: #b02a19;
+  --focus: #1f5fcc;
+  --bar: #356aa8; /* validated: chroma, lightness band, ≥ 3:1 on paper and surface */
+  --notice: #fbe7b5;
+  --notice-ink: #3b2f00;
+
+  --radius: 6px;
+  --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', Menlo, monospace;
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131312;
+    --surface: #1d1c1a;
+    --ink: #eeebe3;
+    --ink-2: #aaa59a;
+    --line: #36342f;
+    --rod-red: #e0533c;
+    --rod-white: #e6e1d4;
+    --rod-edge: #5a564e;
+    --accent: #ff7660;
+    --accent-ink: #131312;
+    --accent-text: #ff8a76;
+    --focus: #86b4ff;
+    --bar: #5b96dc;
+    --notice: #3a3115;
+    --notice-ink: #f4e3b0;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--ink); min-height: 100dvh; }
+#app {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: max(0.75rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 4rem max(1rem, env(safe-area-inset-left));
+}
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+h1:focus, h2:focus { outline: none; }
+p { margin: 0.5rem 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Controls ---------- */
+button, input, textarea { font: inherit; color: inherit; }
+button {
+  min-height: 44px; min-width: 44px; padding: 0.55rem 1.1rem;
+  border: 1.5px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); color: var(--ink); cursor: pointer; font-weight: 600;
+  touch-action: manipulation;
+}
+button:hover:not(:disabled) { border-color: var(--ink-2); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+button.primary:hover:not(:disabled) { filter: brightness(1.08); border-color: var(--accent); }
+button.big { font-size: 1.15rem; padding: 0.8rem 2.75rem; }
+button.link { background: none; border: none; text-decoration: underline; padding: 0 0.35rem; font-weight: 500; }
+button:disabled { opacity: 0.45; cursor: default; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---------- Chrome ---------- */
+.brand {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem;
+  padding: 0.25rem 0 0.5rem;
+}
+.rod-icon {
+  width: 8px; height: 22px; border: 1px solid var(--rod-edge); border-radius: 1px;
+  background: repeating-linear-gradient(to bottom, var(--rod-red) 0 5px, var(--rod-white) 5px 10px);
+}
+.dev-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem;
+  background: var(--notice); color: var(--notice-ink);
+  padding: 0 0.75rem; border-radius: var(--radius); font-size: 0.9rem; margin-bottom: 0.5rem;
+}
+.notice { background: var(--surface); border-left: 4px solid var(--accent); padding: 0.6rem 0.8rem; border-radius: 0 var(--radius) var(--radius) 0; }
+
+/* A thin measuring-tape rule: the one decorative motif outside the ladder. */
+.tape {
+  height: 6px; border: 1px solid var(--rod-edge); border-radius: 1px; margin: 1rem 0;
+  background: repeating-linear-gradient(to right, var(--rod-red) 0 24px, var(--rod-white) 24px 48px);
+}
+
+/* ---------- Start / no game ---------- */
+.start, .no-game { padding-top: 12vh; }
+.start h1, .no-game h1 {
+  font-size: clamp(2.5rem, 11vw, 3.75rem); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; margin: 0;
+}
+.date { color: var(--ink-2); font-weight: 600; margin: 0.25rem 0 0; }
+.how { font-size: 1.05rem; max-width: 26rem; }
+.streak { color: var(--ink-2); }
+.streak strong { color: var(--ink); }
+.start .primary { margin-top: 1rem; }
+
+/* ---------- Prompt ---------- */
+.game-header {
+  display: flex; justify-content: space-between; gap: 0.5rem;
+  color: var(--ink-2); font-size: 0.85rem; font-variant-numeric: tabular-nums;
+  padding: 0.4rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.prompt-text { font-size: clamp(1.3rem, 5.4vw, 1.65rem); font-weight: 800; margin: 1rem 0 0.25rem; }
+.rules { color: var(--ink-2); margin: 0 0 0.25rem; }
+.rules-detail { margin: 0 0 0.25rem; }
+.rules-detail summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; color: var(--accent-text); font-weight: 600; }
+.rules-detail p { margin: 0 0 0.5rem; color: var(--ink-2); }
+
+/* The timer: a graduated scale that drains left to right. */
+.timer { display: flex; align-items: center; gap: 0.75rem; margin: 0.75rem 0; }
+.timer-track {
+  position: relative; flex: 1; height: 10px; border-radius: 2px; overflow: hidden;
+  background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px 5%), var(--surface);
+  border: 1px solid var(--line);
+}
+.timer-fill { height: 100%; background: var(--ink); transform-origin: left; opacity: 0.25; }
+.timer.running .timer-fill { opacity: 1; }
+.timer.low .timer-fill { background: var(--accent); }
+.timer-text { min-width: 5.5rem; text-align: right; font-family: var(--mono); font-size: 0.95rem; }
+.timer.low .timer-text { color: var(--accent-text); font-weight: 700; }
+
+.answer-form { display: flex; gap: 0.5rem; scroll-margin: 6rem 0; }
+.answer-form input {
+  flex: 1; min-width: 0; min-height: 52px; padding: 0.5rem 0.8rem; font-size: 1.2rem;
+  border: 2px solid var(--ink-2); border-radius: var(--radius); background: var(--surface);
+}
+.answer-form input[aria-disabled='true'] { border-style: dashed; border-color: var(--line); }
+.answer-form input:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+.message { min-height: 1.5em; font-weight: 600; }
+.panel {
+  background: var(--surface); border: 1.5px solid var(--ink-2); border-radius: var(--radius);
+  padding: 0.75rem; margin-top: 0.25rem;
+}
+.panel-q { margin: 0 0 0.6rem; font-weight: 700; font-size: 1.05rem; }
+.panel-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+/* ---------- Reveal ---------- */
+.verdict { margin: 0.75rem 0 0.5rem; }
+.tier { font-size: 1.6rem; font-weight: 800; margin: 0; }
+.tier .pts { font-weight: 600; color: var(--ink-2); font-family: var(--mono); font-size: 1.2rem; }
+.tier-record { color: var(--accent-text); }
+.your-answer { margin: 0.15rem 0 0; font-variant-numeric: tabular-nums; }
+
+/* The leveling rod. Each rung carries one rod segment in the left gutter. */
+.ladder {
+  --rod-x: 0.25rem; --rod-w: 16px;
+  list-style: none; margin: 1rem 0 1.25rem; padding: 0 0 0 calc(var(--rod-w) + 2rem); position: relative;
+}
+.rung, .rung-gap { position: relative; }
+.rung::before, .rung-gap::before {
+  content: ''; position: absolute; top: 0; bottom: 0;
+  left: calc(-1 * (var(--rod-w) + 2rem) + var(--rod-x)); width: var(--rod-w);
+  border-left: 1px solid var(--rod-edge); border-right: 1px solid var(--rod-edge);
+}
+.rung.seg-a::before { background: var(--rod-red); }
+.rung.seg-b::before { background: var(--rod-white); }
+.ladder > :first-child::before { border-top: 1px solid var(--rod-edge); border-radius: 2px 2px 0 0; }
+/* A compressed stretch of the rod: hatched to show answers are folded away. */
+.rung-gap::before {
+  background: repeating-linear-gradient(135deg, var(--rod-edge) 0 1.5px, transparent 1.5px 6px);
+}
+.rung-gap.at-bottom::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent);
+  mask-image: linear-gradient(to bottom, #000 30%, transparent);
+  border-bottom: none;
+}
+/* Graduation tick from the rod to each rung. */
+.rung::after {
+  content: ''; position: absolute; top: 50%; height: 1px; width: 0.9rem;
+  left: calc(-2rem + var(--rod-x) + 1px); background: var(--rod-edge);
+}
+.rung {
+  display: grid; grid-template-columns: 2.6rem 1fr auto; align-items: center; column-gap: 0.5rem;
+  min-height: 2.5rem; padding: 0.3rem 0.6rem; border-radius: var(--radius);
+  font-variant-numeric: tabular-nums;
+}
+.rung-rank { color: var(--ink-2); font-family: var(--mono); font-size: 0.85rem; }
+.rung-name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.5rem; }
+.rung-value { text-align: right; color: var(--ink-2); font-size: 0.95rem; }
+.rung-tags { display: inline-flex; gap: 0.3rem; font-weight: 500; }
+.tag {
+  font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.5;
+  padding: 0 0.4rem; border: 1px solid var(--line); border-radius: 3px; color: var(--ink-2);
+}
+.tag-record { border-color: var(--ink); color: var(--ink); }
+.tag-you { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.rung.is-record .rung-name { font-weight: 700; }
+.rung.is-player { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent); font-weight: 700; }
+.rung.is-player .rung-value { color: var(--ink); }
+.rung-gap { min-height: 2rem; display: flex; align-items: center; padding: 0 0.6rem 0 3.7rem; color: var(--ink-2); font-size: 0.85rem; }
+
+/* The sighting marker: a pointer that sits on the rod and reads off your rung. */
+.marker {
+  position: absolute; top: 50%; height: 0;
+  left: calc(-1 * (var(--rod-w) + 2rem) + var(--rod-x) - 14px);
+  width: calc(var(--rod-w) + 2rem + 14px - var(--rod-x));
+  border-top: 2px solid var(--accent); margin-top: -1px;
+}
+.marker::before {
+  content: ''; position: absolute; left: 0; top: -9px;
+  border-top: 8px solid transparent; border-bottom: 8px solid transparent; border-left: 12px solid var(--accent);
+}
+
+/* ---------- Results ---------- */
+.results h1 { font-size: 1.1rem; color: var(--ink-2); font-weight: 700; margin: 0.75rem 0 0; }
+.total { margin: 0; font-variant-numeric: tabular-nums; line-height: 1; }
+.total-num { font-size: 4rem; font-weight: 900; letter-spacing: -0.03em; }
+.total-max { font-size: 1.4rem; color: var(--ink-2); font-weight: 700; }
+.emoji-row { font-size: 1.6rem; letter-spacing: 0.12em; margin: 0.5rem 0 0.75rem; }
+.share { margin-bottom: 0.5rem; }
+.share .message { margin: 0.4rem 0 0; }
+.share-fallback { width: 100%; padding: 0.5rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+.result-list { list-style: none; padding: 0; margin: 0.5rem 0 1.5rem; }
+.result-list li { display: grid; grid-template-columns: 2rem 1fr; gap: 0.5rem; padding: 0.7rem 0; border-top: 1px solid var(--line); }
+.result-list p { margin: 0.1rem 0; }
+.r-emoji { font-size: 1.25rem; line-height: 1.4; }
+.r-prompt { font-weight: 700; }
+.r-prompt .rules { font-weight: 400; }
+.r-record { color: var(--ink-2); font-size: 0.9rem; }
+.results h2, .no-game h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: 0.1em; margin: 1.5rem 0 0.5rem; }
+.next-game { color: var(--ink-2); }
+.next-game span { font-family: var(--mono); color: var(--ink); }
+
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: 0.5rem; margin: 0;
+}
+.stats div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.5rem; text-align: center; display: flex; flex-direction: column; }
+.stats dd { order: -1; }
+.stats dt { font-size: 0.75rem; color: var(--ink-2); }
+.stats dd { margin: 0; font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+/* Tier chart: one series, thin bars (≤ 24px), 4px rounded data end, square at the baseline. */
+.tier-chart { margin: 1rem 0; }
+.tier-chart figcaption { font-size: 0.9rem; color: var(--ink-2); margin-bottom: 0.4rem; }
+.tier-chart table { width: 100%; border-collapse: collapse; }
+.tier-chart th { text-align: left; font-weight: 500; white-space: nowrap; padding: 0.15rem 0.75rem 0.15rem 0; width: 1%; font-size: 0.9rem; }
+.tier-chart td { padding: 2px 0; }
+.bar-wrap { display: flex; align-items: center; gap: 0.4rem; min-height: 28px; }
+.bar { display: block; height: 14px; background: var(--bar); border-radius: 0 4px 4px 0; }
+.bar[style*='width:0%'] { display: none; }
+.bar-count { font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+
+/* ---------- Motion & forced colors ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  .rung.seg-a::before { background: CanvasText; }
+  .rung.seg-b::before { background: Canvas; }
+  .rung.is-player { outline: 3px solid Highlight; }
+  .marker, .marker::before { border-color: Highlight; forced-color-adjust: none; }
+  .marker::before { border-top-color: transparent; border-bottom-color: transparent; }
+  .bar, .timer-fill { background: CanvasText; forced-color-adjust: none; }
+  .tape, .rod-icon { forced-color-adjust: none; }
+}
+
+/* Narrow phones: stack each rung's value under its name so long values ("Atomic number 118") never wrap. */
+@media (max-width: 26rem) {
+  .ladder { --rod-w: 14px; padding-left: calc(var(--rod-w) + 1.6rem); }
+  .rung::before, .rung-gap::before { left: calc(-1 * (var(--rod-w) + 1.6rem) + var(--rod-x)); }
+  .rung::after { left: calc(-1.6rem + var(--rod-x) + 1px); width: 0.7rem; }
+  .marker { left: calc(-1 * (var(--rod-w) + 1.6rem) + var(--rod-x) - 14px); width: calc(var(--rod-w) + 1.6rem + 14px - var(--rod-x)); }
+  .rung { grid-template-columns: 2.4rem 1fr; grid-template-areas: 'rank name' 'rank value'; row-gap: 0; padding: 0.3rem 0.5rem; }
+  .rung-rank { grid-area: rank; align-self: center; }
+  .rung-name { grid-area: name; }
+  .rung-value { grid-area: value; text-align: left; font-size: 0.85rem; white-space: nowrap; }
+  .rung-gap { padding-left: 3.4rem; }
+}
+.rung-value { white-space: nowrap; }

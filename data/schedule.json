@@ -1,0 +1,8 @@
+{
+  "2026-12-01": ["ne-area-big","cap-south-c","s-join-late","w-cap-smallpop","s-cap-west"],
+  "2026-12-02": ["s-cap-smallpop","cap-north-c","mw-area-small","mw-cap-east","join-late-c"],
+  "2026-12-03": ["orig13-big","mw-cap-south","ne-cap-west","mw-cap-smallpop","mw-join-early"],
+  "2026-12-04": ["cap-high","cap-north","cap-west-c","join-early","cap-smallpop"],
+  "2026-12-05": ["s-cap-high","join-late","cap-south","cap-bigpop","cap-east"],
+  "2026-12-06": ["elem-heavy","w-cap-east","ne-cap-south","pres-young","join-early-n13"]
+}
